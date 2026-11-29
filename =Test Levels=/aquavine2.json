@@ -1,0 +1,305 @@
+{
+    "#comment": "Aqua Vine 2 Scylla's Pond",
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_ATTEMPT_TO_GET_PLANT]",
+                "LevelNumber": 2,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(DefaultSunDropper@LevelModules)",
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(Potholepuddle@CurrentLevel)",
+                    "RTID(FrozenPlantPlacement@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)"
+                ],
+                "FirstIntroNarrative": "INTRO",
+                "PlantToIntroduce": "aquavine",
+                "Name": "[EPIC_PLANT_LEVEL_NAME]",
+                "WrittenBy": "P_Smithvanizi",
+                "MusicType": "MiniGame_A",
+                "StageModule": "RTID(ValentinesStage@LevelModules)"
+            }
+        },
+        {
+            "aliases": ["INTRO"],
+            "objclass": "NarrativeProperties",
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "TIRED",
+                        "Lines": {
+                            "en": "What a tranquil pond!",
+                            "zh": "多么宁静的池塘啊！"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "TIRED",
+                        "Lines": {
+                            "en": "That's gravely misleading. I heard Circe has poisoned this pond. Watch out for monsters from the pond.",
+                            "zh": "事情并非如此。听说喀耳刻在池塘里下了毒药，小心池塘里的怪物。"
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "TIRED",
+                        "Lines": {
+                            "en": "Are they even scarier than Scylla?",
+                            "zh": "那会比斯库拉还要可怕吗？"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Potholepuddle"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "111111111",
+                            "111111111",
+                            "111111111",
+                            "111111111",
+                            "111111111"
+                        ],
+                        "TypeName": "potholepool"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 1,
+                        "TypeName": "aquavine"
+                    },
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "aquavine"
+                    },
+                    {
+                        "GridX": 0,
+                        "GridY": 3,
+                        "TypeName": "aquavine"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "Challenges": [
+                    [
+                        "RTID(SimultaneousPlants@CurrentLevel)"
+                    ]
+                ],
+                "ChallengesAlwaysAvailable": true
+            }
+        },
+        {
+            "aliases": [
+                "SimultaneousPlants"
+            ],
+            "objclass": "StarChallengeSimultaneousPlantsProps",
+            "objdata": {
+                "MaximumPlants": 12
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "PresetPlantList": [
+                    {
+                        "Level": -1,
+                        "PlantType": "aquavine"
+                    },
+                    {
+                        "Level": -1,
+                        "PlantType": "goldbloom"
+                    },
+                    {
+                        "Level": -1,
+                        "PlantType": "celerystalker"
+                    },
+                    {
+                        "Level": -1,
+                        "PlantType": "chardguard"
+                    },
+                    {
+                        "Level": -1,
+                        "PlantType": "peach"
+                    },
+                    {
+                        "Level": -1,
+                        "PlantType": "loquat"
+                    }
+                ],
+                "SelectionMethod": "preset"
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "SuppressFlagZombie": true,
+                "FlagWaveInterval": 7,
+                "WaveCount": 7,
+                "IgnoreFlagCarriers": true,
+                "MaxNextWaveHealthPercentage": 0.2,
+                "MinNextWaveHealthPercentage": 0.15,
+                "WaveSpendingPointIncrement": 0,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Scheduler0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Scheduler0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Scheduler0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Scheduler0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Scheduler0@CurrentLevel)",
+                        "RTID(Scheduler0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Scheduler0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Scheduler0@CurrentLevel)",
+                        "RTID(Scheduler0@CurrentLevel)",
+                        "RTID(Scheduler1@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Scheduler0"
+            ],
+            "objclass": "WaveSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 3,
+                    "Min": 3
+                },
+                "TimeBetween": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "Repeat": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": true,
+                "Events": [
+                    "RTID(GargantuarSpawnEvent0@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Scheduler1"
+            ],
+            "objclass": "WaveSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "TimeBetween": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "Repeat": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": true,
+                "Events": [
+                    "RTID(OctopusSpawnEvent0@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "GargantuarSpawnEvent0"
+            ],
+            "objclass": "SpawnZombiesFromGroundSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 4,
+                "ColumnStart": 4,
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_gargantuar@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "OctopusSpawnEvent0"
+            ],
+            "objclass": "SpawnZombiesFromGroundSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 7,
+                "ColumnStart": 7,
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    }
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
