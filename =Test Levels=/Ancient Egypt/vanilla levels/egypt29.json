@@ -1,21 +1,22 @@
 {
-  "#comment": "Egypt 7",
+  "#comment": "Egypt Chal 19, 9p2",
   "objects": [
     {
       "objclass": "LevelDefinition",
       "objdata": {
         "Description": "[PLAYERS_TRIP_TO_EGYPT]",
-        "LevelNumber": 17,
+        "LevelNumber": 29,
         "Loot": "RTID(DefaultLoot@LevelModules)",
         "Modules": [
           "RTID(StandardIntro@LevelModules)",
-          "RTID(EgyptMowers@LevelModules)",
-          "RTID(NewWaves@CurrentLevel)",
           "RTID(DefaultSunDropper@LevelModules)",
-          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(EgyptMowers@LevelModules)",
           "RTID(Gravestones@CurrentLevel)",
-          "RTID(EgyptSeedBank@CurrentLevel)",
-          "RTID(ZombiesDeadWinCon@LevelModules)"
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(NewWaves@CurrentLevel)"
         ],
         "Name": "[EGYPT_LEVEL_NAME]",
         "NormalPresentTable": "egypt_normal_01",
@@ -31,19 +32,23 @@
       "objdata": {
         "ForceSpawnData": [
           {
-            "GridX": 7,
+            "GridX": 8,
             "GridY": 0
           },
           {
-            "GridX": 8,
+            "GridX": 5,
             "GridY": 0
+          },
+          {
+            "GridX": 3,
+            "GridY": 1
           },
           {
             "GridX": 4,
             "GridY": 1
           },
           {
-            "GridX": 5,
+            "GridX": 6,
             "GridY": 1
           },
           {
@@ -51,8 +56,16 @@
             "GridY": 2
           },
           {
-            "GridX": 3,
+            "GridX": 5,
             "GridY": 2
+          },
+          {
+            "GridX": 8,
+            "GridY": 3
+          },
+          {
+            "GridX": 3,
+            "GridY": 3
           },
           {
             "GridX": 4,
@@ -67,12 +80,294 @@
     },
     {
       "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "CardDecks": {
+          "Recommended": [
+            {
+              "Name": {
+                "en": "No More Grinding",
+                "zh": "不再受挫"
+              },
+              "Leader": 1,
+              "Plants": [
+                "sunflower",
+                "bonkchoy",
+                "wallnut",
+                "bloomerang",
+                "potatomine",
+                "iceburg"
+              ]
+            },
+            {
+              "Name": {
+                "en": "Perfect Choice",
+                "zh": "最佳选择"
+              },
+              "Leader": 3,
+              "Plants": [
+                "sunflower",
+                "wallnut",
+                "bonkchoy",
+                "iceweed",
+                "potatomine",
+                "iceburg"
+              ]
+            },
+            {
+              "Name": {
+                "en": "Retirement",
+                "zh": "退休生活"
+              },
+              "Leader": 0,
+              "Plants": [
+                "moonflower",
+                "dusklobber",
+                "magnifyinggrass",
+                "cherry_bomb",
+                "firegourd",
+                "primalpotatomine"
+              ]
+            },
+            {
+              "Name": {
+                "en": "Classic Choice",
+                "zh": "经典搭配"
+              },
+              "Leader": 2,
+              "Plants": [
+                "primalsunflower",
+                "goldleaf",
+                "wintermelon",
+                "solarsage",
+                "primalwallnut",
+                "guacodile"
+              ]
+            },
+            {
+              "Name": {
+                "en": "No Hardship",
+                "zh": "不吃苦"
+              },
+              "Leader": 4,
+              "Plants": [
+                "moonflower",
+                "jackolantern",
+                "cranjelly",
+                "gloomshroom",
+                "goldbloom",
+                "guacodile"
+              ]
+            }
+          ],
+          "Challenging": [
+            {
+              "Name": {
+                "en": "Jobs for Each",
+                "zh": "各司其职"
+              },
+              "Leader": 0,
+              "HugeWaveGem": 2,
+              "Plants": [
+                "bloomerang",
+                "bonkchoy",
+                "wallnut",
+                "iceburg",
+                "potatomine"
+              ]
+            }
+          ]
+        },
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "OLDChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(SunUsed@CurrentLevel)"
+          ],
+          [
+            "RTID(DoNotPlantBeforeLine@CurrentLevel)",
+            "RTID(SimultaneousPlants@CurrentLevel)"
+          ],
+          [
+            "RTID(SunProduced@CurrentLevel)",
+            "RTID(PlantsLost@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(DoNotPlantBeforeLine@CurrentLevel)",
+            "RTID(SimultaneousPlants@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "SunUsed"
+      ],
+      "objclass": "StarChallengeSunUsedProps",
+      "objdata": {
+        "MaximumSun": 2000
+      }
+    },
+    {
+      "aliases": [
+        "DoNotPlantBeforeLine"
+      ],
+      "objclass": "MoldColonyChallengeProps",
+      "objdata": {
+        "Locations": "RTID(Column0_To_Column1@BoardGridMaps)",
+        "_MoldMatrix": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SimultaneousPlants"
+      ],
+      "objclass": "StarChallengeSimultaneousPlantsProps",
+      "objdata": {
+        "MaximumPlants": 15
+      }
+    },
+    {
+      "aliases": [
+        "SunProduced"
+      ],
+      "objclass": "StarChallengeSunProducedProps",
+      "objdata": {
+        "TargetSun": 4500
+      }
+    },
+    {
+      "aliases": [
+        "PlantsLost"
+      ],
+      "objclass": "StarChallengePlantsLostProps",
+      "objdata": {
+        "MaximumPlantsLost": 2
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {
+            "PointIncrementPerWave": -40,
+            "StartingPoints": -100,
+            "StartingWave": 3,
+            "ZombiePool": [
+              "RTID(camel_twohump@ZombieTypes)",
+              "RTID(mummy@ZombieTypes)",
+              "RTID(mummy_armor1@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(pharaoh@ZombieTypes)",
+              "RTID(ra@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": -25,
+            "StartingPoints": -100,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(camel_twohump@ZombieTypes)",
+              "RTID(mummy@ZombieTypes)",
+              "RTID(mummy_armor1@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(pharaoh@ZombieTypes)",
+              "RTID(ra@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": -10,
+            "StartingPoints": -100,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(camel_twohump@ZombieTypes)",
+              "RTID(mummy@ZombieTypes)",
+              "RTID(mummy_armor1@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(pharaoh@ZombieTypes)",
+              "RTID(ra@ZombieTypes)"
+            ]
+          },
+          {},
+          {
+            "PointIncrementPerWave": 20,
+            "StartingPoints": 100,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(camel_twohump@ZombieTypes)",
+              "RTID(mummy@ZombieTypes)",
+              "RTID(mummy_armor1@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(pharaoh@ZombieTypes)",
+              "RTID(ra@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 40,
+            "StartingPoints": 200,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(camel_twohump@ZombieTypes)",
+              "RTID(mummy_armor1@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(pharaoh@ZombieTypes)",
+              "RTID(ra@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 60,
+            "StartingPoints": 400,
+            "StartingWave": 3,
+            "ZombiePool": [
+              "RTID(camel_twohump@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(pharaoh@ZombieTypes)",
+              "RTID(ra@ZombieTypes)"
+            ]
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
         "WaveManagerProps"
       ],
       "objclass": "WaveManagerProperties",
       "objdata": {
         "FlagWaveInterval": 8,
         "WaveCount": 16,
+        "WaveSpendingPointIncrement": 50,
+        "WaveSpendingPoints": 100,
         "Waves": [
           [
             "RTID(Wave1@CurrentLevel)"
@@ -130,93 +425,6 @@
     },
     {
       "aliases": [
-        "NewWaves"
-      ],
-      "objclass": "WaveManagerModuleProperties",
-      "objdata": {
-        "DynamicZombies": [
-          {
-            "PointIncrementPerWave": -40,
-            "StartingPoints": -100,
-            "StartingWave": 3,
-            "ZombiePool": [
-              "RTID(camel_onehump@ZombieTypes)",
-              "RTID(camel_twohump@ZombieTypes)",
-              "RTID(mummy@ZombieTypes)",
-              "RTID(mummy_armor1@ZombieTypes)",
-              "RTID(mummy_armor2@ZombieTypes)",
-              "RTID(ra@ZombieTypes)"
-            ]
-          },
-          {
-            "PointIncrementPerWave": -25,
-            "StartingPoints": -100,
-            "StartingWave": 4,
-            "ZombiePool": [
-              "RTID(camel_onehump@ZombieTypes)",
-              "RTID(camel_twohump@ZombieTypes)",
-              "RTID(mummy@ZombieTypes)",
-              "RTID(mummy_armor1@ZombieTypes)",
-              "RTID(mummy_armor2@ZombieTypes)",
-              "RTID(ra@ZombieTypes)"
-            ]
-          },
-          {
-            "PointIncrementPerWave": -10,
-            "StartingPoints": -100,
-            "StartingWave": 5,
-            "ZombiePool": [
-              "RTID(camel_onehump@ZombieTypes)",
-              "RTID(camel_twohump@ZombieTypes)",
-              "RTID(mummy@ZombieTypes)",
-              "RTID(mummy_armor1@ZombieTypes)",
-              "RTID(mummy_armor2@ZombieTypes)",
-              "RTID(ra@ZombieTypes)"
-            ]
-          },
-          {},
-          {
-            "PointIncrementPerWave": 20,
-            "StartingPoints": 100,
-            "StartingWave": 5,
-            "ZombiePool": [
-              "RTID(camel_onehump@ZombieTypes)",
-              "RTID(camel_twohump@ZombieTypes)",
-              "RTID(mummy@ZombieTypes)",
-              "RTID(mummy_armor1@ZombieTypes)",
-              "RTID(mummy_armor2@ZombieTypes)",
-              "RTID(ra@ZombieTypes)"
-            ]
-          },
-          {
-            "PointIncrementPerWave": 40,
-            "StartingPoints": 200,
-            "StartingWave": 4,
-            "ZombiePool": [
-              "RTID(camel_onehump@ZombieTypes)",
-              "RTID(camel_twohump@ZombieTypes)",
-              "RTID(mummy_armor1@ZombieTypes)",
-              "RTID(mummy_armor2@ZombieTypes)",
-              "RTID(ra@ZombieTypes)"
-            ]
-          },
-          {
-            "PointIncrementPerWave": 60,
-            "StartingPoints": 400,
-            "StartingWave": 3,
-            "ZombiePool": [
-              "RTID(camel_onehump@ZombieTypes)",
-              "RTID(camel_twohump@ZombieTypes)",
-              "RTID(mummy_armor2@ZombieTypes)",
-              "RTID(ra@ZombieTypes)"
-            ]
-          }
-        ],
-        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
-      }
-    },
-    {
-      "aliases": [
         "Wave1"
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
@@ -247,16 +455,6 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
-        "AdditionalPlantfood": 1,
-        "DynamicPlantfood": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          0
-        ],
         "Zombies": [
           {
             "Type": "RTID(mummy@ZombieTypes)"
@@ -273,12 +471,19 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
         "Zombies": [
           {
             "Type": "RTID(mummy_armor1@ZombieTypes)"
-          },
-          {
-            "Type": "RTID(mummy@ZombieTypes)"
           }
         ]
       }
@@ -289,10 +494,13 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
+        "AdditionalPlantfood": 0,
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(camel_onehump@ZombieTypes)"
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(ra@ZombieTypes)"
           }
         ]
       }
@@ -300,6 +508,20 @@
     {
       "aliases": [
         "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(pharaoh@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
@@ -321,21 +543,10 @@
             "Type": "RTID(mummy@ZombieTypes)"
           },
           {
-            "Type": "RTID(ra@ZombieTypes)"
-          }
-        ]
-      }
-    },
-    {
-      "aliases": [
-        "Wave7"
-      ],
-      "objclass": "SpawnZombiesJitteredWaveActionProps",
-      "objdata": {
-        "Zombies": [
+            "Type": "RTID(mummy@ZombieTypes)"
+          },
           {
-            "Row": "4",
-            "Type": "RTID(tomb_raiser@ZombieTypes)"
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
           }
         ]
       }
@@ -348,10 +559,16 @@
       "objdata": {
         "Zombies": [
           {
-            "Type": "RTID(ra@ZombieTypes)"
+            "Type": "RTID(mummy@ZombieTypes)"
           },
           {
             "Type": "RTID(camel_twohump@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(ra@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
           },
           {
             "Type": "RTID(mummy_armor1@ZombieTypes)"
@@ -365,28 +582,17 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
-        "AdditionalPlantfood": 1,
-        "DynamicPlantfood": [
-          1,
-          1,
-          1,
-          1,
-          0,
-          1,
-          0
-        ],
+        "AdditionalPlantfood": 0,
         "Zombies": [
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          },
           {
             "Type": "RTID(mummy_armor1@ZombieTypes)"
           },
           {
-            "Type": "RTID(ra@ZombieTypes)"
-          },
-          {
-            "Type": "RTID(mummy@ZombieTypes)"
-          },
-          {
-            "Type": "RTID(mummy@ZombieTypes)"
+            "Row": "4",
+            "Type": "RTID(mummy_armor2@ZombieTypes)"
           }
         ]
       }
@@ -397,13 +603,28 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
         "Zombies": [
           {
             "Type": "RTID(mummy@ZombieTypes)"
           },
           {
-            "Row": "2",
-            "Type": "RTID(tomb_raiser@ZombieTypes)"
+            "Type": "RTID(ra@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
           },
           {
             "Type": "RTID(ra@ZombieTypes)"
@@ -419,10 +640,17 @@
       "objdata": {
         "Zombies": [
           {
+            "Type": "RTID(ra@ZombieTypes)"
+          },
+          {
+            "Row": "3",
             "Type": "RTID(camel_twohump@ZombieTypes)"
           },
           {
-            "Type": "RTID(camel_twohump@ZombieTypes)"
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
           }
         ]
       }
@@ -430,6 +658,20 @@
     {
       "aliases": [
         "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(pharaoh@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
@@ -445,28 +687,22 @@
         ],
         "Zombies": [
           {
-            "Type": "RTID(mummy_armor1@ZombieTypes)"
-          }
-        ]
-      }
-    },
-    {
-      "aliases": [
-        "Wave13"
-      ],
-      "objclass": "SpawnZombiesJitteredWaveActionProps",
-      "objdata": {
-        "AdditionalPlantfood": 0,
-        "Zombies": [
+            "Type": "RTID(mummy@ZombieTypes)"
+          },
           {
-            "Row": "5",
-            "Type": "RTID(tomb_raiser@ZombieTypes)"
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
           },
           {
             "Type": "RTID(ra@ZombieTypes)"
           },
           {
-            "Type": "RTID(mummy_armor1@ZombieTypes)"
+            "Type": "RTID(ra@ZombieTypes)"
           }
         ]
       }
@@ -479,13 +715,17 @@
       "objdata": {
         "Zombies": [
           {
-            "Type": "RTID(mummy_armor2@ZombieTypes)"
-          },
-          {
             "Type": "RTID(mummy@ZombieTypes)"
           },
           {
             "Type": "RTID(mummy_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(mummy_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(ra@ZombieTypes)"
           }
         ]
       }
@@ -496,31 +736,28 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
-        "AdditionalPlantfood": 1,
-        "DynamicPlantfood": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          0
-        ],
+        "AdditionalPlantfood": 0,
         "Zombies": [
-          {
-            "Type": "RTID(mummy_armor1@ZombieTypes)"
-          },
           {
             "Type": "RTID(mummy@ZombieTypes)"
           },
           {
-            "Type": "RTID(tomb_raiser@ZombieTypes)"
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(ra@ZombieTypes)"
           },
           {
             "Type": "RTID(mummy@ZombieTypes)"
           },
           {
             "Type": "RTID(ra@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
           }
         ]
       }
@@ -531,149 +768,37 @@
       ],
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(tomb_raiser@ZombieTypes)"
+            "Row": "5",
+            "Type": "RTID(pharaoh@ZombieTypes)"
           },
           {
-            "Type": "RTID(camel_twohump@ZombieTypes)"
+            "Row": "1",
+            "Type": "RTID(pharaoh@ZombieTypes)"
           },
           {
             "Row": "2",
-            "Type": "RTID(mummy_armor1@ZombieTypes)"
-          },
-          {
-            "Row": "3",
             "Type": "RTID(camel_twohump@ZombieTypes)"
           },
           {
             "Row": "4",
-            "Type": "RTID(mummy_armor1@ZombieTypes)"
+            "Type": "RTID(camel_twohump@ZombieTypes)"
           },
           {
-            "Row": "5",
-            "Type": "RTID(tomb_raiser@ZombieTypes)"
+            "Type": "RTID(mummy_armor1@ZombieTypes)"
           }
         ]
-      }
-    },
-    {
-      "aliases": [
-        "EgyptSeedBank"
-      ],
-      "objclass": "SeedBankProperties",
-      "objdata": {
-        "CardDecks": {
-          "Recommended": [
-            {
-              "Name": {
-                "en": "Tomb Sweeping",
-                "zh": "扫墓"
-              },
-              "Leader": 5,
-              "Plants": [
-                "sunflower",
-                "bloomerang",
-                "wallnut",
-                "potatomine",
-                "iceburg",
-                "gravebuster"
-              ]
-            },
-            {
-              "Name": {
-                "en": "Perfect Partner",
-                "zh": "绝佳拍档"
-              },
-              "Leader": 4,
-              "Plants": [
-                "sunflower",
-                "bloomerang",
-                "wallnut",
-                "potatomine",
-                "iceweed",
-                "gravebuster"
-              ]
-            },
-            {
-              "Name": {
-                "en": "Retirement",
-                "zh": "退休生活"
-              },
-              "Leader": 0,
-              "Plants": [
-                "moonflower",
-                "dusklobber",
-                "magnifyinggrass",
-                "cherry_bomb",
-                "firegourd",
-                "primalpotatomine"
-              ]
-            },
-            {
-              "Name": {
-                "en": "Classic Choice",
-                "zh": "经典搭配"
-              },
-              "Leader": 2,
-              "Plants": [
-                "primalsunflower",
-                "goldleaf",
-                "wintermelon",
-                "solarsage",
-                "primalwallnut",
-                "guacodile"
-              ]
-            },
-            {
-              "Name": {
-                "en": "No Hardship",
-                "zh": "不吃苦"
-              },
-              "Leader": 4,
-              "Plants": [
-                "moonflower",
-                "jackolantern",
-                "cranjelly",
-                "gloomshroom",
-                "goldbloom",
-                "guacodile"
-              ]
-            }
-          ],
-          "Challenging": [
-            {
-              "Name": {
-                "en": "Stubborn",
-                "zh": "固执"
-              },
-              "Leader": 1,
-              "Plants": [
-                "sunflower",
-                "peashooter",
-                "cabbagepult",
-                "wallnut",
-                "potatomine",
-                "iceburg"
-              ]
-            },
-            {
-              "Name": {
-                "en": "Take Tailored Measures",
-                "zh": "对症下药"
-              },
-              "Leader": 1,
-              "HugeWaveGem": 1,
-              "Plants": [
-                "bloomerang",
-                "wallnut",
-                "potatomine"
-              ]
-            }
-          ]
-        },
-        "SelectionMethod": "chooser"
       }
     },
     {
@@ -682,8 +807,8 @@
       ],
       "objclass": "StormZombieSpawnerProps",
       "objdata": {
-        "ColumnEnd": 9,
-        "ColumnStart": 6,
+        "ColumnEnd": 8,
+        "ColumnStart": 5,
         "GroupSize": 2,
         "TimeBetweenGroups": 2,
         "Waves": "",
@@ -713,13 +838,10 @@
         "ColumnEnd": 9,
         "ColumnStart": 5,
         "GroupSize": 2,
-        "TimeBetweenGroups": 3,
+        "TimeBetweenGroups": 2,
         "Waves": "",
         "Type": "sandstorm",
         "Zombies": [
-          {
-            "Type": "RTID(mummy@ZombieTypes)"
-          },
           {
             "Type": "RTID(mummy@ZombieTypes)"
           },
@@ -741,8 +863,8 @@
       ],
       "objclass": "StormZombieSpawnerProps",
       "objdata": {
-        "ColumnEnd": 9,
-        "ColumnStart": 5,
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
         "GroupSize": 2,
         "TimeBetweenGroups": 3,
         "Waves": "",
