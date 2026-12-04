@@ -1,0 +1,408 @@
+{
+  "#comment": "Egypt Zomboss",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[PLAYERS_TRIP_TO_EGYPT]",
+        "FirstIntroNarrative": "EGYPT_INTRO_ZOMBOSS",
+        "FirstOutroNarrative": "EGYPT_OUTRO_ZOMBOSS",
+        "FirstRewardParam": "worldtrophy_egypt",
+        "FirstRewardType": "worldtrophy",
+        "ForceToWorldMap": true,
+        "LevelNumber": 32,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(ZombossIntro@LevelModules)",
+          "RTID(EgyptMowers@LevelModules)",
+          "RTID(Gravestones@CurrentLevel)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(ZombossBattle@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)"
+        ],
+        "MusicType": "MiniGame_A",
+        "Name": "[EGYPT_LEVEL_NAME]",
+        "NormalPresentTable": "egypt_normal_01",
+        "RepeatPlayForceToWorldMap": true,
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptNightStage@LevelModules)",
+        "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)",
+        "GameFeaturesToUnlock": [
+          "world_trophy_egypt"
+        ],
+        "LoadDefaultMusic": false
+      }
+    },
+    {
+      "aliases": [
+        "zombossmech_egypt_new"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "Properties": "RTID(zombossmech_egypt_new@CurrentLevel)",
+        "ZombieBasedOn": "zombossmech_egypt"
+      }
+    },
+    {
+			"aliases": [
+				"zombossmech_egypt_new"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"MissileType": "zomboss_missile_egypt",
+				"CannotBeEnlightenedBySolarSage": true,
+				"ImmuneToSweetPotato": true,
+				"ImmuneToShrinkingViolet": true,
+				"IgnoredBySnapPea": true,
+				"ZombieSort": "Zomboss",
+				"CannotBeGrabbedByPtero": true,
+				"CannotBeDetectedByPowerToss": true,
+				"CannotBeDraggedByTangleKelp": true,
+				"CannotBeTossedByCitron": true,
+				"CannotBeDetectedBySapfling": true,
+				"CannotBeSwallowedByChomper": true,
+				"ChiliStunDurationMult": 0,
+				"CannotCarryPlantfoodsInWaves": true,
+				"FoeEatDamageReflectPct": 0.5,
+				"LivesInDeepWater": true,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"ImmuneToGarlic": true,
+				"WavePointCost": 100,
+				"Weight": 0,
+				"HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+				"AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+				"ZombossMechLevel": 0,
+				"ZombossStages": [
+					{
+						"Actions": [
+							{
+								"actionName": "walk",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 6,
+								"repeatMax": 3,
+								"repeatMin": 2
+							},
+							{
+								"actionName": "shoot",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 6,
+								"repeatMax": 2,
+								"repeatMin": 1
+							},
+							{
+								"actionName": "summon",
+								"summonProps": {
+									"zombieList": [
+										"mummy",
+										"mummy_armor1",
+										"mummy_armor2",
+                                        "tomb_raiser",
+										"ra"
+									],
+									"pointMin": 300,
+									"pointMax": 1200
+								},
+								"weight": 12,
+								"repeatMax": 2,
+								"repeatMin": 2
+							}
+						],
+						"AnimRateModifier": 1,
+						"ChilledDurationFromFrozen": 10,
+						"DamageIndexFull": 0,
+						"DamageIndexHalf": 0,
+						"HitPoints": 4000,
+						"MaxIdleTime": 1,
+						"MinIdleTime": 0.5,
+						"StunDamageScale": 1.5,
+						"StunStaggerBackMovement": 1,
+						"StunStaggerBackTime": 0.4,
+						"StunTime": 4
+					},
+					{
+						"Actions": [
+							{
+								"actionName": "walk",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 4,
+								"repeatMax": 3,
+								"repeatMin": 2
+							},
+							{
+								"actionName": "rush",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 8,
+								"repeatMax": 1,
+								"repeatMin": 1
+							},
+							{
+								"actionName": "shoot",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 8,
+								"repeatMax": 2,
+								"repeatMin": 2
+							},
+							{
+								"actionName": "summon",
+								"summonProps": {
+									"zombieList": [
+										"mummy",
+										"explorer",
+										"mummy_armor2",
+										"camel_onehump"
+									],
+									"pointMin": 1200,
+									"pointMax": 1800
+								},
+								"weight": 14,
+								"repeatMax": 2,
+								"repeatMin": 2
+							}
+						],
+						"AnimRateModifier": 1.1,
+						"ChilledDurationFromFrozen": 10,
+						"DamageIndexFull": 3,
+						"DamageIndexHalf": 3,
+						"HitPoints": 8000,
+						"MaxIdleTime": 0.5,
+						"MinIdleTime": 0.5,
+						"StunDamageScale": 1.5,
+						"StunStaggerBackMovement": 1,
+						"StunStaggerBackTime": 0.4,
+						"StunTime": 3.5
+					},
+					{
+						"Actions": [
+							{
+								"actionName": "walk",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 0,
+								"repeatMax": 3,
+								"repeatMin": 2
+							},
+							{
+								"actionName": "summon",
+								"summonProps": {
+									"zombieList": [
+										"egypt_imp",
+										"mummy_armor1",
+										"mummy_armor2",
+										"pharaoh",
+										"egypt_gargantuar"
+									],
+									"pointMin": 1800,
+									"pointMax": 2400
+								},
+								"weight": 12,
+								"repeatMax": 2,
+								"repeatMin": 2
+							},
+							{
+								"actionName": "rush",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 5,
+								"repeatMax": 1,
+								"repeatMin": 1
+							},
+							{
+								"actionName": "shoot",
+								"summonProps": {
+									"zombieList": [],
+									"pointMin": 1000,
+									"pointMax": 2000
+								},
+								"weight": 5,
+								"repeatMax": 1,
+								"repeatMin": 1
+							}
+						],
+						"AnimRateModifier": 1.25,
+						"ChilledDurationFromFrozen": 10,
+						"DamageIndexFull": 6,
+						"DamageIndexHalf": 6,
+						"HitPoints": 6000,
+						"MaxIdleTime": 0.5,
+						"MinIdleTime": 0.2,
+						"StunDamageScale": 1.5,
+						"StunStaggerBackMovement": 1,
+						"StunStaggerBackTime": 0.4,
+						"StunTime": 3
+					}
+				]
+			}
+		},
+    {
+      "aliases": [
+        "ZombossBattle"
+      ],
+      "objclass": "ZombossBattleModuleProperties",
+      "objdata": {
+        "ReservedColumnCount": 2,
+        "ZombossMechType": "zombossmech_egypt_new",
+        "ZombossDeathRow": 3,
+        "ZombossDeathColumn": 5,
+        "ZombossSpawnGridPosition": {
+          "mX": 6,
+          "mY": 3
+        }
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "Delay": 2,
+            "MaxPackets": 0
+          },
+          {
+            "Delay": 3,
+            "MaxPackets": 2
+          },
+          {
+            "Delay": 5,
+            "MaxPackets": 4
+          },
+          {
+            "Delay": 8,
+            "MaxPackets": 8
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "MaxCount": 10,
+            "MaxWeightFactor": 0,
+            "MinCount": 5,
+            "MinWeightFactor": 2,
+            "PlantType": "bloomerang",
+            "Weight": 15
+          },
+          {
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+			"MinCount": 3,
+            "MinWeightFactor": 3,
+            "PlantType": "bonkchoy",
+            "Weight": 10
+          },
+          {
+            "MaxCount": 1,
+            "MaxWeightFactor": 0,
+            "MinCount": 1,
+            "MinWeightFactor": 2,
+            "PlantType": "gravebuster",
+            "Weight": 7
+          },
+          {
+            "MaxCount": 2,
+            "MaxWeightFactor": 0.1,
+            "MinCount": 1,
+            "MinWeightFactor": 2,
+            "PlantType": "iceburg",
+            "Weight": 10
+          },
+		  {
+            "MaxCount": 2,
+            "MaxWeightFactor": 0,
+            "MinCount": 1,
+            "MinWeightFactor": 3,
+            "PlantType": "potatomine",
+            "Weight": 10
+          },
+          {
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "MinCount": 3,
+            "MinWeightFactor": 2,
+            "PlantType": "repeater",
+            "Weight": 15
+          },
+          {
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "PlantType": "cabbagepult",
+            "Weight": 15
+          },
+          {
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+			"MinCount": 3,
+            "MinWeightFactor": 3,
+            "PlantType": "iceweed",
+            "Weight": 10
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "Waves": []
+      }
+    },
+    {
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "GravestoneCount": 5,
+        "SpawnColumnEnd": 6,
+        "SpawnColumnStart": 6
+      }
+    }
+  ],
+  "version": 1
+}
