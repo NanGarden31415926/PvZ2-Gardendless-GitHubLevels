@@ -21,7 +21,7 @@
                 ],
                 "Name": "[KONGFU_LEVEL_NAME]",
                 "WrittenBy": "煎饼Minvia",
-                "StageModule": "RTID(KongfuStage@LevelModules)",
+                "StageModule": "RTID(KongfuVeteranStage@LevelModules)",
         "MarkdownMultiLanguage": {
           "zh": [
             "# 关卡说明",
@@ -157,45 +157,9 @@
             "objclass": "WaveManagerModuleProperties",
             "objdata": {
                 "DynamicZombies": [
-                    {
-                        "PointIncrementPerWave": -40,
-                        "StartingPoints": -100,
-                        "StartingWave": 3,
-                        "ZombiePool": [
-                            "RTID(monk_imp@ZombieTypes)",
-                            "RTID(monk_blade@ZombieTypes)",
-                            "RTID(kongfu_bronze_strong@ZombieTypes)",
-                            "RTID(abbot_torch@ZombieTypes)",
-                            "RTID(monk_armor1@ZombieTypes)",
-                            "RTID(abbot_armor2@ZombieTypes)"
-                        ]
-                    },
-                    {
-                        "PointIncrementPerWave": -25,
-                        "StartingPoints": -100,
-                        "StartingWave": 4,
-                        "ZombiePool": [
-                            "RTID(monk_imp@ZombieTypes)",
-                            "RTID(monk_blade@ZombieTypes)",
-                            "RTID(kongfu_bronze_strong@ZombieTypes)",
-                            "RTID(abbot_torch@ZombieTypes)",
-                            "RTID(monk_armor1@ZombieTypes)",
-                            "RTID(abbot_armor2@ZombieTypes)"
-                        ]
-                    },
-                    {
-                        "PointIncrementPerWave": -10,
-                        "StartingPoints": -100,
-                        "StartingWave": 5,
-                        "ZombiePool": [
-                            "RTID(monk_imp@ZombieTypes)",
-                            "RTID(monk_blade@ZombieTypes)",
-                            "RTID(kongfu_bronze_strong@ZombieTypes)",
-                            "RTID(abbot_torch@ZombieTypes)",
-                            "RTID(monk_armor1@ZombieTypes)",
-                            "RTID(abbot_armor2@ZombieTypes)"
-                        ]
-                    },
+                    {},
+                    {},
+                    {},
                     {},
                     {
                         "PointIncrementPerWave": 40,
@@ -244,30 +208,26 @@
             ],
             "objclass": "WaveManagerProperties",
             "objdata": {
-                "FlagWaveVeteranOverrideTypes": [
-                    1,
-                    1,
-                    1,
-                    1
-                ],
                 "FlagWaveInterval": 4,
                 "WaveCount": 16,
                 "WaveSpendingPointIncrement": 100,
                 "WaveSpendingPoints": 100,
+                "SuppressFlagZombie": true,
                 "Waves": [
                     [
-                        "RTID(Wave1@CurrentLevel)"
+                        "RTID(Random135@CurrentLevel)"
                     ],
                     [
-                        "RTID(Wave2@CurrentLevel)"
+                        "RTID(Random135@CurrentLevel)"
                     ],
                     [
-                        "RTID(Wave3@CurrentLevel)"
+                        "RTID(Random24@CurrentLevel)",
+                        "RTID(Wave3Scheduler@CurrentLevel)"
                     ],
                     [
                         "RTID(Wave4@CurrentLevel)",
                         "RTID(Wave4Event0@CurrentLevel)",
-                        "RTID(Wave4LawnRift@CurrentLevel)"
+                        "RTID(Flag1@CurrentLevel)"
                     ],
                     [
                         "RTID(Wave5@CurrentLevel)",
@@ -278,12 +238,14 @@
                         "RTID(Wave6GravestoneEvent0@CurrentLevel)"
                     ],
                     [
-                        "RTID(Wave7@CurrentLevel)",
+                        "RTID(Random13@CurrentLevel)",
+                        "RTID(Wave7Scheduler@CurrentLevel)",
                         "RTID(Wave7GravestoneEvent0@CurrentLevel)"
                     ],
                     [
                         "RTID(Wave8@CurrentLevel)",
-                        "RTID(Wave8LawnRift@CurrentLevel)"
+                        "RTID(Wave8Scheduler@CurrentLevel)",
+                        "RTID(Flag2@CurrentLevel)"
                     ],
                     [
                         "RTID(Wave9@CurrentLevel)",
@@ -300,7 +262,7 @@
                     [
                         "RTID(Wave12@CurrentLevel)",
                         "RTID(Wave12QigongStrikeEvent0@CurrentLevel)",
-                        "RTID(Wave12LawnRift@CurrentLevel)"
+                        "RTID(Flag3@CurrentLevel)"
                     ],
                     [
                         "RTID(Wave13@CurrentLevel)",
@@ -308,6 +270,7 @@
                     ],
                     [
                         "RTID(Wave14@CurrentLevel)",
+                        "RTID(Wave14Scheduler@CurrentLevel)",
                         "RTID(Wave14GravestoneEvent0@CurrentLevel)"
                     ],
                     [
@@ -315,7 +278,8 @@
                         "RTID(Wave15QigongStrikeEvent0@CurrentLevel)"
                     ],
                     [
-                        "RTID(Wave16@CurrentLevel)"
+                        "RTID(Wave16@CurrentLevel)",
+                        "RTID(Flag4@CurrentLevel)"
                     ]
                 ]
             }
@@ -538,50 +502,6 @@
         },
         {
             "aliases": [
-                "Wave1"
-            ],
-            "objclass": "SpawnZombiesJitteredWaveActionProps",
-            "objdata": {
-                "Zombies": [
-                    {
-                        "Row": "1",
-                        "Type": "RTID(kongfu_armor1@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(abbot_armor2@ZombieTypes)"
-                    },
-                    {
-                        "Row": "5",
-                        "Type": "RTID(monk_armor1@ZombieTypes)"
-                    }
-                ]
-            }
-        },
-        {
-            "aliases": [
-                "Wave2"
-            ],
-            "objclass": "SpawnZombiesJitteredWaveActionProps",
-            "objdata": {
-                "Zombies": [
-                    {
-                        "Row": "1",
-                        "Type": "RTID(kongfu_armor1@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(abbot_armor2@ZombieTypes)"
-                    },
-                    {
-                        "Row": "5",
-                        "Type": "RTID(monk_armor1@ZombieTypes)"
-                    }
-                ]
-            }
-        },
-        {
-            "aliases": [
                 "Wave3"
             ],
             "objclass": "SpawnZombiesJitteredWaveActionProps",
@@ -589,20 +509,35 @@
                 "Zombies": [
                     {
                         "Row": "2",
-                        "Type": "RTID(kongfu_armor1@ZombieTypes)"
-                    },
-                    {
-                        "Row": "2",
                         "Type": "RTID(abbot_fan@ZombieTypes)"
-                    },
-                    {
-                        "Row": "4",
-                        "Type": "RTID(monk_armor1@ZombieTypes)"
                     },
                     {
                         "Row": "4",
                         "Type": "RTID(abbot_fan@ZombieTypes)"
                     }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3Scheduler"
+            ],
+            "objclass": "WaveSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 2,
+                    "Min": 2
+                },
+                "TimeBetween": {
+                    "Max": 50,
+                    "Min": 50
+                },
+                "Repeat": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "Events": [
+                    "RTID(Wave3@CurrentLevel)"
                 ]
             }
         },
@@ -638,18 +573,6 @@
                         "Type": "RTID(abbot_fan@ZombieTypes)"
                     }
                 ]
-            }
-        },
-        {
-            "aliases": [
-                "Wave4LawnRift"
-            ],
-            "objclass": "LawnRiftProps",
-            "objdata": {
-                "LifeSpan": 0,
-                "TargetStage": "RTID(MonkStage@LevelModules)",
-                "RemoveTide": false,
-                "ActivateTide": false
             }
         },
         {
@@ -737,20 +660,35 @@
                 "Zombies": [
                     {
                         "Row": "1",
-                        "Type": "RTID(abbot_armor2@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(monk_armor1@ZombieTypes)"
-                    },
-                    {
-                        "Row": "1",
                         "Type": "RTID(abbot_fan@ZombieTypes)"
                     },
                     {
                         "Row": "3",
                         "Type": "RTID(abbot_fan@ZombieTypes)"
                     }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7Scheduler"
+            ],
+            "objclass": "WaveSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 2,
+                    "Min": 2
+                },
+                "TimeBetween": {
+                    "Max": 50,
+                    "Min": 50
+                },
+                "Repeat": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "Events": [
+                    "RTID(Wave7@CurrentLevel)"
                 ]
             }
         },
@@ -770,40 +708,8 @@
                         "Type": "RTID(abbot_fan@ZombieTypes)"
                     },
                     {
-                        "Row": "5",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "4",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "2",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "1",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "5",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
                         "Row": "3",
                         "Type": "RTID(kongfu_gong@ZombieTypes)"
-                    },
-                    {
-                        "Row": "1",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
                     },
                     {
                         "Row": "2",
@@ -818,14 +724,55 @@
         },
         {
             "aliases": [
-                "Wave8LawnRift"
+                "Wave8Add0"
             ],
-            "objclass": "LawnRiftProps",
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
             "objdata": {
-                "LifeSpan": 0,
-                "TargetStage": "RTID(AbbotStage@LevelModules)",
-                "RemoveTide": false,
-                "ActivateTide": false
+                "Zombies": [
+                    {
+                        "Row": "5",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8Scheduler"
+            ],
+            "objclass": "WaveSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 2,
+                    "Min": 2
+                },
+                "TimeBetween": {
+                    "Max": 4,
+                    "Min": 4
+                },
+                "Repeat": {
+                    "Max": 2,
+                    "Min": 2
+                },
+                "Events": [
+                    "RTID(Wave8Add0@CurrentLevel)"
+                ]
             }
         },
         {
@@ -1004,18 +951,6 @@
         },
         {
             "aliases": [
-                "Wave12LawnRift"
-            ],
-            "objclass": "LawnRiftProps",
-            "objdata": {
-                "LifeSpan": 0,
-                "TargetStage": "RTID(KongfuVeteranStage@LevelModules)",
-                "RemoveTide": false,
-                "ActivateTide": false
-            }
-        },
-        {
-            "aliases": [
                 "Wave13"
             ],
             "objclass": "SpawnZombiesJitteredWaveActionProps",
@@ -1068,33 +1003,54 @@
                         "Type": "RTID(kongfu_bronze_strong@ZombieTypes)"
                     },
                     {
-                        "Row": "1",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "1",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "3",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "4",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
-                        "Row": "4",
-                        "Type": "RTID(monk_imp@ZombieTypes)"
-                    },
-                    {
                         "Row": "3",
                         "Type": "RTID(abbot_chi@ZombieTypes)"
                     }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave14Add0"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(monk_imp@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave14Scheduler"
+            ],
+            "objclass": "WaveSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "TimeBetween": {
+                    "Max": 3,
+                    "Min": 3
+                },
+                "Repeat": {
+                    "Max": 4,
+                    "Min": 4
+                },
+                "Events": [
+                    "RTID(Wave14Add0@CurrentLevel)"
                 ]
             }
         },
@@ -1208,12 +1164,369 @@
         },
         {
             "aliases": [
+                "Flag1"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(FlagKongfu@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Flag2"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(FlagMonk@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Flag3"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(FlagAbbot@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Flag4"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(FlagKongfu@CurrentLevel)",
+                    "RTID(FlagMonk@CurrentLevel)",
+                    "RTID(FlagAbbot@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FlagKongfu"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_flag_veteran@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FlagMonk"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(monk_flag_veteran@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FlagAbbot"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(abbot_flag_veteran@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Random135"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(3ZombiesGroup1@CurrentLevel)",
+                    "RTID(3ZombiesGroup2@CurrentLevel)",
+                    "RTID(3ZombiesGroup3@CurrentLevel)",
+                    "RTID(3ZombiesGroup4@CurrentLevel)",
+                    "RTID(3ZombiesGroup5@CurrentLevel)",
+                    "RTID(3ZombiesGroup6@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "3ZombiesGroup1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 1
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 3
+                    },
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "3ZombiesGroup2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 3
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 5
+                    },
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "3ZombiesGroup3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 5
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 1
+                    },
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 3
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "3ZombiesGroup4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 5
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 3
+                    },
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "3ZombiesGroup5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 3
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 1
+                    },
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "3ZombiesGroup6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 1
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 5
+                    },
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 3
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Random24"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(2ZombiesGroup1@CurrentLevel)",
+                    "RTID(2ZombiesGroup2@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "2ZombiesGroup1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 2
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 4
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "2ZombiesGroup2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(kongfu_armor1@ZombieTypes)",
+                        "Row": 4
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 2
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Random13"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 1,
+                    "Max": 1
+                },
+                "Events": [
+                    "RTID(2ZombiesGroup3@CurrentLevel)",
+                    "RTID(2ZombiesGroup4@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "2ZombiesGroup3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 1
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 3
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "2ZombiesGroup4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(abbot_armor2@ZombieTypes)",
+                        "Row": 3
+                    },
+                    {
+                        "Type": "RTID(monk_armor1@ZombieTypes)",
+                        "Row": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
                 "Wave4Event0"
             ],
             "objclass": "RaidingPartyZombieSpawnerProps",
             "objdata": {
                 "GroupSize": 2,
-                "SwashbucklerCount":8,
+                "SwashbucklerCount": 8,
                 "TimeBetweenGroups": 1.5,
                 "ZombieType": "RTID(kongfu_rocket_imp@ZombieTypes)",
                 "WaveStartMessage": "[WARNING_ROCKET_STRIKE]"
@@ -1299,7 +1612,7 @@
                         "Columns": [
                             2
                         ],
-                        "Delay": 4
+                        "Delay": 1
                     },
                     {
                         "Type": "abbot_imp",
@@ -1309,7 +1622,7 @@
                         "Columns": [
                             2
                         ],
-                        "Delay": 4
+                        "Delay": 1
                     },
                     {
                         "Type": "abbot_imp",
