@@ -1,0 +1,389 @@
+{
+    "#comment": "Cowboy Zomboss",
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_WEST]",
+                "FirstIntroNarrative": "COWBOY_35_INTRO",
+                "FirstOutroNarrative": "COWBOY_35_OUTRO",
+                "ForceToWorldMap": true,
+                "GameFeaturesToUnlock": [
+                    "world_trophy_cowboy"
+                ],
+                "LevelNumber": 42,
+                "LoadDefaultMusic": false,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(ZombossIntro@LevelModules)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(ZombossBattle@CurrentLevel)",
+                    "RTID(CowboyRails@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)"
+                ],
+                "MusicType": "MiniGame_A",
+                "Name": "[WEST_LEVEL_NAME]",
+                "NormalPresentTable": "cowboy_normal_01",
+                "RepeatPlayForceToWorldMap": true,
+                "ShinyPresentTable": "cowboy_shiny_01",
+                "StageModule": "RTID(WestStage@LevelModules)",
+                "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "CowboyRails"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_cowboy",
+                "Railcarts": [
+                    {
+                        "Column": 0,
+                        "Row": 0
+                    },
+                    {
+                        "Column": 1,
+                        "Row": 1
+                    },
+                    {
+                        "Column": 2,
+                        "Row": 2
+                    },
+                    {
+                        "Column": 3,
+                        "Row": 3
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 0,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 1,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 2,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 3,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 2,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 4,
+                        "MaxPackets": 2
+                    },
+                    {
+                        "Delay": 8,
+                        "MaxPackets": 4
+                    },
+                    {
+                        "Delay": 12,
+                        "MaxPackets": 8
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "MaxCount": 4,
+                        "MaxWeightFactor": 0.1,
+                        "PlantType": "lightningreed",
+                        "Weight": 20
+                    },
+                    {
+                        "MaxCount": 20,
+                        "MaxWeightFactor": 0.1,
+                        "PlantType": "lightningreedbaby",
+                        "Weight": 100
+                    },
+                    {
+                        "MaxCount": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "iceburg",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "hypnoshroom",
+                        "Weight": 7
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "wallnut",
+                        "Weight": 15
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattle"
+            ],
+            "objclass": "ZombossBattleModuleProperties",
+            "objdata": {
+                "ReservedColumnCount": 2,
+                "ZombossDeathColumn": 5,
+                "ZombossDeathRow": 3,
+                "ZombossMechType": "zombossmech_cowboy2",
+                "ZombossSpawnGridPosition": {
+                    "mX": 6,
+                    "mY": 3
+                }
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_cowboy2"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(zombossmech_cowboy2@CurrentLevel)",
+                "ZombieBasedOn": "zombossmech_cowboy2"
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_cowboy2"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "MissileType": "zomboss_missile_cowboy",
+                "CannotBeEnlightenedBySolarSage": true,
+                "ImmuneToSweetPotato": true,
+                "ImmuneToShrinkingViolet": true,
+                "ZombieSort": "Zomboss",
+                "IgnoredBySnapPea": true,
+                "CannotBeGrabbedByPtero": true,
+                "CannotBeDetectedByPowerToss": true,
+                "CannotBeDraggedByTangleKelp": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeDetectedBySapfling": true,
+                "CannotBeSwallowedByChomper": true,
+                "ChiliStunDurationMult": 0,
+                "CannotCarryPlantfoodsInWaves": true,
+                "FoeEatDamageReflectPct": 0.5,
+                "LivesInDeepWater": true,
+                "WalkSPS": 0.185,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "ImmuneToGarlic": true,
+                "WavePointCost": 100,
+                "Weight": 0,
+                "HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+                "AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+                "ZombossMechLevel": 1,
+                "ZombossStages": [
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 3,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "cowboy_armor4",
+                                        "cowboy_armor2",
+                                        "chicken_farmer"
+                                    ],
+                                    "pointMin": 2700,
+                                    "pointMax": 3200,
+									"plantfoodchance": 0.05
+                                },
+                                "weight": 18,
+                                "repeatMax": 3,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1,
+                        "ChilledDurationFromFrozen": 7,
+                        "DamageIndexFull": 0,
+                        "DamageIndexHalf": 2,
+                        "HitPoints": 8000,
+                        "MaxIdleTime": 0.5,
+                        "MinIdleTime": 0.3,
+                        "StunDamageScale": 2,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 3
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "west_bull_veteran",
+                                        "cowboy_armor4",
+                                        "cowboy_armor2",
+                                        "prospector",
+                                        "piano"
+                                    ],
+                                    "pointMin": 4000,
+                                    "pointMax": 5500,
+									"plantfoodchance": 0.1
+                                },
+                                "weight": 18,
+                                "repeatMax": 3,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 10,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.25,
+                        "ChilledDurationFromFrozen": 7,
+                        "DamageIndexFull": 3,
+                        "DamageIndexHalf": 4,
+                        "HitPoints": 12000,
+                        "MaxIdleTime": 1,
+                        "MinIdleTime": 0.5,
+                        "StunDamageScale": 1.5,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 2
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 3,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "cowboy_gargantuar",
+                                        "chicken_farmer",
+                                        "cowboy_armor2",
+                                        "west_bull_veteran"
+                                    ],
+                                    "pointMin": 6500,
+                                    "pointMax": 7500
+                                },
+                                "weight": 18,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 10,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.5,
+                        "ChilledDurationFromFrozen": 7,
+                        "DamageIndexFull": 5,
+                        "DamageIndexHalf": 6,
+                        "HitPoints": 10000,
+                        "MaxIdleTime": 0.5,
+                        "MinIdleTime": 0.2,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "Waves": []
+            }
+        }
+    ],
+    "version": 1
+}
