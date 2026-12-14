@@ -1,0 +1,553 @@
+{
+  "#comment": "Loose but Never Miss",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "FirstOutroNarrative": "EditorFirstOutroNarrative",
+        "NameMultilanguage": {
+            "en": "Loose but Never Miss",
+            "zh": "百密一疏"
+        },
+        "Description": "Solve the Puzzle!",
+        "StartingSun": 125,
+        "StageModule": "RTID(PaddysStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(ProtectThePlant@CurrentLevel)",
+          "RTID(InitialGridItems@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)",
+          "RTID(FrozenZombiePlacement@CurrentLevel)"
+        ],
+        "WrittenBy": "fakeman",
+        "MusicType": "MiniGame_B"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(KillZombies@CurrentLevel)",
+            "RTID(SunUsed@CurrentLevel)",
+            "RTID(PlantsLost@CurrentLevel)",
+            "RTID(BeatTheLevel@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "KillZombies"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "Time": 999,
+        "ZombiesToKill": 11
+      }
+    },
+    {
+      "aliases": [
+        "SunUsed"
+      ],
+      "objclass": "StarChallengeSunUsedProps",
+      "objdata": {
+        "MaximumSun": 100
+      }
+    },
+    {
+      "aliases": [
+        "PlantsLost"
+      ],
+      "objclass": "StarChallengePlantsLostProps",
+      "objdata": {
+        "MaximumPlantsLost": 12
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 1,
+        "Plants": [
+          {
+            "GridX": 6,
+            "GridY": 2,
+            "PlantType": "escaperoot"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "PresetPlantList": [
+          {
+            "PlantType": "squash",
+            "Level": -1
+          },
+          {
+            "PlantType": "stunion",
+            "Level": -1
+          },
+          {
+            "PlantType": "hotpotato",
+            "Level": -1
+          },
+          {
+            "PlantType": "hotpotato",
+            "Level": -1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 2,
+        "WaveCount": 1,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1ParachuteRainEvent0@CurrentLevel)"
+          ]
+        ],
+        "SuppressFlagZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave1ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 2,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 3,
+            "Type": "kongfu_armor4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialGridItems"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 7,
+            "GridY": 0,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 7,
+            "GridY": 4,
+            "TypeName": "slider_up"
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 4,
+            "GridY": 1,
+            "TypeName": "slider_up"
+          },
+          {
+            "GridX": 3,
+            "GridY": 0,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "slider_up"
+          },
+          {
+            "GridX": 3,
+            "GridY": 4,
+            "TypeName": "slider_up"
+          },
+          {
+            "GridX": 4,
+            "GridY": 3,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "potholepool"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 6,
+            "GridY": 0,
+            "TypeName": "electriccurrant"
+          },
+          {
+            "GridX": 6,
+            "GridY": 4,
+            "TypeName": "electriccurrant"
+          },
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "electriccurrant"
+          },
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "TypeName": "electriccurrant"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "electriccurrant"
+          },
+          {
+            "GridX": 2,
+            "GridY": 4,
+            "TypeName": "electriccurrant"
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "iceburg"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenZombiePlacement"
+      ],
+      "objclass": "InitialZombieProperties",
+      "objdata": {
+        "InitialZombiePlacements": [
+          {
+            "Condition": "icecubed",
+            "GridX": 7,
+            "GridY": 3,
+            "TypeName": "chicken_farmer_local_1"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 4,
+            "TypeName": "future_protector"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 3,
+            "TypeName": "tutorial_gargantuar"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 7,
+            "GridY": 2,
+            "TypeName": "iceage_armor2"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 0,
+            "TypeName": "lostcity_crystalskull_local_1"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 1,
+            "TypeName": "future_protector"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "chicken_farmer_local_1"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 2,
+            "TypeName": "west_bull_veteran"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "future_jetpack_veteran_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(future_jetpack_veteran_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "future_jetpack_veteran"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "future_jetpack_veteran_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 125,
+        "ImmuneToSweetPotato": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "WalkSPS": 9,
+        "EatDPS": 15000,
+        "Toughness": 3900000,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 450,
+        "Weight": 4000,
+        "HitRect": "RTID(FutureJetpackHitRect@RectangleProps)",
+        "AttackRect": "RTID(FutureJetpackAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ChickenTypeName": "future_jetpack_veteran_local_1",
+        "ChickeningDuration": 2,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.2,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "lostcity_lostpilot_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(lostcity_lostpilot_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "lostcity_lostpilot"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "lostcity_lostpilot_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "PlacedLeft": true,
+        "HangingNoEatTimeUntilDrop": 240,
+        "WalkSPS": 0.185,
+        "EatDPS": 0,
+        "Toughness": 350000000000,
+        "WavePointCost": 150,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "ZombiesToBringWith": []
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "lostcity_crystalskull_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(lostcity_crystalskull_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "lostcity_crystalskull"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "lostcity_crystalskull_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 150,
+        "MaxAbsorbValue": 250,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 250,
+        "LaserBeamDamage": 4001,
+        "LaserBeamLength": 220,
+        "LaserCooldownTime": 0.1,
+        "ChargingTime": 0.1,
+        "ChargingTimeDecrementPer50Sun": 0.2,
+        "WavePointCost": 500,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "en": "We are trapped in this puzzle.",
+                "zh": "我们被困在了这个谜题中。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "en": ""
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "en": "Some super-fast future jetpack veterans are tied on the chicken farmer's body.",
+                "zh": "牧鸡僵尸身上绑着一些飞速的宇航员僵尸。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "en": "The crystalskull zombie will attack immediately as soon as he finds a target.",
+                "zh": "水晶头骨僵尸会在发现目标后立即攻击。"
+
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "en": "What's more,we have to be quicker.",
+                "zh": "而且，我们必须加快速度。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "en": "The lostpilot zombie will fall into water in 4 minutes.We will lose if there are no zombies on the lawn and the puzzle haven't been solved.",
+                "zh": "失事飞行员僵尸将在4分钟后落水。如果场上没有僵尸，而我们又没能解开谜题，将会直接失败。"
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "en": "Good job!It's time to leave here.",
+                "zh": "干得漂亮！是时候离开这里了。"
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstOutroNarrative"
+      ]
+    }
+  ]
+}
