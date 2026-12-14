@@ -1,0 +1,818 @@
+{
+    "#comment": "Lost City 49",
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOSTCITY]",
+                "LevelNumber": 42,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(LastStand@CurrentLevel)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)"
+                ],
+                "WrittenBy": "砹化钫FrAt",
+                "NameMultiLanguage": {
+                    "en": "Lost City Calamity: Night 7",
+                    "zh": "遗落古城的灾难：第7晚"
+                },
+                "StageModule": "RTID(LostCityNightStage@LevelModules)",
+                "MusicType": "MiniGame_A"
+            }
+        },
+        {
+            "aliases": [
+                "LastStand"
+            ],
+            "objclass": "LastStandMinigameProperties",
+            "objdata": {
+                "StartingPlantfood": 3,
+                "StartingSun": 2000
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "ExcludeListSunProducers": "true",
+                "PlantExcludeList": [
+                    "umbrellaleaf",
+                    "blover",
+                    "puffshroom",
+                    "iceburg",
+                    "gravebuster",
+                    "toadstool",
+                    "goldleaf",
+                    "stallia"
+                ],
+                "SelectionMethod": "chooser"
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [
+                    {
+                    },
+                    {
+                    },
+                    {
+                    },
+                    {},
+                    {
+                        "PointIncrementPerWave": 20,
+                        "StartingPoints": 200,
+                        "StartingWave": 5,
+                        "ZombiePool": [
+                            "RTID(lostcity_armor1@ZombieTypes)",
+                            "RTID(lostcity_armor2@ZombieTypes)",
+                            "RTID(lostcity_armor4@ZombieTypes)",
+                            "RTID(lostcity_crystalskull@ZombieTypes)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": 60,
+                        "StartingPoints": 400,
+                        "StartingWave": 4,
+                        "ZombiePool": [
+                            "RTID(lostcity_armor1@ZombieTypes)",
+                            "RTID(lostcity_armor2@ZombieTypes)",
+                            "RTID(lostcity_armor4@ZombieTypes)",
+                            "RTID(lostcity_crystalskull@ZombieTypes)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": 100,
+                        "StartingPoints": 600,
+                        "StartingWave": 3,
+                        "ZombiePool": [
+                            "RTID(lostcity_armor2@ZombieTypes)",
+                            "RTID(lostcity_armor4@ZombieTypes)",
+                            "RTID(lostcity_crystalskull@ZombieTypes)"
+                        ]
+                    }
+                ],
+                "ManualStartup": true,
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+			"aliases":[
+				"lostcity_vet_armor1"
+			],
+			"objclass":"ArmorType",
+			"objdata":{
+				"Properties":"RTID(lostcity_vet_armor1@CurrentLevel)",
+				"ArmorBasedOn":"lostcity_armor1"
+			}
+		},
+		{
+			"aliases":[
+				"lostcity_vet_armor2"
+			],
+			"objclass":"ArmorType",
+			"objdata":{
+				"Properties":"RTID(lostcity_vet_armor2@CurrentLevel)",
+				"ArmorBasedOn":"lostcity_armor2"
+			}
+		},
+		{
+			"aliases":[
+				"lostcity_vet_armor1"
+			],
+			"objclass":"ArmorProperties",
+			"objdata":{
+				"isMetal":false,
+				"isIce":false,
+				"Toughness":1850,
+				"BowlingLevel":1
+			}
+		},
+		{
+			"aliases":[
+				"lostcity_vet_armor2"
+			],
+			"objclass":"ArmorProperties",
+			"objdata":{
+				"isMetal":true,
+				"isIce":false,
+				"Toughness":5500,
+				"BowlingLevel":2
+			}
+		},
+		{
+			"aliases":[
+				"lostcity_veteran"
+			],
+			"objclass":"ZombieType",
+			"objdata":{
+				"Properties":"RTID(lostcity_veteran@CurrentLevel)",
+				"ZombieBasedOn":"lostcity"
+			}
+		},
+		{
+			"objclass":"ZombieProperties",
+			"aliases":[
+				"lostcity_veteran"
+			],
+			"objdata":{
+				"SpawnedScale":1.25,
+				"ZombieSort":"Gargantuar",
+				"BugToughness":0,
+				"WalkSPS":0.5,
+				"EatDPS":1000,
+				"Toughness":900,
+				"WavePointCost":750,
+				"Weight":1500,
+				"HitRect":"RTID(CommonHitRect@RectangleProps)",
+				"AttackRect":"RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases":[
+				"lostcity_armor1_veteran"
+			],
+			"objclass":"ZombieType",
+			"objdata":{
+				"Properties":"RTID(lostcity_armor1_veteran@CurrentLevel)",
+				"ZombieBasedOn":"lostcity_armor1"
+			}
+		},
+		{
+			"objclass":"ZombieProperties",
+			"aliases":[
+				"lostcity_armor1_veteran"
+			],
+			"objdata":{
+				"SpawnedScale":1.25,
+				"ZombieSort":"Gargantuar",
+				"BugToughness":0,
+				"WalkSPS":0,
+				"EatDPS":1000,
+				"Toughness":1888,
+				"WavePointCost":750,
+				"Weight":1500,
+				"HitRect":"RTID(CommonHitRect@RectangleProps)",
+				"AttackRect":"RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors":[
+					"lostcity_vet_armor1"
+				]
+			}
+		},
+		{
+			"aliases":[
+				"lostcity_armor2_veteran"
+			],
+			"objclass":"ZombieType",
+			"objdata":{
+				"Properties":"RTID(lostcity_armor2_veteran@CurrentLevel)",
+				"ZombieBasedOn":"lostcity_armor2"
+			}
+		},
+		{
+			"objclass":"ZombieProperties",
+			"aliases":[
+				"lostcity_armor2_veteran"
+			],
+			"objdata":{
+				"SpawnedScale":1.25,
+				"ChanceToReverse":1,
+				"ZombieSort":"Gargantuar",
+				"BugToughness":0,
+				"WalkSPS":0.5,
+				"EatDPS":1000,
+				"Toughness":1888,
+				"WavePointCost":750,
+				"Weight":1500,
+				"HitRect":"RTID(CommonHitRect@RectangleProps)",
+				"AttackRect":"RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors":[
+					"lostcity_vet_armor2"
+				]
+			}
+		},
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "FlagWaveInterval": 2,
+                "WaveCount": 6,
+                "FlagWaveVeteranOverrideTypes": [
+                    1,
+                    1,
+                    1
+                ],
+                "Waves": [
+                    [
+                        "RTID(Wave1ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6ParachuteRainEvent0@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 6,
+                "ColumnStart": 4,
+                "GroupSize": 10,
+                "SpiderCount": 10,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "2",
+                "TimeBetweenGroups": "0.5",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_veteran"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 6,
+                "ColumnStart": 4,
+                "GroupSize": 15,
+                "SpiderCount": 15,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "2",
+                "TimeBetweenGroups": "0.5",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_veteran"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 6,
+                "ColumnStart": 4,
+                "GroupSize": 15,
+                "SpiderCount": 15,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "2",
+                "TimeBetweenGroups": "0.5",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 0,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 1,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 2,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 3,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 4,
+                        "Type": "lostcity_armor1_veteran"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 6,
+                "ColumnStart": 4,
+                "GroupSize": 20,
+                "SpiderCount": 20,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "2",
+                "TimeBetweenGroups": "0.5",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 1,
+                        "mY": 0,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 1,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 2,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 3,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 4,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_veteran"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 6,
+                "ColumnStart": 4,
+                "GroupSize": 15,
+                "SpiderCount": 15,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "2",
+                "TimeBetweenGroups": "0.5",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 1,
+                        "mY": 0,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 1,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 2,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 3,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 4,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_gargantuar"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 6,
+                "ColumnStart": 4,
+                "GroupSize": 25,
+                "SpiderCount": 25,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "2",
+                "TimeBetweenGroups": "0.5",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 1,
+                        "mY": 0,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 1,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 2,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 3,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 4,
+                        "Type": "lostcity_armor1_veteran"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 0,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 1,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 2,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 3,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 1,
+                        "mY": 4,
+                        "Type": "lostcity_excavator"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_crystalskull"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_veteran"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 0,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 1,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 2,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 3,
+                        "Type": "lostcity_gargantuar"
+                    },
+                    {
+                        "mX": 0,
+                        "mY": 4,
+                        "Type": "lostcity_gargantuar"
+                    }
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
