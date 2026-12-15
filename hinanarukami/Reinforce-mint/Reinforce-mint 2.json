@@ -1,0 +1,589 @@
+{
+  "#comment": "Sample Level",
+  "Information": {
+    "Author": "hinanarukami",
+    "Introduction": "A sandbox level based on Mr. Blues' which was based on Altverz's sandbox levels.",
+    "Version": "1.0",
+    "CreatedAt": "2026-11-11",
+    "UpdatedAt": "2026-11-11",
+    "Difficulty": "Normal",
+    "Category": "Survival"
+  },
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "A random quest for a random plant in a random world",
+        "LevelNumber": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(EightiesMowers@LevelModules)",
+          "RTID(ModPlants@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(SlowSunDropper@LevelModules)",
+          "RTID(ProtectThePlant@CurrentLevel)"
+        ],
+        "Name": "Reinforce-mint - Level 2",
+        "WrittenBy": "hinanarukami",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EightiesTutorialStage@LevelModules)",
+        "MusicType": "MiniGame_B"
+      }
+    },
+    {
+			"aliases": [
+				"dancer"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(dancerP@CurrentLevel)",
+				"ZombieBasedOn": "eighties_breakdancer"
+			}
+		},
+		{
+			"aliases": [
+				"dancerP"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+        "WalkSPS": 0.23125,
+        "EatDPS": 100,
+        "Toughness": 250,
+        "JamWalkSpeedMult": 1.5,
+        "KickDistance": 1.5625,
+        "KickingTime": 0.5,
+        "JamStyle": "jam_rap",
+        "CanSurrender": true,
+        "WavePointCost": 300,
+        "Weight": 1000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+		},
+    {
+      "aliases": [
+        "ModPlants"
+      ],
+      "objclass": "PlantModifierProperties",
+      "objdata": {
+        "List": [
+          {
+            "Type": "wallnut",
+            "NewObjdata": {
+              "ArmorToughness": 6000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [
+          {
+            "PlantType": "sunflower",
+            "Level": -1
+          },
+          {
+            "PlantType": "endurian",
+            "Level": -1
+          },
+          {
+            "PlantType": "primalwallnut",
+            "Level": -1
+          },
+          {
+            "PlantType": "reinforcemint",
+            "Level": -1
+          }
+        ],
+        "SelectionMethod": "preset"
+      }
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 5,
+        "Plants": [
+          {
+            "GridX": 7,
+            "GridY": 0,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 7,
+            "GridY": 2,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 7,
+            "GridY": 3,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 7,
+            "GridY": 4,
+            "PlantType": "wallnut"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {
+            "PointIncrementPerWave": 40,                         
+            "StartingPoints": 100,
+            "StartingWave": 7,
+            "ZombiePool": [
+              "RTID(eighties_imp@ZombieTypes)",
+              "RTID(egypt_imp@ZombieTypes)",
+              "RTID(pirate_imp@ZombieTypes)",
+              "RTID(easter_imp@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 60,                        
+            "StartingPoints": 200,
+            "StartingWave": 7,
+            "ZombiePool": [
+              "RTID(eighties_imp@ZombieTypes)",
+              "RTID(egypt_imp@ZombieTypes)",
+              "RTID(pirate_imp@ZombieTypes)",
+              "RTID(easter_imp@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 80,                          
+            "StartingPoints": 200,
+            "StartingWave": 6,
+            "ZombiePool": [
+              "RTID(eighties_imp@ZombieTypes)",
+              "RTID(egypt_imp@ZombieTypes)",
+              "RTID(pirate_imp@ZombieTypes)",
+              "RTID(easter_imp@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 100,                        
+            "StartingPoints": 200,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(eighties_imp@ZombieTypes)",
+              "RTID(egypt_imp@ZombieTypes)",
+              "RTID(pirate_imp@ZombieTypes)",
+              "RTID(easter_imp@ZombieTypes)"
+            ]
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 5,
+        "WaveCount": 15,
+        "LevelJamList": ["jam_rap"],
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(PlantFoodSpawner100@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(PlantFoodSpawner0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(PlantFoodSpawner1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)",
+            "RTID(PlantFoodSpawner2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)",
+            "RTID(PlantFoodSpawner3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave1"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 1 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave2"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(eighties_punk@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 2 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 4 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave3"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 3 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 5 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 2 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave4"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave5"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 2 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 3 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave6"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 4 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave7"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 1 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 5 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave8"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(eighties_punk@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties_punk@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties_punk@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(eighties_punk@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties_punk@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave9"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(modern_newspaper@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(modern_newspaper@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave10"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 4 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 2 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave11"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 1},
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 3 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave12"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(sky_electric@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave13"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 2 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 2 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties_armor2@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave14"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(modern_newspaper@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(modern_newspaper@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(modern_newspaper@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 1 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 3 },
+          { "Type": "RTID(dancer@CurrentLevel)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave15"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(lostcity_jane@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(sky_armor1@ZombieTypes)", "Row": 4 }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner100"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(eighties@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(eighties@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(eighties@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(eighties@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(eighties@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}

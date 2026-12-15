@@ -1,0 +1,202 @@
+{
+  "#comment": "Sample Level",
+  "Information": {
+    "Author": "hinanarukami",
+    "Introduction": "A sandbox level based on Mr. Blues' which was based on Altverz's sandbox levels.",
+    "Version": "1.0",
+    "CreatedAt": "2026-11-11",
+    "UpdatedAt": "2026-11-11",
+    "Difficulty": "Normal",
+    "Category": "Survival"
+  },
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "A random quest for a random plant in a random world",
+        "LevelNumber": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(BeghouledIntro@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(BeghouledArcade@LevelModules)",
+          "RTID(BeghouledProps@CurrentLevel)",
+          "RTID(RandomSpawner@CurrentLevel)",
+          "RTID(ModPlants@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)"
+        ],
+        "Name": "Reinforce-mint - Level 3",
+        "WrittenBy": "hinanarukami",
+        "MusicType": "MiniGame_B",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(FutureNightStage@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(BeatTheLevel@CurrentLevel)"
+          ]
+        ],
+        "ChallengeAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Descriptions": [
+          "Use hotkeys to plant Reinforce-mint.",
+          "Reinforce-mint's recharge is 10 seconds."
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ModPlants"
+      ],
+      "objclass": "PlantModifierProperties",
+      "objdata": {
+        "List": [
+          {
+            "Type": "reinforcemint",
+            "NewObjdata": {
+              "BeghouledCost": 3000,
+              "Cooldown": 10
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [
+          {
+            "PlantType": "reinforcemint",
+            "Level": -1
+          }
+        ],
+        "SelectionMethod": "preset"
+      }
+    },
+    {
+      "objclass": "BeghouledZombieSpawnerProperties",
+      "aliases": [
+        "RandomSpawner"
+      ],
+      "objdata": {
+        "MatchCountsToStageAdvance": [
+          {
+            "MatchCount": 30,
+            "StageNumber": 1
+          },
+          {
+            "MatchCount": 60,
+            "StageNumber": 2
+          },
+          {
+            "MatchCount": 100,
+            "StageNumber": 3
+          }
+        ],
+        "Stages": [
+          {
+            "#comment": "Stage 0",
+            "Types": [
+              {
+                "ZombieType": "future"
+              },
+              {
+                "ZombieType": "future_armor1"
+              },
+              {
+                "ZombieType": "future_imp"
+              }
+            ],
+            "SpawnDelay": 4
+          },
+          {
+            "#comment": "Stage 1",
+            "Types": [
+              {
+                "ZombieType": "future_armor2"
+              },
+              {
+                "ZombieType": "future_armor1"
+              },
+              {
+                "ZombieType": "future_imp"
+              }
+            ],
+            "SpawnDelay": 3
+          },
+          {
+            "#comment": "Stage 2",
+            "Types": [
+              {
+                "ZombieType": "future_armor1"
+              },
+              {
+                "ZombieType": "swashbuckler"
+              },
+              {
+                "ZombieType": "mech_cone"
+              }
+            ],
+            "SpawnDelay": 3
+          },
+          {
+            "#comment": "Stage 3",
+            "Types": [
+              {
+                "ZombieType": "swashbuckler"
+              },
+              {
+                "ZombieType": "mech_cone"
+              },
+              {
+                "ZombieType": "prospector"
+              },
+              {
+                "ZombieType": "monk_drink"
+              }
+            ],
+            "SpawnDelay": 3
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "BeghouledPresetProperties",
+      "aliases": [
+        "BeghouledProps"
+      ],
+      "objdata": {
+        "MatchesToWin": 150,
+        "InitialPlants": [
+          "peanut",
+          "lychee",
+          "chardguard",
+          "holonut",
+          "pineapple",
+          "aloe"
+        ],
+        "UpgradeMap": []
+      }
+    }
+  ],
+  "version": 1
+}
