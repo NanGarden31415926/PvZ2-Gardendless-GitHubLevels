@@ -6,10 +6,10 @@
             "objdata": {
                 "Description": "[PLAYERS_TRIP_TO_WEST]",
                 "LevelNumber": 6,
-                "FirstIntroNarrative": "COWBOY6_INTRO",
                 "Loot": "RTID(DefaultLoot@LevelModules)",
                 "Modules": [
                     "RTID(StandardIntro@LevelModules)",
+                    "RTID(RailcartTutorial@CurrentLevel)",
                     "RTID(DefaultSunDropper@LevelModules)",
                     "RTID(ZombiesDeadWinCon@LevelModules)",
                     "RTID(WestMowers@LevelModules)",
@@ -28,68 +28,41 @@
         },
         {
             "aliases": [
-                "COWBOY6_INTRO"
+                "RailcartTutorial"
             ],
-            "objclass": "NarrativeProperties",
+            "objclass": "LevelSchedulerProps",
             "objdata": {
-                "Flow": [
-                    {
-                        "Character": "winnie",
-                        "Action": "NPC_ENTER"
-                    },
-                    {
-                        "Character": "crazydave",
-                        "Action": "NPC_ENTER"
-                    },
-                    {
-                        "Character": "crazydave",
-                        "Action": "SHOUT",
-                        "Lines": {
-                            "en": "WHOA! That's a LOT of minecarts on our lawn!",
-                            "zh": "哇！我们的草坪上有这么多矿车！"
-                        }
-                    },
-                    {
-                        "Character": "crazydave",
-                        "Action": "EXCITED",
-                        "Lines": {
-                            "en": "That looks like a LOT of minecart dragging ahead...",
-                            "zh": "看来今天有的忙了……要拖好多矿车……"
-                        }
-                    },
-                    {
-                        "Character": "winnie",
-                        "Action": "PLAYFUL",
-                        "Lines": {
-                            "en": "Worry not, User Dave! You don't necessarily have to DRAG the minecarts to move them!",
-                            "zh": "别担心，用户戴夫！实际上，想移动矿车不一定非得用鼠标拖走！"
-                        }
-                    },
-                    {
-                        "Character": "winnie",
-                        "Action": "EXCITED",
-                        "Lines": {
-                            "en": "Scrolling your mouse wheel as your mouse hovers over the rails will move the minecart too!",
-                            "zh": "鼠标悬停在铁轨上时，滑动鼠标滚轮也可以移动矿车！"
-                        }
-                    },
-                    {
-                        "Character": "crazydave",
-                        "Action": "PLAYFUL",
-                        "Lines": {
-                            "en": "Wow, so the mouse wheel is actually the minecart's wheels?",
-                            "zh": "哇，所以鼠标滚轮就是矿车车轮？"
-                        }
-                    },
-                    {
-                        "Character": "crazydave",
-                        "Action": "PLAYFUL",
-                        "Lines": {
-                            "en": "We're dragging, but also bragging!",
-                            "zh": "拖矿车，但是一点都不拖沓！"
-                        }
-                    }
+                "TimeBeforeFirst": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "TimeBetween": {
+                    "Max": 3,
+                    "Min": 3
+                },
+                "Repeat": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": true,
+                "Events": [
+                    "RTID(Tutorial@CurrentLevel)"
                 ]
+            }
+        },
+        {
+            "aliases": [
+                "Tutorial"
+            ],
+            "objclass": "TutorialLabelProperties",
+            "objdata": {
+                "String": "",
+                "StringMultiLanguage": {
+                    "en": "Hover your mouse over the rails, then scroll your mouse wheel to move the minecart!",
+                    "zh": "鼠标悬停在轨道上，然后滚动鼠标滚轮以移动矿车！"
+                },
+                "LifeSpan": 7
             }
         },
         {
