@@ -1,0 +1,475 @@
+{
+    "#comment": "DarkAges Zomboss",
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_DARKAGES]",
+                "FirstIntroNarrative": "DARK_30_INTRO",
+                "FirstOutroNarrative": "DARK_30_OUTRO",
+                "ForceToWorldMap": true,
+                "LevelNumber": 30,
+                "LoadDefaultMusic": false,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(ZombossIntro@LevelModules)",
+                    "RTID(Gravestones@CurrentLevel)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(ZombossBattle@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)"
+                ],
+                "Name": "[DARKAGES_LEVEL_NAME]",
+                "NormalPresentTable": "egypt_normal_01",
+                "RepeatPlayForceToWorldMap": true,
+                "ShinyPresentTable": "egypt_shiny_01",
+                "StageModule": "RTID(DarkStage@LevelModules)",
+                "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "Gravestones"
+            ],
+            "objclass": "GravestoneProperties",
+            "objdata": {
+                "GravestoneCount": 10,
+                "SpawnColumnEnd": 7,
+                "SpawnColumnStart": 6
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_dark2_new"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(zombossmech_dark2_new@CurrentLevel)",
+                "ZombieBasedOn": "zombossmech_dark"
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_dark2_new"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "MissileType": "zomboss_missile_dark",
+                "CannotBeEnlightenedBySolarSage": true,
+                "ImmuneToSweetPotato": true,
+                "ImmuneToShrinkingViolet": true,
+                "ZombieSort": "Zomboss",
+                "IgnoredBySnapPea": true,
+                "CannotBeGrabbedByPtero": true,
+                "CannotBeDetectedByPowerToss": true,
+                "CannotBeDraggedByTangleKelp": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeDetectedBySapfling": true,
+                "CannotBeSwallowedByChomper": true,
+                "ChiliStunDurationMult": 0,
+                "CannotCarryPlantfoodsInWaves": true,
+                "FoeEatDamageReflectPct": 0.5,
+                "LivesInDeepWater": true,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "ImmuneToGarlic": true,
+                "WavePointCost": 100,
+                "Weight": 0,
+                "HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+                "AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+                "ZombossMechLevel": 0,
+                "IdleColumn": 6,
+                "ZombossStages": [
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "walk",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "dark_armor1",
+                                        "dark_armor1",
+                                        "dark_armor2",
+                                        "dark_armor2",
+                                        "dark_juggler",
+                                        "dark_juggler",
+                                        "dark_imp"
+                                    ],
+                                    "plantfoodchance": 0.3,
+                                    "pointMin": 1500,
+                                    "pointMax": 2500
+                                },
+                                "weight": 10,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "dark_armor1",
+                                        "dark_armor1",
+                                        "dark_armor3",
+                                        "dark_armor3",
+                                        "dark_imp"
+                                    ],
+                                    "plantfoodchance": 0.3,
+                                    "pointMin": 1500,
+                                    "pointMax": 2500
+                                },
+                                "weight": 10,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1,
+                        "ChilledDurationFromFrozen": 10,
+                        "DamageIndexFull": 0,
+                        "DamageIndexHalf": 0,
+                        "HitPoints": 13500,
+                        "MaxIdleTime": 2.5,
+                        "MinIdleTime": 1.5,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 3,
+                        "FireballCount": 2,
+                        "FireballCountAdditional": 2,
+                        "DragonImpCount": 1,
+                        "DragonImpCountAdditional": 1
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "walk",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 10,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "dark_armor2",
+                                        "dark_armor4",
+                                        "dark_wizard_veteran"
+                                    ],
+                                    "plantfoodchance": 0.3,
+                                    "pointMin": 2500,
+                                    "pointMax": 4000
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "dark_armor3",
+                                        "dark_armor4",
+                                        "dark_king_veteran",
+                                        "explorer_veteran"
+                                    ],
+                                    "plantfoodchance": 0.3,
+                                    "pointMin": 2500,
+                                    "pointMax": 4000
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 4,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.1,
+                        "ChilledDurationFromFrozen": 10,
+                        "DamageIndexFull": 3,
+                        "DamageIndexHalf": 3,
+                        "HitPoints": 18900,
+                        "MaxIdleTime": 1.5,
+                        "MinIdleTime": 0.75,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 2.5,
+                        "FireballCount": 3,
+                        "FireballCountAdditional": 2,
+                        "DragonImpCount": 3,
+                        "DragonImpCountAdditional": 2
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "walk",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 15,
+                                "repeatMax": 3,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "dark_armor2",
+                                        "dark_armor4",
+                                        "dark_armor4",
+                                        "dark_juggler",
+                                        "dark_wizard_veteran",
+                                        "explorer_veteran"
+                                    ],
+                                    "plantfoodchance": 0.3,
+                                    "pointMin": 3500,
+                                    "pointMax": 6000
+                                },
+                                "weight": 18,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "dark_armor3",
+                                        "dark_gargantuar",
+                                        "explorer_veteran"
+                                    ],
+                                    "plantfoodchance": 0,
+                                    "pointMin": 3500,
+                                    "pointMax": 4500
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 4,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.25,
+                        "ChilledDurationFromFrozen": 10,
+                        "DamageIndexFull": 6,
+                        "DamageIndexHalf": 6,
+                        "HitPoints": 24300,
+                        "MaxIdleTime": 1,
+                        "MinIdleTime": 0.5,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 2,
+                        "FireballCount": 2,
+                        "FireballCountAdditional": 1,
+                        "DragonImpCount": 2,
+                        "DragonImpCountAdditional": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattle"
+            ],
+            "objclass": "ZombossBattleModuleProperties",
+            "objdata": {
+                "ReservedColumnCount": 3,
+                "ZombossDeathColumn": 5,
+                "ZombossDeathRow": 3,
+                "ZombossMechType": "zombossmech_dark2_new",
+                "ZombossSpawnGridPosition": {
+                    "mX": 6,
+                    "mY": 3
+                }
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 2,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 3,
+                        "MaxPackets": 2
+                    },
+                    {
+                        "Delay": 5,
+                        "MaxPackets": 4
+                    },
+                    {
+                        "Delay": 8,
+                        "MaxPackets": 8
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "CooldownSeconds": 105,
+                        "MaxCount": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "doomshroom",
+                        "Weight": 5
+                    },
+                    {
+                        "CooldownSeconds": 5,
+                        "MaxCount": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "guacodile",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0,
+                        "MinCount": 3,
+                        "MinWeightFactor": 2,
+                        "PlantType": "poisonpeashooter",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0,
+                        "MinCount": 3,
+                        "MinWeightFactor": 3,
+                        "PlantType": "fumeshroom",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxDelivered": 10,
+                        "PlantType": "splitpea",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxDelivered": 5,
+                        "PlantType": "jackolantern",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0,
+                        "MinCount": 3,
+                        "MinWeightFactor": 2,
+                        "PlantType": "snowdrop",
+                        "Weight": 5
+                    },
+                    {
+                        "CooldownSeconds": 10,
+                        "MaxCount": 3,
+                        "MaxWeightFactor": 0,
+                        "MinCount": 2,
+                        "MinWeightFactor": 1,
+                        "PlantType": "lychee",
+                        "Weight": 10
+                    }
+        ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "Waves": []
+            }
+        }
+    ],
+    "version": 1
+}

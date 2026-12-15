@@ -1,0 +1,491 @@
+{
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(EgyptMowers@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(LastStand@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)"
+        ],
+        "Name": "[EGYPT_LEVEL_NAME]",
+        "Description": "[PLAYERS_TRIP_TO_EGYPT]",
+        "LevelNumber": 40,
+        "WrittenBy": "星痕_Hoshiato",
+        "MusicType": "MiniGame_A",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptNightStage@LevelModules)",
+        "MarkdownMultiLanguage": {
+          "zh": [
+            "# 关卡说明",
+            "",
+            "神秘埃及 未使用关卡",
+            "",
+            "```",
+            "关卡类型：自选植物（坚不可摧）",
+            "```"
+          ],
+          "en": [
+            "# Level Guide",
+            "",
+            "Ancient Egypt - Unused Level",
+            "",
+            "```",
+            "Level Type: Player-Selected Plants(Last Stand)",
+            "```"
+          ]
+        }
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "PlantBlackList": [
+          "sunflower",
+          "iceburg",
+          "twinsunflower",
+          "sunshroom",
+          "puffshroom",
+          "seashroom",
+          "sunbean",
+          "gravebuster",
+          "toadstool",
+          "goldleaf",
+          "stallia",
+          "primalsunflower",
+          "goldbloom"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LastStand"
+      ],
+      "objclass": "LastStandMinigameProperties",
+      "objdata": {
+        "StartingPlantfood": 2,
+        "StartingSun": 3000
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {},
+          {
+            "PointIncrementPerWave": 0,
+            "StartingPoints": 500,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(egypt_gargantuar@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 0,
+            "StartingPoints": 1500,
+            "StartingWave": 3,
+            "ZombiePool": [
+              "RTID(egypt_gargantuar@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 0,
+            "StartingPoints": 1500,
+            "StartingWave": 1,
+            "ZombiePool": [
+              "RTID(egypt_gargantuar@ZombieTypes)"
+            ]
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 6,
+        "FlagWaveVeteranOverrideTypes": [
+          1
+        ],
+        "SpawnColEnd": 1,
+        "SpawnColStart": 1,
+        "WaveCount": 6,
+        "WaveSpendingPointIncrement": 0,
+        "WaveSpendingPoints": 0,
+        "Waves": [
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(StormEvent0@CurrentLevel)",
+            "RTID(StormScheduler@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(StormEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(StormEvent0@CurrentLevel)",
+            "RTID(StormScheduler@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(StormEvent0@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+			"aliases":[
+				"StormScheduler"
+			],
+			"objclass":"WaveSchedulerProps",
+			"objdata":{
+				"TimeBeforeFirst":{
+					"Max":0,
+					"Min":0
+				},
+				"TimeBetween":{
+					"Max":1,
+					"Min":1
+				},
+				"Repeat":{
+					"Max":4,
+					"Min":4
+				},
+				"RewardWhenEnded":false,
+				"SuppressRewardState":false,
+				"Events":[
+          "RTID(StormRandom@CurrentLevel)"
+				]
+			}
+		},
+    {
+      "aliases": [
+        "StormRandom"
+      ],
+      "objclass": "RandomEventsProps",
+      "objdata": {
+        "EventCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(StormJitter0@CurrentLevel)",
+          "RTID(StormJitter1@CurrentLevel)",
+          "RTID(StormJitter2@CurrentLevel)",
+          "RTID(StormJitter3@CurrentLevel)",
+          "RTID(StormJitter4@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StormJitter0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 1,
+            "Column": 6,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 4,
+            "Column": 5,
+            "Style": "sandstorm"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StormJitter1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 3,
+            "Column": 6,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 5,
+            "Column": 5,
+            "Style": "sandstorm"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StormJitter2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 2,
+            "Column": 6,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 3,
+            "Column": 5,
+            "Style": "sandstorm"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StormJitter3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 5,
+            "Column": 6,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 1,
+            "Column": 5,
+            "Style": "sandstorm"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StormJitter4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 4,
+            "Column": 6,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)",
+            "Row": 2,
+            "Column": 5,
+            "Style": "sandstorm"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 7,
+        "ColumnStart": 6,
+        "GroupSize": 1,
+        "TimeBetweenGroups": "3",
+        "Type": "sandstorm",
+        "Zombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_imp@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "???",
+            "Column": 7,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "???",
+            "Column": 7,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "???",
+            "Column": 7,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "???",
+            "Column": 8,
+            "Style": "sandstorm"
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "???",
+            "Column": 6,
+            "Style": "sandstorm"
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}

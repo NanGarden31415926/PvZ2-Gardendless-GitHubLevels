@@ -1,0 +1,453 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "NameMultiLanguage": {
+                    "en": "Parallel Universe No.44 - Day <LEVELNUMBER>",
+                    "zh": "44号平行宇宙 - 第 <LEVELNUMBER> 天"
+                },
+                "DescriptionMultiLanguage": {
+                    "en": "<PLAYERNAME>'s trip to the Parallel Universe!",
+                    "zh": "<PLAYERNAME>的平行宇宙之旅！"
+                },
+                "FirstRewardParam": "repeater",
+                "FirstRewardType": "unlock_plant",
+                "LevelNumber": 1,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultSunDropper@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)"
+                ],
+                "NormalPresentTable": "egypt_normal_01",
+                "ShinyPresentTable": "egypt_shiny_01",
+                "StageModule": "RTID(FrontLawnStage@LevelModules)",
+                "VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "tutorial_imp44"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(tutorial_imp44@CurrentLevel)",
+                "ZombieBasedOn": "tutorial_imp"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "tutorial_imp44"
+            ],
+            "objdata": {
+                "KilledByShrinkingViolet": true,
+                "CannotBeGrabbedByPtero": true,
+                "ZombieSort": "Normal",
+                "IgnoredInWaves": true,
+                "WalkSPS": 0.22,
+                "EatDPS": 600,
+                "Toughness": 100,
+                "WavePointCost": 200,
+                "Weight": 1000,
+                "HitRect": "RTID(ImpHitRect@RectangleProps)",
+                "AttackRect": "RTID(ImpAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "tutorial44"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(tutorial44@CurrentLevel)",
+                "ZombieBasedOn": "tutorial"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "tutorial44"
+            ],
+            "objdata": {
+                "ZombieSort": "Gargantuar",
+                "CannotBeEnlightenedBySolarSage": true,
+                "CannotBeGrabbedByPtero": true,
+                "CannotChangeLaneByPowerToss": true,
+                "CannotBeFlickedByPowerToss": true,
+                "CannotBeDraggedByTangleKelp": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeSwallowedByChomper": true,
+                "CannotCarryPlantfoodsInWaves": true,
+                "WalkSPS": 0.77,
+                "Toughness": 350,
+                "EatDPS": 10,
+                "WavePointCost": 300,
+                "Weight": 1000,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "UnlockAll": true,
+                "PlantIncludeList": [
+                    "peashooter",
+                    "sunflower",
+                    "potatomine",
+                    "wallnut"
+                ],
+                "OverrideSeedSlotsCount": 4,
+                "SelectionMethod": "chooser"
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [
+                    {
+                        "PointIncrementPerWave": -40,
+                        "StartingPoints": -100,
+                        "StartingWave": 3,
+                        "ZombiePool": [
+                            "RTID(tutorial44@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": -25,
+                        "StartingPoints": -100,
+                        "StartingWave": 4,
+                        "ZombiePool": [
+                            "RTID(tutorial44@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": -10,
+                        "StartingPoints": -100,
+                        "StartingWave": 5,
+                        "ZombiePool": [
+                            "RTID(tutorial44@CurrentLevel)"
+                        ]
+                    },
+                    {},
+                    {
+                        "PointIncrementPerWave": 20,
+                        "StartingPoints": 100,
+                        "StartingWave": 5,
+                        "ZombiePool": [
+                            "RTID(tutorial44@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": 40,
+                        "StartingPoints": 200,
+                        "StartingWave": 4,
+                        "ZombiePool": [
+                            "RTID(tutorial44@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": 60,
+                        "StartingPoints": 400,
+                        "StartingWave": 3,
+                        "ZombiePool": [
+                            "RTID(tutorial44@CurrentLevel)",
+                            "RTID(tutorial_imp44@CurrentLevel)"
+                        ]
+                    }
+                ],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "FlagWaveInterval": 5,
+                "WaveCount": 10,
+                "WaveSpendingPointIncrement": 100,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)"
+                    ]
+                    
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                     {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                     {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    }
+                    
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                   {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    }
+                  
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                   {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                     {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    }
+                 
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                   {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                     {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                      {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   
+                    {
+                        "Type": "RTID(tutorial_imp44@CurrentLevel)"
+                    },
+                   {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    },{
+                        "Type": "RTID(tutorial44@CurrentLevel)"
+                    }
+                ]
+            }
+        }
+        
+    ]
+}
