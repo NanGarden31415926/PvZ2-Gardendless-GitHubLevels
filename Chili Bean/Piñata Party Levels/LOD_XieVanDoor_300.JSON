@@ -1,0 +1,469 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(GoldTiles@CurrentLevel)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(Potholepuddle@CurrentLevel)",
+					"RTID(LostCityTrapTileGroups@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(LostCityTutorialStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+            }
+        },
+        {
+            "aliases": [
+                "Potholepuddle"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "000000000",
+                            "000000000",
+                            "111101111",
+                            "000000000",
+                            "000000000"
+                        ],
+                        "TypeName": "potholepuddle"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					{
+						"PlantType": "twinsunflower",
+						"Level": -1
+					},
+					{
+						"PlantType": "tallnut",
+						"Level": -1
+					},
+					{
+						"PlantType": "stunion",
+						"Level": -1
+					},
+					{
+						"PlantType": "stunion",
+						"Level": -1
+					},
+					{
+						"PlantType": "stunion",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "preset"
+			}
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "Challenges": [
+                    [
+                        "RTID(DoNotPlantBeforeLine@CurrentLevel)"
+                    ]
+                ],
+                "ChallengesAlwaysAvailable": true
+            }
+        },
+        {
+            "aliases": [
+                "DoNotPlantBeforeLine"
+            ],
+            "objclass": "MoldColonyChallengeProps",
+            "objdata": {
+                "MoldMatrix": [
+                    "000000000",
+                    "000000000",
+                    "000010000",
+                    "000000000",
+                    "000000000"
+                ]
+			}
+        },
+        {
+            "aliases": [
+                "GoldTiles"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemPlacements": [
+                    {
+                        "GridX": 6,
+                        "GridY": 0,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 5,
+                        "GridY": 1,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 5,
+                        "GridY": 3,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 6,
+                        "GridY": 4,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 0,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 1,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 3,
+                        "TypeName": "goldtile"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 4,
+                        "TypeName": "goldtile"
+                    }
+                ]
+			}
+        },
+        {
+            "aliases": [
+                "LostCityTrapTileGroups"
+            ],
+            "objclass": "TrapTileProperties",
+            "objdata": {
+                "TrapTiles": [
+                    {
+                        "Group": "thunder",
+                        "Location": {
+                            "mX": 4,
+                            "mY": 2
+                        },
+                        "RecoverDelay": 21.5
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 8,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)",
+						"RTID(Missile@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+				    {
+				        "Row": "2",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "1",
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+				        "Row": "1",
+						"Type": "RTID(lostcity_excavator@ZombieTypes)"
+					},
+					{
+                        "Column": "6",
+                        "Row": "4",
+						"Type": "RTID(lostcity_lostpilot_veteran_with_zombies@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_excavator@ZombieTypes)"
+					},
+					{
+                        "Column": "6",
+                        "Row": "2",
+						"Type": "RTID(lostcity_lostpilot_veteran_with_zombies@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(lostcity_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "4",
+                        "Row": "1",
+						"Type": "RTID(lostcity_lostpilot_veteran_with_zombies@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(lostcity_excavator@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "2",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(lostcity_gargantuar@ZombieTypes)"
+					},
+					{
+                        "Column": "3",
+                        "Row": "5",
+						"Type": "RTID(lostcity_lostpilot_veteran_with_zombies@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "3",
+                        "Row": "5",
+						"Type": "RTID(lostcity_lostpilot_veteran_with_zombies@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(lostcity_excavator@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(lostcity_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Missile0"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileFallCountdown": 0,
+                "WaveStartMessage": "",
+                "ProjectileType": "zomboss_lostcity_sandbag",
+                "Locations": [
+                    {
+                        "mX": 4,
+                        "mY": 2
+                    }
+                ]
+			}
+		},
+        {
+			"aliases":[
+				"Missile"
+			],
+			"objclass":"WaveSchedulerProps",
+			"objdata":{
+				"TimeBeforeFirst":{
+					"Max":0,
+					"Min":0
+				},
+				"TimeBetween":{
+					"Max":30,
+					"Min":35
+				},
+				"Repeat":{
+					"Max":0,
+					"Min":0
+				},
+				"RewardWhenEnded":false,
+				"SuppressRewardState":false,
+				"Events":[
+					"RTID(Missile0@CurrentLevel)"
+				]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

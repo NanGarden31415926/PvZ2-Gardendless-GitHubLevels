@@ -1,0 +1,692 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(Potholepuddle@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(ModernNightStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+            }
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					{
+						"PlantType": "pinkstarfruit",
+						"Level": -1
+					},
+					{
+						"PlantType": "banana",
+						"Level": -1
+					},
+					{
+						"PlantType": "primalwallnut",
+						"Level": -1
+					},
+					{
+						"PlantType": "tanglekelp",
+						"Level": -1
+					},
+					{
+						"PlantType": "lilypad",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "preset"
+			}
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 4,
+                        "GridY": 0,
+                        "TypeName": "twinsunflower"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 1,
+                        "TypeName": "twinsunflower"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 2,
+                        "TypeName": "twinsunflower"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 3,
+                        "TypeName": "twinsunflower"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 4,
+                        "TypeName": "twinsunflower"
+                    }
+                ]
+			}
+        },
+        {
+            "aliases": [
+                "Potholepuddle"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "111101111",
+                            "111101111",
+                            "111101111",
+                            "111101111",
+                            "111101111"
+                        ],
+                        "TypeName": "potholepool"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+						"RTID(FlowerLine@CurrentLevel)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+		},
+		{
+			"aliases": [
+				"FlowerLine"
+			],
+			"objclass": "StarChallengeZombieDistanceProps",
+			"objdata": {
+				"TargetDistance": 4.5
+			}
+		},
+		{
+			"aliases": [
+				"1"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(1@CurrentLevel)",
+				"ZombieBasedOn": "beach_snorkel"
+			}
+		},
+		{
+			"aliases": [
+				"1"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.0925
+			}
+		},
+		{
+			"aliases": [
+				"2"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(2@CurrentLevel)",
+				"ZombieBasedOn": "beach_snorkel"
+			}
+		},
+		{
+			"aliases": [
+				"2"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ChanceToReverse": 1,
+				"WalkSPS": 0.12
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 12,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)"
+					],
+					[
+						"RTID(Wave11@CurrentLevel)"
+					],
+					[
+						"RTID(Wave12@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+				    {
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave11"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave12"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "1",
+						"Row": "???",
+						"Type": "RTID(2@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					},
+					{
+                        "Column": "9",
+						"Row": "???",
+						"Type": "RTID(1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

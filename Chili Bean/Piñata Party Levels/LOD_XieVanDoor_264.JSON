@@ -1,0 +1,913 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(PirateMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(PiratePlanks@CurrentLevel)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(PirateStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true
+            }
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					{
+						"PlantType": "sunflower",
+						"Level": -1
+					},
+					{
+						"PlantType": "peashooter",
+						"Level": -1
+					},
+					{
+						"PlantType": "wallnut",
+						"Level": -1
+					},
+					{
+						"PlantType": "potatomine",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "preset"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_lostpilot_veteran"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(lostcity_lostpilot_veteran@CurrentLevel)",
+				"ZombieBasedOn": "lostcity_lostpilot_veteran"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_lostpilot_veteran"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "CanSurrender": true,
+				"HangingNoEatTimeUntilDrop": 10000,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 500,
+				"WavePointCost": 250,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"ZombiesToBringWith": []
+			}
+		},
+		{
+			"aliases": [
+				"eighties_breakdancer"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(eighties_breakdancer@CurrentLevel)",
+				"ZombieBasedOn": "eighties_breakdancer"
+			}
+		},
+		{
+			"aliases": [
+				"eighties_breakdancer"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.3,
+				"EatDPS": 100,
+				"Toughness": 250,
+				"SpawnedScale": -1,
+				"JamWalkSpeedMult": 1.5,
+				"KickDistance": -1,
+				"KickingTime": 5,
+				"JamStyle": "jam_rap",
+				"WavePointCost": 300,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_crystalskull"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(lostcity_crystalskull@CurrentLevel)",
+				"ZombieBasedOn": "lostcity_crystalskull"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_crystalskull"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"MaxAbsorbValue": 0,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 250,
+				"LaserBeamDamage": 0,
+				"LaserBeamLength": 1000,
+				"LaserCooldownTime": 10,
+				"ChargingTime": 0.1,
+				"ChargingTimeDecrementPer50Sun": 0.2,
+				"WavePointCost": 500,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases": [
+				"prospector"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(prospector@CurrentLevel)",
+				"ZombieBasedOn": "prospector"
+			}
+		},
+		{
+			"aliases": [
+				"prospector"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.16,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"WavePointCost": 200,
+				"Weight": 3000,
+				"LandingStunnTime": 10000,
+				"ExplodeCountdown": 10,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases": [
+				"cannon"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(cannon@CurrentLevel)",
+				"ZombieBasedOn": "cannon"
+			}
+		},
+		{
+			"aliases": [
+				"cannon"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"CannotBeTransformedByWitchHazel": true,
+				"CannotBeHypnotizedByProjectiles": true,
+				"CannotBeEnlightenedBySolarSage": true,
+				"CannotBeGrabbedByPtero": true,
+				"ImmuneToSweetPotato": true,
+				"ImmuneToShrinkingViolet": true,
+				"ChooseToSpawnOnNonDeckRows": true,
+				"CannotBeTossedByCitron": true,
+				"CannotBeSwallowedByChomper": true,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 600,
+				"ImpType": "pirate_imp",
+				"NormalDeathWhenMowed": true,
+				"TimeBefore": 3,
+				"TimeBeforeAdditional": 1,
+				"ShootInterval": 7.5,
+				"ShootIntervalAdditional": 0.5,
+				"MaxImpCount": 5,
+				"MaxImpCountAdditional": 0,
+				"ShootColumns": [
+					5,
+					6,
+					7
+				],
+				"ExplodeColumns": [
+					5
+				],
+				"ExplodeImpCount": 0,
+				"ExplodeImpCountAdditional": 0,
+				"IgnoredByThymeWarp": true,
+				"ImmuneToGarlic": true,
+				"WavePointCost": 700,
+				"Weight": 1500,
+				"HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+				"AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases": [
+				"swashbuckler"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(swashbuckler@CurrentLevel)",
+				"ZombieBasedOn": "swashbuckler"
+			}
+		},
+		{
+			"aliases": [
+				"swashbuckler"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ChooseToSpawnOnNonDeckRows": true,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"ChanceToFallIntoSea": 1,
+				"LandingColumns": [
+					4
+				],
+				"WavePointCost": 150,
+				"Weight": 1500,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases": [
+				"pirate_flag"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(pirate_flag@CurrentLevel)",
+				"ZombieBasedOn": "pirate_flag"
+			}
+		},
+		{
+			"aliases": [
+				"pirate_flag"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "ChooseToSpawnOnDeepWaterRows": true,
+				"SuppressedSpawningLanes": [
+					1,
+					3,
+					4
+				]
+			}
+		},
+		{
+			"aliases": [
+				"beach_snorkel"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_snorkel@CurrentLevel)",
+				"ZombieBasedOn": "beach_snorkel"
+			}
+		},
+		{
+			"aliases": [
+				"beach_snorkel"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ChooseToSpawnOnDeepWaterRows": true,
+				"ChooseToSpawnOnNonDeckRows": true,
+				"SuppressedSpawningLanes": [
+					1,
+					3,
+					4
+				],
+				"LivesInDeepWater": true,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 350,
+				"WavePointCost": 200,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "PiratePlanks"
+            ],
+            "objclass": "PiratePlankProperties",
+            "objdata": {
+                "PlankRows": [
+                    1,
+                    3,
+                    4
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"swashbuckler"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(swashbuckler@CurrentLevel)",
+				"ZombieBasedOn": "swashbuckler"
+			}
+		},
+		{
+			"aliases": [
+				"swashbuckler"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ChooseToSpawnOnNonDeckRows": true,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"ChanceToFallIntoSea": 1,
+				"LandingColumns": [
+					4
+				],
+				"WavePointCost": 0,
+				"Weight": 0,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 3,
+				"WaveCount": 9,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)",
+						"RTID(raptor1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)",
+						"RTID(ParachuteRainEvent1@CurrentLevel)",
+						"RTID(raptor2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)",
+						"RTID(raptor2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)",
+						"RTID(ParachuteRainEvent2@CurrentLevel)",
+						"RTID(raptor1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)",
+						"RTID(raptor1@CurrentLevel)",
+						"RTID(raptor2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)",
+						"RTID(ParachuteRainEvent1@CurrentLevel)",
+						"RTID(raptor1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)",
+						"RTID(ParachuteRainEvent2@CurrentLevel)",
+						"RTID(raptor2@CurrentLevel)",
+						"RTID(raptor1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)",
+						"RTID(raptor1@CurrentLevel)",
+						"RTID(raptor2@CurrentLevel)",
+						"RTID(raptor2@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"NotificationEvents": [
+                        "jam_rap"
+                    ],
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_snorkel@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(cannon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(prospector@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_crystalskull@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "ParachuteRainEvent1"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": "6",
+                "ColumnStart": 5,
+                "GroupSize": "2",
+                "SpiderCount": 5,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "4",
+                "TimeBetweenGroups": "0.4",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 5,
+                        "mY": 0,
+                        "Type": "pirate_gargantuar"
+                    },
+                    {
+                        "mX": 6,
+                        "mY": 2,
+                        "Type": "pirate_gargantuar"
+                    }
+				]
+			}
+        },
+        {
+            "aliases": [
+                "ParachuteRainEvent2"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": "6",
+                "ColumnStart": 5,
+                "GroupSize": "2",
+                "SpiderCount": 5,
+                "SpiderZombieName": "lostcity_lostpilot_veteran",
+                "TimeBeforeFullSpawn": "4",
+                "TimeBetweenGroups": "0.4",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5",
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 6,
+                        "mY": 0,
+                        "Type": "pirate_gargantuar"
+                    },
+                    {
+                        "mX": 5,
+                        "mY": 2,
+                        "Type": "pirate_gargantuar"
+                    }
+				]
+			}
+        },
+        {
+            "aliases": [
+                "raptor1"
+            ],
+            "objclass": "DinoWaveActionProps",
+            "objdata": {
+                "DinoRow": 0,
+                "DinoType": "raptor"
+            }
+        },
+        {
+            "aliases": [
+                "raptor2"
+            ],
+            "objclass": "DinoWaveActionProps",
+            "objdata": {
+                "DinoRow": 2,
+                "DinoType": "raptor"
+			}
+		},
+		{}
+	],
+	"version": 1
+}

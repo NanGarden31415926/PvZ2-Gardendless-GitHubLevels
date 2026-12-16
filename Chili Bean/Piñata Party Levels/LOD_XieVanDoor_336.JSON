@@ -1,0 +1,1391 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(PoolWateryStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+            }
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					{
+						"PlantType": "twinsunflower",
+						"Level": -1
+					},
+					{
+						"PlantType": "repeater",
+						"Level": -1
+					},
+					{
+						"PlantType": "bonkchoy",
+						"Level": -1
+					},
+					{
+						"PlantType": "wallnut",
+						"Level": -1
+					},
+					{
+						"PlantType": "chilibean",
+						"Level": -1
+					},
+					{
+						"PlantType": "lilypad",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "preset"
+			}
+		},
+		{
+			"aliases": [
+				"pea_mega"
+			],
+			"objclass": "ProjectileType",
+			"objdata": {
+				"ProjectileBasedOn": "pea_mega",
+				"Props": "RTID(pea_mega@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"pea_mega"
+			],
+			"objclass": "ProjectileProperties",
+			"objdata": {
+				"Damage": 40,
+				"YellowIgnitedType": "pea_mega_flame_yellow",
+				"BlueIgnitedType": "pea_mega_flame_blue",
+				"Size": {
+					"w": 20,
+					"h": 20
+				}
+			}
+		},
+		{
+			"aliases": [
+				"pea_mega_mint"
+			],
+			"objclass": "ProjectileType",
+			"objdata": {
+				"ProjectileBasedOn": "pea_mega",
+				"Props": "RTID(pea_mega_mint@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"pea_mega_mint"
+			],
+			"objclass": "ProjectileProperties",
+			"objdata": {
+				"Damage": 1800,
+				"ProjectileEmissions": [
+					{
+						"Type": "pea_mega",
+						"Count": 10
+					}
+				],
+				"YellowIgnitedType": "pea_mega_mint_flame_yellow",
+				"BlueIgnitedType": "pea_mega_mint_flame_blue",
+				"Size": {
+					"w": 20,
+					"h": 20
+				}
+			}
+		},
+		{
+			"aliases": [
+				"twinsunflower"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "twinsunflower",
+				"Properties": "RTID(twinsunflower@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"repeater"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "repeater",
+				"Properties": "RTID(repeater@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"bonkchoy"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "bonkchoy",
+				"Properties": "RTID(bonkchoy@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"wallnut"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "wallnut",
+				"Properties": "RTID(wallnut@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"chilibean"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "chilibean",
+				"Properties": "RTID(chilibean@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"lilypad"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "lilypad",
+				"Properties": "RTID(lilypad@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"twinsunflower"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+			    "SpawnedScale": 1.5,
+				"PlantfoodTime": 3,
+				"SunValue": 150,
+				"ProduceInterval": 23.5,
+				"ProduceIntervalAdditional": 1.5,
+				"ProduceCountdownStart": 5,
+				"ProduceCountdownStartAdditional": 5,
+				"Cooldown": 10,
+				"CooldownFrom": 1,
+				"SunCost": 125,
+				"BeghouledCost": 1500,
+				"Toughness": 600,
+				"Family": "Sun",
+				"MintProductionFactor": 2,
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 3,
+					"Plantfood": true
+				}
+			}
+		},
+		{
+			"aliases": [
+				"repeater"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+			    "SpawnedScale": 1.5,
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PeaType": "pea_mega",
+				"PeaTypePlantfood": "pea_mega",
+				"PeaTypeMega": "pea_mega_mint",
+				"PlantfoodPeaCount": 90,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 200,
+				"BeghouledCost": 2000,
+				"Toughness": 600,
+				"Family": "Peashooter",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"aliases": [
+				"bonkchoy"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+			    "SpawnedScale": 1.5,
+				"Damage": 30,
+				"DamageHeavy": 60,
+				"DamagePlantfood": 120,
+				"PlantfoodHitCount": 50,
+				"ZombieDetectorWidth": 4,
+				"TombDetectorWidth": 3,
+				"AttackInterval": 0.3,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 150,
+				"BeghouledCost": 1000,
+				"Toughness": 600,
+				"Family": "Melee",
+				"MintDamageFactor": 3,
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"aliases": [
+				"wallnut"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+			    "SpawnedScale": 1.5,
+				"CallsMirrorNutsOnDamaged": true,
+				"ArmorToughness": 8000,
+				"Cooldown": 20,
+				"CooldownFrom": 0.75,
+				"SunCost": 50,
+				"BeghouledCost": 1000,
+				"Toughness": 8000,
+				"Family": "Defence",
+				"MintBoostedProps": {
+					"ResistanceMult": 3,
+					"SpeedMult": 1,
+					"Plantfood": true
+				}
+			}
+		},
+		{
+			"aliases": [
+				"chilibean"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+			    "SpawnedScale": 1.5,
+				"CannotBeHealedByAloe": true,
+				"PlantfoodChildrenCount": 5,
+				"Cooldown": 20,
+				"CooldownFrom": 0.75,
+				"SunCost": 50,
+				"BeghouledCost": 2000,
+				"Toughness": 600,
+				"Family": "Poison",
+				"ChiliStunDuration": 60,
+				"MintPoisonDPS": 60,
+				"MintStunDurationFactor": 2,
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 1,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"aliases": [
+				"lilypad"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+			    "SpawnedScale": 1.5,
+				"CannotBeSheepenedByWizard": true,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 25,
+				"BeghouledCost": 1000,
+				"Toughness": 600,
+				"Family": "Nope"
+			}
+        },
+        {
+            "aliases": [
+                "modern_armor1"
+            ],
+            "objclass": "ArmorType",
+            "objdata": {
+                "Properties": "RTID(modern_armor1@CurrentLevel)",
+            "ArmorBasedOn": "modern_armor1"
+            }
+        },
+        {
+            "aliases": [
+                "beach_armor1"
+            ],
+            "objclass": "ArmorType",
+            "objdata": {
+                "Properties": "RTID(beach_armor1@CurrentLevel)",
+            "ArmorBasedOn": "beach_armor1"
+            }
+        },
+        {
+            "aliases": [
+                "modern_armor1"
+            ],
+            "objclass": "ArmorProperties",
+            "objdata": {
+                "isMetal": false,
+                "isIce": false,
+                "Toughness": 185,
+                "BowlingLevel": 1
+            }
+        },
+        {
+            "aliases": [
+                "modern_armor2"
+            ],
+            "objclass": "ArmorType",
+            "objdata": {
+                "Properties": "RTID(modern_armor2@CurrentLevel)",
+            "ArmorBasedOn": "modern_armor2"
+            }
+        },
+        {
+            "aliases": [
+                "beach_armor2"
+            ],
+            "objclass": "ArmorType",
+            "objdata": {
+                "Properties": "RTID(beach_armor2@CurrentLevel)",
+            "ArmorBasedOn": "beach_armor2"
+            }
+        },
+        {
+            "aliases": [
+                "modern_armor2"
+            ],
+            "objclass": "ArmorProperties",
+            "objdata": {
+                "isMetal": true,
+                "isIce": false,
+                "Toughness": 550,
+                "BowlingLevel": 1
+			}
+		},
+		{
+			"aliases": [
+				"tutorial_flag"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_flag@CurrentLevel)",
+				"ZombieBasedOn": "beach_flag"
+			}
+		},
+		{
+			"aliases": [
+				"beach_flag"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"WalkSPS": 0.36,
+				"EatDPS": 50,
+				"Toughness": 95
+			}
+		},
+		{
+			"aliases": [
+				"beach_armor1"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"WalkSPS": 0.2775,
+				"EatDPS": 50,
+				"Toughness": 95
+			}
+		},
+		{
+			"aliases": [
+				"swashbuckler"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"ChooseToSpawnOnNonDeckRows": false,
+				"WalkSPS": 0.2775,
+				"EatDPS": 50,
+				"Toughness": 95,
+				"LandingColumns": [
+					5
+				]
+			}
+		},
+		{
+			"aliases": [
+				"beach_armor1"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_armor1@CurrentLevel)",
+				"ZombieBasedOn": "beach_armor1"
+			}
+		},
+		{
+			"aliases": [
+				"beach_fem_armor1"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_armor1@CurrentLevel)",
+				"ZombieBasedOn": "beach_fem_armor1"
+			}
+		},
+		{
+			"aliases": [
+				"beach_armor2"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_armor1@CurrentLevel)",
+				"ZombieBasedOn": "beach_armor2"
+			}
+		},
+		{
+			"aliases": [
+				"beach_fem_armor2"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_armor1@CurrentLevel)",
+				"ZombieBasedOn": "beach_fem_armor2"
+			}
+		},
+		{
+			"aliases": [
+				"duckytube_armor1"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_armor1@CurrentLevel)",
+				"ZombieBasedOn": "duckytube_armor1"
+			}
+		},
+		{
+			"aliases": [
+				"duckytube_armor2"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_armor1@CurrentLevel)",
+				"ZombieBasedOn": "duckytube_armor2"
+			}
+		},
+		{
+			"aliases": [
+				"beach_fisherman"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(beach_fisherman@CurrentLevel)",
+				"ZombieBasedOn": "beach_fisherman"
+			}
+		},
+		{
+			"aliases": [
+				"beach_fisherman"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"WalkSPS": 0.2775,
+				"EatDPS": 50,
+				"Toughness": 500
+			}
+		},
+		{
+			"aliases": [
+				"swashbuckler"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(swashbuckler@CurrentLevel)",
+				"ZombieBasedOn": "swashbuckler"
+			}
+		},
+		{
+			"aliases": [
+				"future_jetpack_veteran"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(future_jetpack_veteran@CurrentLevel)",
+				"ZombieBasedOn": "future_jetpack_veteran"
+			}
+		},
+		{
+			"aliases": [
+				"future_jetpack_veteran"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"WalkSPS": 1.125,
+				"EatDPS": 75,
+				"Toughness": 185
+			}
+		},
+		{
+			"aliases": [
+				"monk_drink"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(monk_drink@CurrentLevel)",
+				"ZombieBasedOn": "monk_drink"
+			}
+		},
+		{
+			"aliases": [
+				"monk_drink_veteran"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(monk_drink@CurrentLevel)",
+				"ZombieBasedOn": "monk_drink_veteran"
+			}
+		},
+		{
+			"aliases": [
+				"monk_drink"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"WalkSPS": 0.3,
+				"EatDPS": 50,
+				"Toughness": 300,
+				"HitDamage": 125
+			}
+		},
+		{
+			"aliases": [
+				"kongfu_bronze_strong"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(kongfu_bronze_strong@CurrentLevel)",
+				"ZombieBasedOn": "kongfu_bronze_strong"
+			}
+		},
+		{
+			"aliases": [
+				"kongfu_bronze_strong"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"WalkSPS": 0.24,
+				"EatDPS": 50,
+				"Toughness": 300
+			}
+		},
+		{
+			"aliases": [
+				"modern_allstar"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(modern_allstar@CurrentLevel)",
+				"ZombieBasedOn": "modern_allstar"
+			}
+		},
+		{
+			"aliases": [
+				"modern_allstar"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "SpawnedScale": 0.75,
+				"SmashDamage": 750,
+				"WalkSPS": 0.24,
+				"EatDPS": 50,
+				"Toughness": 550
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 12,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)"
+					],
+					[
+						"RTID(Wave11@CurrentLevel)"
+					],
+					[
+						"RTID(Wave12@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Row": "2",
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Row": "6",
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Row": "1",
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Row": "5",
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Row": "6",
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(future_jetpack_veteran@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fisherman@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(future_jetpack_veteran@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_fisherman@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fisherman@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(future_jetpack_veteran@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink_veteran@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+				    {
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_allstar@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(modern_allstar@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(kongfu_bronze_strong@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave11"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(monk_drink_veteran@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fisherman@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fisherman@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave12"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(kongfu_bronze_strong@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(kongfu_bronze_strong@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(swashbuckler@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(duckytube_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_allstar@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_allstar@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(future_jetpack_veteran@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(monk_drink_veteran@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

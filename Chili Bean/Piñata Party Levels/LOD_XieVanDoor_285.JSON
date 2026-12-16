@@ -1,0 +1,766 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(ConveyorBelt@CurrentLevel)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(Rails@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(SkyTutorialStage@CurrentLevel)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_A"
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 5,
+                        "MaxPackets": 0
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "MaxCount": 15,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "redstinger",
+                        "Weight": 1
+                    },
+                    {
+                        "MaxCount": 3,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "anthurium",
+                        "Weight": 1000
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Rails"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_sky",
+                "Railcarts": [
+                    {
+                        "Column": 1,
+                        "Row": 2
+                    },
+                    {
+                        "Column": 3,
+                        "Row": 0
+                    },
+                    {
+                        "Column": 3,
+                        "Row": 3
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 1,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 3,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "SkyTutorialStage"
+            ],
+            "objclass": "LawnType",
+            "objdata": {
+                "LawnBaseOn": "HeroesStage",
+                "Properties": "RTID(SkyTutorialStage@CurrentLevel)"
+			}
+        },
+        {
+            "aliases": [
+                "SkyTutorialStage"
+            ],
+            "objclass": "LawnProperties",
+            "objdata": {
+                "Basic_Zombie": [
+                    "sky"
+                ],
+                "Flag_Zombie": [
+                    "sky_flag"
+                ],
+                "Rally_Zombie": [
+                    "sky_flag_veteran"
+                ],
+                "Armor1_Zombie": [
+                    "sky_armor1"
+                ],
+                "Armor2_Zombie": [
+                    "sky_armor2"
+                ],
+                "Armor3_Zombie": [
+                    "sky_armor3"
+                ],
+                "Armor4_Zombie": [
+                    "sky_armor4"
+                ],
+                "Imp_Zombie": [
+                    "sky_imp"
+                ],
+                "Gargantuar_Zombie": [
+                    "sky_gargantuar"
+                ],
+                "Gravestone": [
+                    "gravestone_tutorial"
+                ],
+                "Mower": "mower_future",
+                "RailCart": "railcart_sky",
+                "Music": "Sky",
+                "IsAtNight": false
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 12,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave11@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					],
+					[
+						"RTID(Wave12@CurrentLevel)",
+						"RTID(Thunder@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+				    {
+				        "Row": "2",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+				        "Row": "3",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(sky_dronemaker@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_gargantuar@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "3",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_gargantuar@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+				    {
+				        "Row": "1",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(sky_dronemaker@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+				        "Row": "2",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave11"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+				    {
+				        "Row": "1",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_gargantuar@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(sky_dronemaker@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_armor2@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave12"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+				        "Row": "1",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "1",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "2",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "3",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "4",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					},
+					{
+				        "Row": "5",
+						"Type": "RTID(sky_electric@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Thunder"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

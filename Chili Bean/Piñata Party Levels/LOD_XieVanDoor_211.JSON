@@ -1,0 +1,337 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(ModernMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(Potholepuddle@CurrentLevel)",
+					"RTID(Rails@CurrentLevel)",
+					"RTID(ProtectThePlant@CurrentLevel)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(FallsStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+        },
+        {
+            "aliases": [
+                "Potholepuddle"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "000010000",
+                            "000010000",
+                            "000010000",
+                            "000010000",
+                            "000010000"
+                        ],
+                        "TypeName": "potholepool"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "shinevine"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+				        "RTID(LevelDeadLine@CurrentLevel)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+        },
+        {
+            "aliases": [
+                "LevelDeadLine"
+            ],
+            "objclass": "LevelDeadLineProps",
+            "objdata": {
+                "SuppressObjectiveTip": false,
+                "Countdown": 190,
+                "Events": [
+                    "RTID(Deadline@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Deadline"
+            ],
+            "objclass": "LoseGameWaveActionProps",
+            "objdata": {
+                "Tip": {
+                    "en": "",
+                    "zh": ""
+                },
+                "SmallTip": {
+                    "en": "Mission Fail",
+                    "zh": "任务失败"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Rails"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_tutorial",
+                "Railcarts": [
+                    {
+                        "Column": 0,
+                        "Row": 2
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 0,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ProtectThePlant"
+            ],
+            "objclass": "ProtectThePlantChallengeProperties",
+            "objdata": {
+                "MustProtectCount": 1,
+                "Plants": [
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "PlantType": "gatling"
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 8,
+				"WaveCount": 8,
+				"SuppressFlagZombie": true,
+				"ZombieCountdownFirstWaveSecs": 3,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)",
+						"RTID(TutorialLine@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+					    "Row": "3",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+					    "Row": "5",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+					    "Row": "2",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+					    "Row": "4",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+					    "Row": "1",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+					    "Row": "3",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					},
+					{
+					    "Row": "5",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+					    "Row": "2",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					},
+					{
+					    "Row": "4",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+					    "Row": "1",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					},
+					{
+					    "Row": "3",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					},
+					{
+					    "Row": "5",
+						"Type": "RTID(foodfight_chefster@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases":[
+                "TutorialLine"
+            ],
+            "objclass":"TutorialLabelProperties",
+            "objdata":{
+                "String":"",
+                "StringMultiLanguage":{
+                    "en":"Jester Zombies walks faster when spinning!",
+                    "zh":"小丑僵尸旋转期间移速更快！"
+                },
+                "LifeSpan":3
+			}
+		},
+		{}
+	],
+	"version": 1
+}

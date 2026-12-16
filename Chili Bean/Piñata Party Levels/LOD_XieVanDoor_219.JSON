@@ -1,0 +1,367 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(BeachMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(Potholepuddle@CurrentLevel)",
+					"RTID(ProtectThePlant@CurrentLevel)",
+					"RTID(GridItem@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(BeachTutorialStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+			}
+        },
+        {
+            "aliases": [
+                "Potholepuddle"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "000111111",
+                            "000000000",
+                            "000000000",
+                            "000000000",
+                            "000111111"
+                        ],
+                        "TypeName": "potholepool"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ProtectThePlant"
+            ],
+            "objclass": "ProtectThePlantChallengeProperties",
+            "objdata": {
+                "MustProtectCount": 6,
+                "Plants": [
+                    {
+                        "GridX": 0,
+                        "GridY": 0,
+                        "PlantType": "banana"
+                    },
+                    {
+                        "GridX": 1,
+                        "GridY": 0,
+                        "PlantType": "banana"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 0,
+                        "PlantType": "banana"
+                    },
+                    {
+                        "GridX": 0,
+                        "GridY": 4,
+                        "PlantType": "banana"
+                    },
+                    {
+                        "GridX": 1,
+                        "GridY": 4,
+                        "PlantType": "banana"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 4,
+                        "PlantType": "banana"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "GridItem"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "000000000",
+                            "000000000",
+                            "101010101",
+                            "111111111",
+                            "000000000"
+                        ],
+                        "TypeName": "slider_up_modern"
+                    },
+                    {
+                        "GridMatrix": [
+                            "000000000",
+                            "111111111",
+                            "010101010",
+                            "000000000",
+                            "000000000"
+                        ],
+                        "TypeName": "slider_down_modern"
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 3,
+				"WaveCount": 9,
+				"LevelJamList": [
+				        "jam_punk",
+				        "jam_pop",
+				        "jam_rap",
+				        "jam_8bit",
+				        "jam_metal"
+				    ],
+				    "FlagWaveVeteranOverrideTypes": [
+                    0,
+                    0,
+                    1
+                ],
+				"ZombieCountdownFirstWaveSecs": 3,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+				    {
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(explorer_veteran@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(explorer_veteran@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lawn_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(explorer_veteran@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

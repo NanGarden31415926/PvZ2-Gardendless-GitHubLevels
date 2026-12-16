@@ -1,0 +1,882 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(Rails@CurrentLevel)",
+					"RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(ZombiePlacement@CurrentLevel)",
+					"RTID(ModPlants@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"MusicType": "MiniGame_B",
+				"StageModule": "RTID(LostCityTutorialStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true
+            }
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "enchantmint"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ModPlants"
+            ],
+            "objclass": "PlantModifierProperties",
+            "objdata": {
+                "HidePlantfood": true,
+                "SuppressParticle": true,
+                "List": [
+                    {
+                        "Type": "enchantmint",
+                        "NewObjdata": {
+				"SpawnedScale": 0.001,
+				"lifespan": 1
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Rails"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_egypt",
+                "Railcarts": [
+                    {
+                        "Column": 0,
+                        "Row": 2
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 0,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombiePlacement"
+            ],
+            "objclass": "InitialZombieProperties",
+            "objdata": {
+                "InitialZombiePlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "lostcity_crystalskull"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"lostcity_crystalskull"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(lostcity_crystalskull@CurrentLevel)",
+				"ZombieBasedOn": "lostcity_crystalskull"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_crystalskull"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+    			"WalkSPS": 0,
+    			"EatDPS": 0,
+    			"Toughness": 300,
+    			"LaserBeamDamage": 1200,
+				"LaserBeamLength": 650,
+				"LaserCooldownTime": 0.01,
+				"ChargingTime": 0.1,
+    			"CanBeCarriedByCarts": true
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 5,
+				"WaveCount": 15,
+				"SuppressFlagZombie": true,
+				"ZombieCountdownFirstWaveSecs": 2,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)"
+					],
+					[
+						"RTID(Wave16@CurrentLevel)"
+					],
+					[
+						"RTID(Wave17@CurrentLevel)"
+					],
+					[
+						"RTID(Wave18@CurrentLevel)"
+					],
+					[
+						"RTID(Wave19@CurrentLevel)"
+					],
+					[
+						"RTID(Wave20@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_big_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_big_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(turkeypult_big_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave11"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave12"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave13"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave14"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave15"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(turkeypult_big_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave16"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(turkeypult_big_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave17"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave18"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_big_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave19"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave20"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zoybean@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(turkeypult_turkey@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

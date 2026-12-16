@@ -1,0 +1,441 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(CamelMinigameIntro@LevelModules)",
+					"RTID(AutoCollect@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(Rails@CurrentLevel)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(Points@CurrentLevel)",
+					"RTID(ZombieHighLight@CurrentLevel)",
+					"RTID(LevelScheduler@CurrentLevel)",
+					"RTID(LevelScheduler1@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(BowlingBulbMinigame@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(EightiesTutorialStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+            }
+        },
+        {
+            "aliases": [
+                "Points"
+            ],
+            "objclass": "LevelPointRectangleProps",
+            "objdata": {
+                "TargetPoints": 7500,
+                "FinishLevelOnReachingTarget": true,
+                "ForceZombieBasePoint": 100,
+                "ForceZombieBasePointForEach": [
+                    {
+                        "BasePoint": 100,
+                        "Type": "eighties_8bit"
+                    }
+                ],
+                "Rectangles": [
+                    {
+                        "PointMult": 1,
+                        "Corner": {
+                            "x": 4,
+                            "y": 0
+                        },
+                        "Size": {
+                            "w": 9,
+                            "h": 5
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "CabinetRect"
+            ],
+            "objclass": "RectangleProps",
+            "objdata": {
+                "Values": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0
+                }
+            }
+        },
+        {
+            "aliases": [
+                "LevelScheduler"
+            ],
+            "objclass": "LevelSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 5,
+                    "Min": 5
+                },
+                "TimeBetween": {
+                    "Max": 2,
+                    "Min": 5
+                },
+                "Repeat": {
+                    "Max": 5,
+                    "Min": 5
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": false,
+                "Events": [
+                    "RTID(GridItems@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "LevelScheduler1"
+            ],
+            "objclass": "LevelSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 0,
+                    "Min": 0
+                },
+                "TimeBetween": {
+                    "Max": 0,
+                    "Min": 0
+                },
+                "Repeat": {
+                    "Max": 1,
+                    "Min": 1
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": false,
+                "Events": [
+                    "RTID(jam_8bit@CurrentLevel)"
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"jam_8bit"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+			    "NotificationEvents": [
+                    "jam_8bit"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "snowpea"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 0,
+                        "TypeName": "spikeweed"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 1,
+                        "TypeName": "spikeweed"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 2,
+                        "TypeName": "spikeweed"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 3,
+                        "TypeName": "spikeweed"
+                    },
+                    {
+                        "GridX": 3,
+                        "GridY": 4,
+                        "TypeName": "spikeweed"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"spikeweed"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "spikeweed",
+				"Properties": "RTID(spikeweed@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"snowpea"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "snowpea",
+				"Properties": "RTID(snowpea@CurrentLevel)"
+            }
+		},
+		{
+			"aliases": [
+				"snowpea"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+				"ShootInterval": 0.6,
+				"ShootIntervalAdditional": 0
+			}
+		},
+		{
+			"aliases": [
+				"spikeweed"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+				"Damage": 1000,
+				"ImmuneToBoomBox": true,
+				"AttackInterval": 0.5,
+				"PlantfoodDuration": 5,
+				"PlantfoodDPS": 400,
+				"PlantfoodSideDPS": 20,
+				"PlantfoodDragSPS": 3,
+				"Cooldown": 5,
+				"SpawnedScale": 0.001,
+				"CooldownFrom": 0.5,
+				"SunCost": 100,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Sharp",
+				"MintDamageFactor": 5,
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"aliases": [
+				"eighties_8bit"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(eighties_8bit@CurrentLevel)",
+				"ZombieBasedOn": "eighties_8bit"
+			}
+		},
+		{
+			"aliases": [
+				"eighties_8bit"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ZombieSort": "Normal",
+				"WalkSPS": 1.5,
+				"EatDPS": 100,
+				"Toughness": 1,
+				"WavePointCost": 100,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "BowlingBulbMinigame"
+            ],
+            "objclass": "BowlingMinigameProperties",
+            "objdata": {
+                "BowlingFoulLine": 3,
+                "SuppressObjectiveTip": true
+            }
+        },
+        {
+            "aliases": [
+                "ZombieHighLight"
+            ],
+            "objclass": "ZombieHighLightProps",
+            "objdata": {
+                "Oldest": true
+            }
+        },
+        {
+            "aliases": [
+                "eightiesarcadecabinet"
+            ],
+            "objclass": "TombstoneType",
+            "objdata": {
+                "Properties": "RTID(eightiesarcadecabinet@CurrentLevel)",
+                "TombstoneBasedOn": "eightiesarcadecabinet"
+    		}
+        },
+        {
+            "aliases": [
+                "eightiesarcadecabinet"
+            ],
+            "objclass": "TombstoneProperties",
+            "objdata": {
+                "Toughness": 99999,
+                "Flying": false,
+                "HotPotatoMeltable": false,
+                "GraveBusterPlantable": false,
+                "HitRect": "RTID(CabinetRect@CurrentLevel)",
+                "JamStyle": "jam_8bit",
+                "SummonInterval": {
+                    "Max": 5,
+                    "Min": 8
+                },
+                "SummonnedZombies": [
+                    {
+                        "Weight": 100,
+                        "Type": "eighties_8bit"
+                    }
+                ]
+			}
+        },
+        {
+            "aliases": [
+                "Rails"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_future",
+                "Railcarts": [
+                    {
+                        "Column": 0,
+                        "Row": 2
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 0,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+						"RTID(LevelDeadLine@CurrentLevel)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+        },
+        {
+            "aliases": [
+                "LevelDeadLine"
+            ],
+            "objclass": "LevelDeadLineProps",
+            "objdata": {
+                "SuppressObjectiveTip": false,
+                "Countdown": 180,
+                "Events": [
+                    "RTID(Deadline@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Deadline"
+            ],
+            "objclass": "LoseGameWaveActionProps",
+            "objdata": {
+                "Tip": {
+                    "en": "",
+                    "zh": ""
+                },
+                "SmallTip": {
+                    "en": "Mission Fail",
+                    "zh": "任务失败"
+                }
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 12,
+				"ZombieCountdownFirstWaveSecs": 99999999999,
+				"Waves": []
+			}
+        },
+        {
+            "aliases": [
+                "GridItems"
+            ],
+            "objclass": "SpawnGravestonesWaveActionProps",
+            "objdata": {
+                "DisplacePlants": false,
+                "GravestonePool": [
+                    {
+                        "Count": 1,
+                        "Type": "RTID(eightiesarcadecabinet@CurrentLevel)"
+                    }
+                ],
+                "SpawnEffectAnimID": "POPANIM_EFFECTS_TOMBSTONE_DARK_SPAWN_EFFECT",
+                "SpawnPositionsPool": [
+                    {
+                        "mX": 8,
+                        "mY": 0
+                    },
+                    {
+                        "mX": 8,
+                        "mY": 1
+                    },
+                    {
+                        "mX": 8,
+                        "mY": 2
+                    },
+                    {
+                        "mX": 8,
+                        "mY": 3
+                    },
+                    {
+                        "mX": 8,
+                        "mY": 4
+                    }
+                ],
+                "SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise"
+			}
+		},
+		{}
+	],
+	"version": 1
+}

@@ -1,0 +1,913 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(FluidDrag@CurrentLevel)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(FrozenZombiePlacement@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(PvPStage@CurrentLevel)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true,
+                "MusicType": "MiniGame_B"
+            }
+        },
+        {
+            "aliases": [
+                "PvPStage"
+            ],
+            "objclass": "LawnType",
+            "objdata": {
+                "LawnBaseOn": "PvPStage",
+                "Properties": "RTID(PvPStage@CurrentLevel)"
+			}
+        },
+        {
+            "aliases": [
+                "PvPStage"
+            ],
+            "objclass": "LawnProperties",
+            "objdata": {
+                "Basic_Zombie": [
+                    "tutorial"
+                ],
+                "Flag_Zombie": [
+                    "tutorial_flag"
+                ],
+                "Rally_Zombie": [
+                    "tutorial_flag_veteran"
+                ],
+                "Armor1_Zombie": [
+                    "tutorial_armor1"
+                ],
+                "Armor2_Zombie": [
+                    "tutorial_armor2"
+                ],
+                "Armor3_Zombie": [
+                    "tutorial_armor2"
+                ],
+                "Armor4_Zombie": [
+                    "tutorial_armor4"
+                ],
+                "RailCart": "railcart_tutorial",
+                "Music": "Modern",
+                "IsAtNight": true
+            }
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					{
+						"PlantType": "sunflower",
+						"Level": -1
+					},
+					{
+						"PlantType": "repeater",
+						"Level": -1
+					},
+					{
+						"PlantType": "kernelpult",
+						"Level": -1
+					},
+					{
+						"PlantType": "chardguard",
+						"Level": -1
+					},
+					{
+						"PlantType": "chilibean",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "preset"
+			}
+		},
+		{
+			"aliases": [
+				"chardguard"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "chardguard",
+				"Properties": "RTID(chardguard@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"chardguard"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+				"MaxBounceTime": 3,
+				"BounceDistance": 1,
+				"Cooldown": 15,
+				"CooldownFrom": 1,
+				"SunCost": 75,
+				"BeghouledCost": 1000,
+				"Toughness": 1500,
+				"Family": "Defence",
+				"MintBoostedProps": {
+					"ResistanceMult": 3,
+					"SpeedMult": 1,
+					"Plantfood": true
+				}
+			}
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 2,
+                        "GridY": 2,
+                        "TypeName": "repeater"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenZombiePlacement"
+            ],
+            "objclass": "InitialZombieProperties",
+            "objdata": {
+                "InitialZombiePlacements": [
+                    {
+                        "GridX": 8,
+                        "GridY": 2,
+                        "TypeName": "tutorial"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"lostcity_lostpilot"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(lostcity_lostpilot@CurrentLevel)",
+				"ZombieBasedOn": "lostcity_lostpilot"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_lostpilot"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"HangingNoEatTimeUntilDrop": 0.5,
+				"WalkSPS": 0.13875,
+				"EatDPS": 100,
+				"Toughness": 350,
+				"WavePointCost": 150,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"ZombiesToBringWith": []
+            }
+		},
+		{
+			"aliases": [
+				"eighties_breakdancer"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(eighties_breakdancer@CurrentLevel)",
+				"ZombieBasedOn": "eighties_breakdancer"
+			}
+		},
+		{
+			"aliases": [
+				"eighties_breakdancer"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.1734375,
+				"EatDPS": 100,
+				"Toughness": 250,
+				"JamWalkSpeedMult": 1.5,
+				"KickDistance": 0.8,
+				"KickingTime": 0.5,
+				"JamStyle": "jam_rap",
+				"WavePointCost": 300,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+		},
+		{
+			"aliases": [
+				"sky_battleplane"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky_battleplane@CurrentLevel)",
+				"ZombieBasedOn": "sky_battleplane"
+			}
+		},
+		{
+			"aliases": [
+				"sky_battleplane"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"CannotBeTransformedByWitchHazel": true,
+				"CannotBeEnlightenedBySolarSage": true,
+				"ChooseToSpawnOnDeepWaterRows": true,
+				"CannotBeSwallowedByChomper": true,
+				"CannotBeDraggedByTangleKelp": true,
+				"ChooseToSpawnOnNonDeckRows": true,
+				"WalkSPS": 0.15,
+				"EatDPS": 100,
+				"Toughness": 1000,
+				"ImpToughness": 390,
+				"BulletType": "sky_battleplane_bullet",
+				"CrashDamage": 1200,
+				"CrashDamageToShip": 1200,
+				"ImpDeathSpeedMult": 2,
+				"BulletSpeed": 8,
+				"ArmDroppingHealthPct": -100,
+				"ImpArmDroppingHealthPct": 0.5,
+				"WavePointCost": 700,
+				"Weight": 4000,
+				"SkyCityShipDetectXOffset": -60,
+				"HitRect": "RTID(SkyBattlePlaneHitRect@RectangleProps)",
+				"AttackRect": "RTID(SkyBattlePlaneAttackRect@RectangleProps)"
+            }
+		},
+		{
+			"aliases": [
+				"modern_balloon"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(modern_balloon@CurrentLevel)",
+				"ZombieBasedOn": "modern_balloon"
+			}
+		},
+		{
+			"aliases": [
+				"modern_balloon"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ChooseToSpawnOnNonDeckRows": true,
+				"WalkSPS": 0.3,
+				"BalloonWalkSPS": 0.3,
+				"EatDPS": 100,
+				"Toughness": 650,
+				"BalloonToughness": 0,
+				"WavePointCost": 400,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"HitRectWithBalloon": "RTID(BalloonHitRect@RectangleProps)",
+				"AttackRectWithBalloon": "RTID(BalloonAttackRect@RectangleProps)"
+            }
+		},
+		{
+			"aliases": [
+				"lostcity_excavator"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(lostcity_excavator@CurrentLevel)",
+				"ZombieBasedOn": "lostcity_excavator"
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_jane"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(lostcity_jane@CurrentLevel)",
+				"ZombieBasedOn": "lostcity_jane"
+            }
+		},
+		{
+			"aliases": [
+				"lostcity_excavator"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"ShovelDamage": 300,
+				"WalkSPS": 0.225
+			}
+		},
+		{
+			"aliases": [
+				"lostcity_jane"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.1875
+            }
+		},
+		{
+			"aliases": [
+				"tutorial"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(tutorial@CurrentLevel)",
+				"ZombieBasedOn": "tutorial"
+            }
+		},
+		{
+			"aliases": [
+				"tutorial_armor1"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(tutorial@CurrentLevel)",
+				"ZombieBasedOn": "tutorial_armor1"
+			}
+		},
+		{
+			"aliases": [
+				"tutorial_armor2"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(tutorial@CurrentLevel)",
+				"ZombieBasedOn": "tutorial_armor1"
+            }
+		},
+		{
+			"aliases": [
+				"tutorial"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.13875
+			}
+		},
+		{
+			"aliases": [
+				"tutorial_flag"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(tutorial_flag@CurrentLevel)",
+				"ZombieBasedOn": "tutorial_flag"
+			}
+		},
+		{
+			"aliases": [
+				"tutorial_imp"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(tutorial_flag@CurrentLevel)",
+				"ZombieBasedOn": "tutorial_imp"
+			}
+		},
+		{
+			"aliases": [
+				"tutorial_flag"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"WalkSPS": 0.18
+			}
+		},
+		{
+			"aliases": [
+				"vase_gargantuar"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(vase_gargantuar@CurrentLevel)",
+				"ZombieBasedOn": "vase_gargantuar"
+			}
+		},
+		{
+			"aliases": [
+				"vase_gargantuar"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+				"SmashDamage": 3000,
+				"WalkSPS": 0.1125,
+				"ImpColumns": [
+					-2
+				],
+				"ImpColumnsAreRelative": true
+			}
+        },
+        {
+            "aliases": [
+                "FluidDrag"
+            ],
+            "objclass": "FluidDragProperties",
+            "objdata": {
+                "DragCoefficient": 0.015,
+                "ExtraGravity": 0.07
+            }
+        },
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 12,
+				"LevelJamList": [
+				        "jam_rap"
+				    ],
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)",
+						"RTID(ParachuteRainEvent1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)"
+					],
+					[
+						"RTID(Wave11@CurrentLevel)",
+						"RTID(ParachuteRainEvent2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave12@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(tutorial@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lostcity_jane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_excavator@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lostcity_excavator@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_jane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_jane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_excavator@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+				    {
+						"Type": "RTID(sky_battleplane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_excavator@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_jane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(sky_battleplane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave11"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor2@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_excavator@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_excavator@CurrentLevel)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave12"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(sky_battleplane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(vase_gargantuar@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(vase_gargantuar@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(eighties_breakdancer@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial_armor1@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(lostcity_jane@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(tutorial@CurrentLevel)"
+					},
+					{
+						"Type": "RTID(modern_balloon@CurrentLevel)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "ParachuteRainEvent1"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": "7",
+                "ColumnStart": 5,
+                "GroupSize": "2",
+                "SpiderCount": 3,
+                "SpiderZombieName": "lostcity_lostpilot",
+                "TimeBeforeFullSpawn": "4",
+                "TimeBetweenGroups": "0.4",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5"
+            }
+        },
+        {
+            "aliases": [
+                "ParachuteRainEvent2"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": "7",
+                "ColumnStart": 5,
+                "GroupSize": "2",
+                "SpiderCount": 5,
+                "SpiderZombieName": "lostcity_lostpilot",
+                "TimeBeforeFullSpawn": "4",
+                "TimeBetweenGroups": "0.4",
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": "1.5"
+			}
+		},
+		{}
+	],
+	"version": 1
+}
