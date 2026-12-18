@@ -1,0 +1,250 @@
+{
+  "#comment": "Cowboy Zomboss",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "FirstOutroNarrative": "EditorFirstOutroNarrative",
+        "ForceToWorldMap": true,
+        "GameFeaturesToUnlock": [
+          "world_trophy_cowboy"
+        ],
+        "LevelNumber": 35,
+        "LoadDefaultMusic": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "MusicType": "MiniGame_A",
+        "NormalPresentTable": "cowboy_normal_01",
+        "RepeatPlayForceToWorldMap": true,
+        "ShinyPresentTable": "cowboy_shiny_01",
+        "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)",
+        "Name": "[WEST_LEVEL_NAME]",
+        "Description": "[PLAYERS_TRIP_TO_WEST]",
+        "StageModule": "RTID(WestStage@LevelModules)",
+        "Modules": [
+          "RTID(ZombossIntro@LevelModules)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(ZombossBattle@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)"
+        ],
+        "WrittenBy": "大帝de眼泪"
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "Delay": 2,
+            "MaxPackets": 0
+          },
+          {
+            "Delay": 3,
+            "MaxPackets": 2
+          },
+          {
+            "Delay": 5,
+            "MaxPackets": 4
+          },
+          {
+            "Delay": 8,
+            "MaxPackets": 8
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "MaxCount": 4,
+            "MaxWeightFactor": 0,
+            "Weight": 20,
+            "PlantType": "electriccurrant"
+          },
+          {
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "Weight": 7,
+            "PlantType": "spikeweed"
+          },
+          {
+            "Weight": 15,
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "PlantType": "chardguard"
+          },
+          {
+            "Weight": 15,
+            "MinWeightFactor": 5,
+            "MaxCount": 2,
+            "PlantType": "melonpult"
+          },
+          {
+            "Weight": 10,
+            "MaxCount": 3,
+            "MaxWeightFactor": 0,
+            "PlantType": "cranjelly"
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ZombossBattle"
+      ],
+      "objclass": "ZombossBattleModuleProperties",
+      "objdata": {
+        "ReservedColumnCount": 2,
+        "ZombossDeathColumn": 5,
+        "ZombossDeathRow": 3,
+        "ZombossMechType": "zombossmech_cowboy2",
+        "ZombossSpawnGridPosition": {
+          "mX": 6,
+          "mY": 3
+        }
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "Waves": []
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 1,
+            "Row": 0
+          },
+          {
+            "Column": 1,
+            "Row": 4
+          },
+          {
+            "Column": 3,
+            "Row": 2
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 1,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 3,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ],
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "Even as the West was wild, so is my fury even wilder!",
+              "zh": "西部是狂野的，但我的愤怒更甚！"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "Face me! Face me and the rebuilt and improved Zombot War Wagon!",
+              "zh": "面对我吧！面对我和我重造的牛车格斗者！"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "aliases": [
+        "EditorFirstOutroNarrative"
+      ],
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "EXCITED",
+            "Lines": {
+              "en": "It was a stagecoach, it was a robot... it was Complete Cowboy CRAAAAY-ziness!",
+              "zh": "那是一辆牛车，又是一个机器人……还是完全的牛仔式疯狂！"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "EXCITED",
+            "Lines": {
+              "en": "Our premium plants proved up to the task, User Dave.",
+              "zh": "我们强大的植物不负众望，用户戴夫。"
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "NPC_EXIT"
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "All my efforts... useless! For success, I have to constantly refine my new creation!",
+              "zh": "我所有的努力……全白费了！为了成功，我必须不断改进我的新作品！"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
