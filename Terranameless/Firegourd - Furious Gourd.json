@@ -1,0 +1,1265 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "DescriptionMultiLanguage":{
+					"en":"Learn how to use Fire Gourd",
+					"zh":"学习火葫芦的使用技巧"
+				},
+                "FirstIntroNarrative": "Firegourd_INTRO",
+                "FirstOutroNarrative": "Firegourd_OUTRO",
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(BowlingBulbMinigame@CurrentLevel)",
+                    "RTID(LevelScheduler0@CurrentLevel)",
+                    "RTID(InitialPlantPlacement@CurrentLevel)"
+                    
+                ],
+                "WrittenBy": "泰拉无名君",
+                "NameMultiLanguage": {
+                    "en":"Firegourd —— Furious Gourd",
+					"zh":"火葫芦 —— 愤怒之火"
+                },
+                "StageModule": "RTID(MonkStage@LevelModules)",
+                "MusicType": "MiniGame_B"
+            }
+        },
+
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 3,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 6,
+                        "MaxPackets": 2
+                    },
+                    {
+                        "Delay": 9,
+                        "MaxPackets": 4
+                    },
+                    {
+                        "Delay": 12,
+                        "MaxPackets": 8
+                    }
+                ],
+                "InitialPlantList": [],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 75
+                    }
+                ]
+            }
+        },
+
+{
+            "objclass": "NarrativeProperties",
+            "aliases": [
+                "Firegourd_INTRO"
+            ],
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Fire Gourd is a common plant in challenge decks. Do you know how to use it?",
+                            "zh": "火葫芦是挑战卡组中常见的植物，你知道该怎么使用它吗？"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Fire Gourd deals 150 damage per second for 5 seconds, totaling 750 damage per breath. Its maximum range is 5 tiles, and the damage of multiple Fire Gourds can stack.",
+                            "zh": "火葫芦的每秒伤害是150点，持续5秒，一次喷火共造成750点伤害。最远距离是5格，且多个火葫芦的伤害可以叠加。"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "When Fire Gourd has not fully cooled down, you can judge its flame range by observing how fast it sways.",
+                            "zh": "在火葫芦尚未完全冷却完成时，可以通过观察它的摇晃速度来判断喷火距离。"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Cooldown only affects the flame range; it does not reduce the damage of a single breath.",
+                            "zh": "冷却时间只会影响喷火距离，并不会降低单次喷火的伤害。"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Using Fire Gourd rhythmically will get twice the result with half the effort.",
+                            "zh": "有节奏地使用火葫芦，能够让你事半功倍。"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "When a Drunken Monk Zombie is about to drink at half health, immediately make the Fire Gourd attack so it burns to death before drinking — achieving a \"single-fire drinker kill\".",
+                            "zh": "在酒鬼武僧僵尸即将半血喝酒时，立即使他抬手攻击能够让他在喝酒前就被烧死，实现“单火杀酒”。"
+                        }
+                    },
+
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Burn all the zombies to ashes!",
+                            "zh": "把僵尸们全部烧成灰吧！"
+                        }
+                    }
+
+                ]
+            }
+        },
+
+            {
+      "aliases": [
+        "Firegourd_OUTRO"
+      ],
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "I believe you now have a good understanding of how to use Fire Gourd.",
+              "zh": "相信你已经对火葫芦的用法有了一些了解。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "The 4-gem deck \"Raging Fire\" in Wulin Temple Level 29 is the culmination of Fire Gourd decks. Wish you an early victory!",
+              "zh": "武林寺庙第29关的4钻卡组愤怒之火是火葫芦卡组的集大成之作。祝你能够早日通关！"
+            }
+          }
+        ]
+      }
+    },
+
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+
+
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "ZombieCountdownFirstWaveSecs": 5,
+                "FlagWaveInterval": 30,
+                "WaveCount": 30,
+                "SuppressFlagZombie": true,
+                "WaveSpendingPointIncrement": 100,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Missile3@CurrentLevel)"
+                    ],
+
+                    [
+                        "RTID(Wave2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Missile3@CurrentLevel)"
+                    ],
+
+                    [
+                        "RTID(Wave3@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent8@CurrentLevel)"   
+                    ],
+                    [
+                        "RTID(Missile3@CurrentLevel)",
+                        "RTID(Missile8@CurrentLevel)"
+                    ],
+
+                    [
+                        "RTID(Wave4@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent4@CurrentLevel)"   
+                    ],
+                    [
+                        "RTID(Missile4@CurrentLevel)",
+                        "RTID(Missile2@CurrentLevel)"
+                    ],
+
+                    [
+                        "RTID(Wave5@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)",
+                        "RTID(SpawnPlantsEventiceburg1@CurrentLevel)",
+                        "RTID(SpawnPlantsEventiceburg2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Missile3@CurrentLevel)"
+                    ],
+
+                    [
+                        "RTID(Wave6@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent4@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent7@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent9@CurrentLevel)"
+
+                    ],
+                    [
+                        "RTID(Missile2@CurrentLevel)",
+                        "RTID(Missile4@CurrentLevel)",
+                        "RTID(Missile7@CurrentLevel)",
+                        "RTID(Missile9@CurrentLevel)"
+                        
+                    ],
+
+                    [
+                        "RTID(Wave7@CurrentLevel)",
+                        "RTID(Wave7ModConveyor@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent4@CurrentLevel)",
+                        "RTID(SpawnPlantsEventstunion@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Missile4@CurrentLevel)",
+                        "RTID(Missile2@CurrentLevel)"
+                    ],
+                    
+                    
+                    [
+                        "RTID(Wave8@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent1@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent4@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent5@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent6@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent7@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent9@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent10@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Missile1@CurrentLevel)",
+                        "RTID(Missile2@CurrentLevel)",
+                        "RTID(Missile4@CurrentLevel)",
+                        "RTID(Missile5@CurrentLevel)",
+                        "RTID(Missile6@CurrentLevel)",
+                        "RTID(Missile7@CurrentLevel)",
+                        "RTID(Missile9@CurrentLevel)",
+                        "RTID(Missile10@CurrentLevel)"
+                    ],
+                                           
+                    [
+                        "RTID(Wave10@CurrentLevel)",
+                        "RTID(Wave10ModConveyor@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent8@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent9@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent10@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave11@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent4@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent5@CurrentLevel)"
+
+                    ],
+                    [
+                        "RTID(Wave12@CurrentLevel)",
+                        "RTID(Wave12ModConveyor@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent1@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent6@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent7@CurrentLevel)"
+
+                    ]
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "InitialPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "firegourd"
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent1"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "10000000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent2"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "10000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent3"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "10000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent4"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "10000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent5"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "10000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent6"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "01000000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent7"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "01000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent8"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "01000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent9"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "01000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent10"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "firegourd",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "01000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },   
+        
+        {
+            "aliases": [
+                "SpawnPlantsEventstunion"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "stunion",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "01000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },  
+
+        {
+            "aliases": [
+                "SpawnPlantsEventiceburg1"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "iceburg",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00010000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },  
+        {
+            "aliases": [
+                "SpawnPlantsEventiceburg2"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "iceburg",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00001000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },  
+
+        {
+            "aliases": [
+                "Missile1"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 0,
+                        "mY": 0
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile2"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 0,
+                        "mY": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile3"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 0,
+                        "mY": 2
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile4"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 0,
+                        "mY": 3
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Missile5"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 0,
+                        "mY": 4
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Missile6"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 1,
+                        "mY": 0
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile7"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 1,
+                        "mY": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile8"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 1,
+                        "mY": 2
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile9"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 1,
+                        "mY": 3
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Missile10"
+            ],
+            "objclass": "MissileLocateWaveActionProps",
+            "objdata": {
+                "MissileCount": 0,
+                "MissileFallCountdown": 1,
+                "WaveStartMessage": "[WARNING_MISSILE]",
+                "Locations": [
+                    {
+                        "mX": 1,
+                        "mY": 4
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave7ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "Type": "RTID(sunbean@PlantTypes)",
+                        "MaxDelivered": 1,
+                        "Weight": 100
+                    }
+                ],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave10ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "Type": "RTID(sunbean@PlantTypes)",
+                        "MaxDelivered": 3,
+                        "Weight": 100
+                    }
+                ],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave12ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "Type": "RTID(sunbean@PlantTypes)",
+                        "MaxDelivered": 2,
+                        "Weight": 100
+                    }
+                ],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "4",
+                        "Row": "3",
+                        "Type": "RTID(kongfu@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(monk@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "3",
+                        "Type": "RTID(abbot@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "3",
+                        "Row": "3",
+                        "Type": "RTID(abbot_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(monk_blade@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "3",
+                        "Type": "RTID(kongfu_hammer@ZombieTypes)"
+                    },
+                    {
+                        "Column": "4",
+                        "Row": "3",
+                        "Type": "RTID(abbot_fan@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",
+                        "Row": "3",
+                        "Type": "RTID(monk_nunchaku@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "4",
+                        "Row": "3",
+                        "Type": "RTID(abbot_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(abbot_3section_staff@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "3",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",
+                        "Row": "3",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "6",
+                        "Row": "2",
+                        "Type": "RTID(abbot_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "4",
+                        "Type": "RTID(abbot_3section_staff@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(abbot_torch@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "3",
+                        "Type": "RTID(abbot_torch@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "7",
+                        "Row": "2",
+                        "Type": "RTID(abbot_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",
+                        "Row": "4",
+                        "Type": "RTID(abbot_armor4@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "2",
+                        "Row": "2",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)"
+                    },
+                    {
+                        "Column": "3",
+                        "Row": "2",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "4",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "4",
+                        "Row": "1",
+                        "Type": "RTID(kongfu_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "4",
+                        "Row": "2",
+                        "Type": "RTID(kongfu_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "4",
+                        "Row": "4",
+                        "Type": "RTID(monk_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "4",
+                        "Row": "5",
+                        "Type": "RTID(monk_armor2@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "8",
+                        "Row": "3",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "4",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "5",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave11"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "7",
+                        "Row": "3",
+                        "Type": "RTID(abbot_torch@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",
+                        "Row": "4",
+                        "Type": "RTID(abbot_torch@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",
+                        "Row": "5",
+                        "Type": "RTID(abbot_torch@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave12"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(abbot_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(abbot_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(abbot_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(abbot_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(abbot_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(abbot_armor1@ZombieTypes)"
+                    },
+                    {
+                        
+                        "Row": "5",
+                        "Type": "RTID(abbot_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(abbot_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(abbot_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(abbot_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(monk_blade@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(monk_blade@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(monk_nunchaku@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(monk_nunchaku@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(kongfu_hammer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(kongfu_hammer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(abbot_3section_staff@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(abbot_3section_staff@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    }
+
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        }
+
+    ]
+}

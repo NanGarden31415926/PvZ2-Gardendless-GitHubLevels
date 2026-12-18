@@ -1,0 +1,1982 @@
+{
+    "#comment": "Flood in the Sky",
+    "version": 1,
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "LevelNumber": 1,
+                "Loot": "RTID(NoLoot@LevelModules)",
+                "FirstIntroNarrative": "EditorFirstIntroNarrative",
+                "NameMultiLanguage": {
+                    "en": "Flood in the Sky",
+                    "zh": "水天一色"
+                },
+                "Description": "Sea or Sky?",
+                "StartingSun": 50,
+                "StageModule": "RTID(SkyUnarmedStage@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(Tide@CurrentLevel)",
+                    "RTID(FrozenPlantPlacement@CurrentLevel)"
+                ],
+                "WrittenBy": "fakeman",
+                "MusicType": "MiniGame_A"
+            }
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "ChallengesAlwaysAvailable": true,
+                "Challenges": [
+                    [
+                        "RTID(BeatTheLevel@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "BeatTheLevel"
+            ],
+            "objclass": "StarChallengeBeatTheLevelProps",
+            "objdata": {}
+        },
+        {
+            "aliases": [
+                "Tide"
+            ],
+            "objclass": "TideProperties",
+            "objdata": {
+                "StartingWaveLocation": 3
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Delay": 3
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "MaxCount": 15,
+                        "MaxWeightFactor": 0,
+                        "Weight": 60,
+                        "PlantType": "lilypad"
+                    },
+                    {
+                        "Weight": 15,
+                        "MinCount": 0,
+                        "MinWeightFactor": 2,
+                        "MaxWeightFactor": 0,
+                        "MaxCount": 2,
+                        "CooldownSeconds": 10,
+                        "PlantType": "wintermelon"
+                    },
+                    {
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 15,
+                        "Weight": 5,
+                        "PlantType": "ghostpepper"
+                    },
+                    {
+                        "Weight": 15,
+                        "MaxCount": 3,
+                        "MinCount": 1,
+                        "MinWeightFactor": 3,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 10,
+                        "PlantType": "cantaloupe"
+                    },
+                    {
+                        "MaxCount": 1,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 45,
+                        "Weight": 1,
+                        "MaxDelivered": 1,
+                        "PlantType": "icebloom"
+                    },
+                    {
+                        "Weight": 20,
+                        "MaxCount": 5,
+                        "MinCount": 0,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 3,
+                        "PlantType": "repeater"
+                    },
+                    {
+                        "Weight": 10,
+                        "MaxCount": 25,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 3,
+                        "PlantType": "lightningreedbaby"
+                    },
+                    {
+                        "Weight": 15,
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 5,
+                        "PlantType": "akee"
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "MinNextWaveHealthPercentage": 0.5,
+                "MaxNextWaveHealthPercentage": 0.65,
+                "FlagWaveInterval": 7,
+                "WaveCount": 21,
+                "WaveSpendingPointIncrement": 10,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)",
+                        "RTID(Wave2TidalChangeEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave3BeachAmbushEvent0@CurrentLevel)",
+                        "RTID(Wave3@CurrentLevel)",
+                        "RTID(Wave3ModConveyor0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave4@CurrentLevel)",
+                        "RTID(Wave4BeachAmbushEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)",
+                        "RTID(Wave6ThunderChargeEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)",
+                        "RTID(Wave7ModConveyor0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave8BeachAmbushEvent0@CurrentLevel)",
+                        "RTID(Wave8BeachAmbushEvent0_1@CurrentLevel)",
+                        "RTID(Wave8@CurrentLevel)",
+                        "RTID(Wave8ThunderChargeEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave10@CurrentLevel)",
+                        "RTID(Wave10ModConveyor0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave11TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave11ThunderChargeEvent0@CurrentLevel)",
+                        "RTID(Wave11@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave12@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave13ThunderChargeEvent0@CurrentLevel)",
+                        "RTID(Wave13@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave14TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave14BeachAmbushEvent0@CurrentLevel)",
+                        "RTID(Wave14@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave15@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave16TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave16BeachAmbushEvent0@CurrentLevel)",
+                        "RTID(Wave16@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave17@CurrentLevel)",
+                        "RTID(Wave17ThunderChargeEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave18TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave18@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave19@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave20@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave21TidalChangeEvent0@CurrentLevel)",
+                        "RTID(Wave21BeachAmbushEvent0@CurrentLevel)",
+                        "RTID(Wave21BeachAmbushEvent0_1@CurrentLevel)",
+                        "RTID(Wave21BeachAmbushEvent0_2@CurrentLevel)",
+                        "RTID(Wave21ThunderChargeEvent0@CurrentLevel)",
+                        "RTID(Wave21@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_unarmed@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 7,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave3TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 6,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave3BeachAmbushEvent0"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "beach_gargantuar",
+                "ZombieCount": 1,
+                "ColumnStart": 2,
+                "ColumnEnd": 3,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 5,
+                        "MinWeightFactor": 20,
+                        "MaxWeightFactor": 0,
+                        "Weight": 15,
+                        "MinCount": 2,
+                        "Type": "RTID(chardguard@PlantTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 2,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4BeachAmbushEvent0"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "RTID(sky_unarmed_local_3@CurrentLevel)",
+                "ZombieCount": 1,
+                "ColumnStart": 5,
+                "ColumnEnd": 6,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave5TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 9,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6ThunderChargeEvent0"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fisherman@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "Weight": 40,
+                        "MaxCount": 10,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(floawerPot@PlantTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 3,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave8BeachAmbushEvent0"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "RTID(sky_unarmed_local_1@CurrentLevel)",
+                "ZombieCount": 4,
+                "ColumnStart": 4,
+                "ColumnEnd": 5,
+                "GroupSize": 2,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave8BeachAmbushEvent0_1"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "sky_twin",
+                "ZombieCount": 1,
+                "ColumnStart": 5,
+                "ColumnEnd": 6,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8ThunderChargeEvent0"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_dronemaker_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 6,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fisherman@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "Weight": 1,
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0,
+                        "CooldownSeconds": 15,
+                        "Type": "RTID(banana@PlantTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave11TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 9,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave11ThunderChargeEvent0"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave11"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_arbiterx@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave12"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave13ThunderChargeEvent0"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave13"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_dronemaker_local_1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave14TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 6,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave14BeachAmbushEvent0"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "beach_gargantuar",
+                "ZombieCount": 2,
+                "ColumnStart": 2,
+                "ColumnEnd": 3,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave14"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fisherman@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave15"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave16TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 4,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave16BeachAmbushEvent0"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "sky_twin",
+                "ZombieCount": 2,
+                "ColumnStart": 4,
+                "ColumnEnd": 5,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave16"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_dronemaker_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_gargantuar@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave17"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_arbiterx@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave17ThunderChargeEvent0"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave18TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 9,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave18"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fisherman@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave19"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(beach_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_local_1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave20"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_arbiterx@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_arbiterx@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_twin@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_dronemaker_local_1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave21TidalChangeEvent0"
+            ],
+            "objclass": "TidalChangeWaveActionProps",
+            "objdata": {
+                "TidalChange": {
+                    "ChangeAmount": 6,
+                    "ChangeType": "absolute"
+                }
+            }
+        },
+        {
+            "aliases": [
+                "Wave21BeachAmbushEvent0"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "beach_gargantuar",
+                "ZombieCount": 1,
+                "ColumnStart": 2,
+                "ColumnEnd": 3,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave21BeachAmbushEvent0_1"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "sky_arbiterx",
+                "ZombieCount": 1,
+                "ColumnStart": 5,
+                "ColumnEnd": 6,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave21BeachAmbushEvent0_2"
+            ],
+            "objclass": "BeachStageEventZombieSpawnerProps",
+            "objdata": {
+                "ZombieName": "sky_twin",
+                "ZombieCount": 1,
+                "ColumnStart": 4,
+                "ColumnEnd": 5,
+                "GroupSize": 1,
+                "TimeBeforeFullSpawn": 0.5,
+                "TimeBetweenGroups": 0.25
+            }
+        },
+        {
+            "aliases": [
+                "Wave21ThunderChargeEvent0"
+            ],
+            "objclass": "ThunderChargeWaveActionProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "TimeBetween": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "WaveStartMessage": "[WARNING_THUNDER_STRIKE]",
+                "Thunders": [
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": 1,
+                        "LinkedPlantCount": 5
+                    },
+                    {
+                        "Sign": -1,
+                        "LinkedPlantCount": 5
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave21"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(sky_dronemaker_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_dronemaker_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(beach_fisherman@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_3@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_2@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(sky_unarmed_local_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_fem_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_battleplane@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(sky_electric@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 1,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 4,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 3,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 0,
+                        "GridY": 3,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 1,
+                        "GridY": 0,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 1,
+                        "GridY": 2,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 1,
+                        "GridY": 4,
+                        "TypeName": "lilypad"
+                    },
+                    {
+                        "GridX": 2,
+                        "GridY": 1,
+                        "TypeName": "lilypad"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "ZombieType",
+            "aliases": [
+                "sky_unarmed_local_1"
+            ],
+            "objdata": {
+                "Properties": "RTID(sky_unarmed_local_1_props@CurrentLevel)",
+                "ZombieBasedOn": "sky_unarmed"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "sky_unarmed_local_1_props"
+            ],
+            "objdata": {
+                "SunCost": 50,
+                "NormalDeathWhenMowed": true,
+                "ZombieSort": "Normal",
+                "ChooseToSpawnOnNonDeckRows": true,
+                "WalkSPS": 0.27,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "SkyCityShipDetectXOffsetFiring": -60,
+                "SkyCityShipDetectXOffset": -40,
+                "ShipDPS": 100,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+                "StartingArmors": [
+                    "sky_armor1"
+                ]
+            }
+        },
+        {
+            "objclass": "ZombieType",
+            "aliases": [
+                "sky_unarmed_local_2"
+            ],
+            "objdata": {
+                "Properties": "RTID(sky_unarmed_local_2_props@CurrentLevel)",
+                "ZombieBasedOn": "sky_unarmed"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "sky_unarmed_local_2_props"
+            ],
+            "objdata": {
+                "SunCost": 50,
+                "NormalDeathWhenMowed": true,
+                "ZombieSort": "Normal",
+                "ChooseToSpawnOnNonDeckRows": true,
+                "WalkSPS": 0.27,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "SkyCityShipDetectXOffsetFiring": -60,
+                "SkyCityShipDetectXOffset": -40,
+                "ShipDPS": 100,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+                "StartingArmors": [
+                    "sky_armor2"
+                ]
+            }
+        },
+        {
+            "objclass": "ZombieType",
+            "aliases": [
+                "sky_unarmed_local_3"
+            ],
+            "objdata": {
+                "Properties": "RTID(sky_unarmed_local_3_props@CurrentLevel)",
+                "ZombieBasedOn": "sky_unarmed"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "sky_unarmed_local_3_props"
+            ],
+            "objdata": {
+                "SunCost": 50,
+                "NormalDeathWhenMowed": true,
+                "ZombieSort": "Normal",
+                "ChooseToSpawnOnNonDeckRows": true,
+                "WalkSPS": 0.27,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "SkyCityShipDetectXOffsetFiring": -60,
+                "SkyCityShipDetectXOffset": -40,
+                "ShipDPS": 100,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+                "StartingArmors": [
+                    "future_armor4"
+                ]
+            }
+        },
+        {
+            "objclass": "ZombieType",
+            "aliases": [
+                "sky_local_1"
+            ],
+            "objdata": {
+                "Properties": "RTID(sky_local_1_props@CurrentLevel)",
+                "ZombieBasedOn": "sky"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "sky_local_1_props"
+            ],
+            "objdata": {
+                "SunCost": 50,
+                "NormalDeathWhenMowed": true,
+                "ZombieSort": "Normal",
+                "ChooseToSpawnOnNonDeckRows": true,
+                "WalkSPS": 0.27,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "SkyCityShipDetectXOffsetFiring": -60,
+                "SkyCityShipDetectXOffset": -40,
+                "ShipDPS": 100,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "objclass": "ZombieType",
+            "aliases": [
+                "sky_dronemaker_local_1"
+            ],
+            "objdata": {
+                "Properties": "RTID(sky_dronemaker_local_1_props@CurrentLevel)",
+                "ZombieBasedOn": "sky_dronemaker"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "sky_dronemaker_local_1_props"
+            ],
+            "objdata": {
+                "SunCost": 350,
+                "NormalDeathWhenMowed": true,
+                "ZombossLaneSummon": true,
+                "ImmuneToZomboss": true,
+                "CannotBeTransformedByWitchHazel": true,
+                "ImmuneToShrinkingViolet": true,
+                "ImmuneToSporeShroom": true,
+                "CannotBeDetectedByPowerToss": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeEnlightenedBySolarSage": true,
+                "CannotBeHypnotizedByProjectiles": true,
+                "CannotBeGrabbedByPtero": true,
+                "TargetListBecomesBlackList": false,
+                "CannotCarryPlantfoodsInWaves": true,
+                "LivesInDeepWater": true,
+                "WalkSPS": 0.185,
+                "EatDPS": 100,
+                "Toughness": 2000,
+                "ImmuneToGarlic": true,
+                "WavePointCost": 1400,
+                "Weight": 2500,
+                "HitRect": "RTID(DarkKingHitRect@RectangleProps)",
+                "AttackRect": "RTID(DarkKingAttackRect@RectangleProps)",
+                "PlantablePlants": [
+                    "ghostpepper"
+                ],
+                "ValidDroneTargets": [
+                    "sky",
+                    "sky_electric",
+                    "sky_flag",
+                    "sky_armor1",
+                    "sky_armor2",
+                    "sky_unarmed_local_1",
+                    "sky_unarmed_local_2",
+                    "sky_unarmed_local_3",
+                    "sky_unarmed"
+                ],
+                "DroneInterval": {
+                    "Min": 16,
+                    "Max": 20
+                }
+            }
+        },
+        {
+            "objclass": "NarrativeProperties",
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER",
+                        "Lines": {
+                            "zh": ""
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "这是怎么回事？天上怎么发起了洪水？",
+                            "en": "What's going on? Why is there a flood coming from the sky?"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "这意味着我们将受到两个世界僵尸的联合攻击。",
+                            "en": "This means we will face a combined attack from zombies of two worlds."
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "不必为此担心，我们有着充足的补给。",
+                            "en": "Don't worry about that. We have plenty of supplies."
+                        }
+                    }
+                ]
+            },
+            "aliases": [
+                "EditorFirstIntroNarrative"
+            ]
+        }
+    ]
+}

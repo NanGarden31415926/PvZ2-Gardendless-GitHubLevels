@@ -1,0 +1,1753 @@
+{
+  "#comment": "Ice-Water Mixture",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+        "objdata": {
+            "LevelNumber": 1,
+            "Loot": "RTID(NoLoot@LevelModules)",
+            "FirstIntroNarrative": "EditorFirstIntroNarrative",
+            "NameMultiLanguage": {
+                "en": "Ice-Water Mixture",
+                "zh": "冰水混合物"
+            },
+            "Description": "So Cold...",
+            "StartingSun": 50,
+            "StageModule": "RTID(IceageTutorialStage@LevelModules)",
+            "Modules": [
+                "RTID(StandardIntro@LevelModules)",
+                "RTID(DefaultSunDropper@LevelModules)",
+                "RTID(ZombiesDeadWinCon@LevelModules)",
+                "RTID(SeedBank@CurrentLevel)",
+                "RTID(DefaultZombieWinCondition@LevelModules)",
+                "RTID(NewWaves@CurrentLevel)",
+                "RTID(InitialGridItems@CurrentLevel)",
+                "RTID(Gravestones@CurrentLevel)",
+                "RTID(FrozenPlantPlacement@CurrentLevel)"
+            ],
+            "WrittenBy": "fakeman",
+            "MusicType": "MiniGame_A"
+
+        }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "PlantExcludeList": [
+          "floawerPot",
+          "xshot",
+          "shootingstarfruit",
+          "lilypad",
+          "cranjelly",
+          "skyshooter",
+          "guacodile",
+          "ghostpepper",
+          "moonbean",
+          "seashooter",
+          "pineapple",
+          "bulbkekengi",
+          "loquat",
+          "peacommando",
+          "lotorpedo",
+          "aquavine",
+          "tanglekelp",
+          "solarsage",
+          "asparagus",
+          "megagatling",
+          "electriccurrant",
+          "glaciershroom",
+          "powerlily"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 7,
+        "WaveCount": 21,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2StormEvent0@CurrentLevel)",
+            "RTID(Wave2FrostWindEvent0@CurrentLevel)",
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8FrostWindEvent0@CurrentLevel)",
+            "RTID(Wave8StormEvent0@CurrentLevel)",
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11FrostWindEvent0@CurrentLevel)",
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13StormEvent0@CurrentLevel)",
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)",
+            "RTID(Wave15StormEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave17FrostWindEvent0@CurrentLevel)",
+            "RTID(Wave17@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave18StormEvent0@CurrentLevel)",
+            "RTID(Wave18StormEvent0_1@CurrentLevel)",
+            "RTID(Wave18@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave19@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave20@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave21FrostWindEvent0@CurrentLevel)",
+            "RTID(Wave21StormEvent0@CurrentLevel)",
+            "RTID(Wave21@CurrentLevel)"
+          ]
+        ],
+        "SuppressFlagZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 7,
+        "ColumnEnd": 8,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2FrostWindEvent0"
+      ],
+      "objclass": "FrostWindWaveActionProps",
+      "objdata": {
+        "Winds": [
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor3@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8FrostWindEvent0"
+      ],
+      "objclass": "FrostWindWaveActionProps",
+      "objdata": {
+        "Winds": [
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 1
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 2
+          },
+          {
+            "Direction": "right",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 4
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 5,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11FrostWindEvent0"
+      ],
+      "objclass": "FrostWindWaveActionProps",
+      "objdata": {
+        "Winds": [
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 0
+          },
+          {
+            "Direction": "left",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 1
+          },
+          {
+            "Direction": "right",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "right",
+            "Row": 3
+          },
+          {
+            "Direction": "right",
+            "Row": 3
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          },
+          {
+            "Direction": "left",
+            "Row": 4
+          },
+          {
+            "Direction": "left",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor3@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 3,
+        "ColumnEnd": 3,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 1,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)",
+            "Row": "1"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)",
+            "Row": "1"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave15"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor3@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor3@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave15StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 4,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave17FrostWindEvent0"
+      ],
+      "objclass": "FrostWindWaveActionProps",
+      "objdata": {
+        "Winds": [
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 2
+          },
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "right",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 4
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave17"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave18StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 3,
+        "ColumnEnd": 3,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave18StormEvent0_1"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 4,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave18"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave19"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave20"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor4@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave21FrostWindEvent0"
+      ],
+      "objclass": "FrostWindWaveActionProps",
+      "objdata": {
+        "Winds": [
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 0
+          },
+          {
+            "Direction": "left",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "right",
+            "Row": 0
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 1
+          },
+          {
+            "Direction": "right",
+            "Row": 1
+          },
+          {
+            "Direction": "right",
+            "Row": 1
+          },
+          {
+            "Direction": "left",
+            "Row": 2
+          },
+          {
+            "Direction": "left",
+            "Row": 2
+          },
+          {
+            "Direction": "right",
+            "Row": 2
+          },
+          {
+            "Direction": "right",
+            "Row": 3
+          },
+          {
+            "Direction": "right",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 3
+          },
+          {
+            "Direction": "left",
+            "Row": 4
+          },
+          {
+            "Direction": "left",
+            "Row": 4
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          },
+          {
+            "Direction": "right",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave21StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 5,
+        "ColumnEnd": 6,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave21"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_armor4@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(explorer_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor4@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialGridItems"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 8,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 6,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 4,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 3,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 2,
+            "GridY": 3,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 3,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 4,
+            "GridY": 3,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 4,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 3,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 6,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 8,
+            "GridY": 3,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 3,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 8,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 8,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 8,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 6,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 2,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "ForceSpawnData": [
+          {
+            "GridX": 7,
+            "GridY": 0,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 7,
+            "GridY": 2,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 7,
+            "GridY": 3,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 6,
+            "GridY": 2,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 8,
+            "GridY": 0,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 8,
+            "GridY": 3,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 7,
+            "GridY": 4,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 3,
+            "GridY": 3,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 2,
+            "GridY": 4,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 5,
+            "GridY": 1,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 5,
+            "GridY": 3,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 5,
+            "GridY": 4,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 3,
+            "GridY": 1,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 6,
+            "GridY": 3,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 4,
+            "GridY": 2,
+            "TypeName": "planttarget_iceblock"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "planttarget_iceblock"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 3,
+            "GridY": 0,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 3,
+            "GridY": 2,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 3,
+            "GridY": 4,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 2,
+            "GridY": 3,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 2,
+            "GridY": 1,
+            "TypeName": "lilypad"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "昨天下了一场大雨，之后气温骤降，现在我们的草坪上到处都是积水和冰块！",
+                "en": "There was a heavy rain yesterday, followed by a sharp drop in temperature. Now our lawn is covered in puddles and ice!"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "检测到一大波僵尸正在接近。准备迎战。",
+                "en": "A huge wave of zombies is detected approaching. Prepare for battle."
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我的最新研究成果——悖论制造机已经问世！",
+                "en": "My latest invention — the Paradox Generator — is complete!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我把你们的所有水生植物和飞行植物都卷入了时空悖论中！",
+                "en": "I've dragged all your aquatic and flying plants into a time paradox!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "机器尚未达到最大运转功率...让我看看...再加上这三种植物...",
+                "en": "The machine hasn't reached its maximum operating power yet... Let me see... Add these three more plants..."
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "这次你们无路可退了...祝你们好运，哈哈！",
+                "en": "You have nowhere to run this time... Good luck, haha!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_EXIT",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我们只能依靠剩下的这些睡莲了！",
+                "en": "We can only rely on these remaining Lilypads!"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "这将是一场硬仗，打起十二分精神！",
+                "en": "This is going to be a tough fight. Stay fully alert!"
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    }
+  ]
+}

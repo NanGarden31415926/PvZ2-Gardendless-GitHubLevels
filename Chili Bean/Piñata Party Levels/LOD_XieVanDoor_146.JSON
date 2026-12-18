@@ -1,0 +1,437 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(Potholepuddle@CurrentLevel)",
+					"RTID(Rails@CurrentLevel)",
+					"RTID(ZombiePlacement@CurrentLevel)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(ModPlants@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"MusicType": "MiniGame_B",
+				"StageModule": "RTID(SportzballStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true
+			}
+        },
+        {
+            "aliases": [
+                "Potholepuddle"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemMatrixes": [
+                    {
+                        "GridMatrix": [
+                            "000000001",
+                            "000001001",
+                            "000001001",
+                            "000001001",
+                            "000000001"
+                        ],
+                        "TypeName": "potholepuddle"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 2,
+                        "GridY": 2,
+                        "TypeName": "enchantmint"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ModPlants"
+            ],
+            "objclass": "PlantModifierProperties",
+            "objdata": {
+                "HidePlantfood": true,
+                "SuppressParticle": true,
+                "List": [
+                    {
+                        "Type": "enchantmint",
+                        "NewObjdata": {
+				"SpawnedScale": 0.001,
+				"lifespan": 1
+                        }
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+				        "RTID(FlowerLine@CurrentLevel)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+		},
+		{
+			"aliases": [
+				"FlowerLine"
+			],
+			"objclass": "StarChallengeZombieDistanceProps",
+			"objdata": {
+				"TargetDistance": 2.5
+            }
+        },
+        {
+            "aliases": [
+                "Rails"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_tutorial",
+                "Railcarts": [
+                    {
+                        "Column": 2,
+                        "Row": 2
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 2,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombiePlacement"
+            ],
+            "objclass": "InitialZombieProperties",
+            "objdata": {
+                "InitialZombiePlacements": [
+                    {
+                        "GridX": 2,
+                        "GridY": 2,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "GridX": 6,
+                        "GridY": 2,
+                        "TypeName": "imp"
+                    }
+                ]
+            }
+		},
+		{
+			"aliases": [
+				"eighties_glitter"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(eighties_glitter@CurrentLevel)",
+				"ZombieBasedOn": "eighties_glitter"
+			}
+		},
+		{
+			"aliases": [
+				"eighties_glitter"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+    			"WalkSPS": 0,
+    			"CanBeCarriedByCarts": true
+    		}
+		},
+		{
+			"aliases": [
+				"sportzball_imp"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sportzball_imp@CurrentLevel)",
+				"ZombieBasedOn": "sportzball_imp"
+			}
+		},
+		{
+			"aliases": [
+				"sportzball_imp"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+    			"WalkSPS": 0.3
+    		}
+		},
+		{
+			"aliases": [
+				"imp"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(imp@CurrentLevel)",
+				"ZombieBasedOn": "sportzball_imp"
+			}
+		},
+		{
+			"aliases": [
+				"imp"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+    			"ZombieSort": "Zomboss",
+    			"WalkSPS": 0
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 20,
+				"WaveCount": 20,
+				"SuppressFlagZombie": true,
+				"LevelJam": "jam_pop",
+				"ZombieCountdownFirstWaveSecs": 0.00000000000000000000001,
+				"Waves": [
+					[
+						"RTID(Allstar@CurrentLevel)"
+					],
+					[
+						"RTID(TutorialLine1@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					],
+					[
+						"RTID(RandomFootball@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases":[
+				"RandomFootball"
+			],
+			"objclass":"RandomEventsProps",
+			"objdata":{
+				"EventCount":{
+					"Min":1,
+					"Max":1
+				},
+				"Events":[
+					"RTID(Lane1@CurrentLevel)",
+					"RTID(Lane2@CurrentLevel)",
+					"RTID(Lane3@CurrentLevel)",
+					"RTID(Lane4@CurrentLevel)",
+					"RTID(Lane5@CurrentLevel)"
+				]
+			}
+		},
+		{
+			"aliases":[
+				"Lane1"
+			],
+			"objclass":"SpawnZombiesJitteredWaveActionProps",
+			"objdata":{
+				"AdditionalPlantfood":0,
+				"Zombies":[
+					{
+						"Row":"1",
+						"Type":"RTID(sportzball_imp@CurrentLevel)"
+					},
+					{
+						"Row":"1",
+						"Type":"RTID(modern_allstar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases":[
+				"Lane2"
+			],
+			"objclass":"SpawnZombiesJitteredWaveActionProps",
+			"objdata":{
+				"AdditionalPlantfood":0,
+				"Zombies":[
+					{
+						"Row":"2",
+						"Type":"RTID(sportzball_imp@CurrentLevel)"
+					},
+					{
+						"Row":"2",
+						"Type":"RTID(modern_allstar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases":[
+				"Lane3"
+			],
+			"objclass":"SpawnZombiesJitteredWaveActionProps",
+			"objdata":{
+				"AdditionalPlantfood":0,
+				"Zombies":[
+					{
+						"Row":"3",
+						"Type":"RTID(sportzball_imp@CurrentLevel)"
+					},
+					{
+						"Row":"3",
+						"Type":"RTID(modern_allstar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases":[
+				"Lane4"
+			],
+			"objclass":"SpawnZombiesJitteredWaveActionProps",
+			"objdata":{
+				"AdditionalPlantfood":0,
+				"Zombies":[
+					{
+						"Row":"4",
+						"Type":"RTID(sportzball_imp@CurrentLevel)"
+					},
+					{
+						"Row":"4",
+						"Type":"RTID(modern_allstar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases":[
+				"Lane5"
+			],
+			"objclass":"SpawnZombiesJitteredWaveActionProps",
+			"objdata":{
+				"AdditionalPlantfood":0,
+				"Zombies":[
+					{
+						"Row":"5",
+						"Type":"RTID(sportzball_imp@CurrentLevel)"
+					},
+					{
+						"Row":"5",
+						"Type":"RTID(modern_allstar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases":[
+				"Allstar"
+			],
+			"objclass":"SpawnZombiesJitteredWaveActionProps",
+			"objdata":{
+				"AdditionalPlantfood":0,
+				"Zombies":[
+					{
+                        "Row": "3",
+                        "Column": "8",
+						"Type": "RTID(modern_allstar@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases":[
+                "TutorialLine1"
+            ],
+            "objclass":"TutorialLabelProperties",
+            "objdata":{
+                "String":"",
+                "StringMultiLanguage":{
+                    "en":"Drag the minecart to move the Glitter Zombie!",
+                    "zh":"拖拽矿车以移动闪动僵尸！"
+                },
+                "LifeSpan":3
+			}
+		},
+		{}
+	],
+	"version": 1
+}

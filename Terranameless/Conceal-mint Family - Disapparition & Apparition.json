@@ -1,0 +1,1819 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "DescriptionMultiLanguage":{
+					"en":"Conceal-mint Family — Disapparition & Apparition",
+					"zh":" 暗影家族 —— 幻影移形"
+				},
+                "FirstIntroNarrative": "Conceal_INTRO",
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(BowlingBulbMinigame@CurrentLevel)",
+                    "RTID(LevelScheduler0@CurrentLevel)",
+                    "RTID(InitialPlantPlacement@CurrentLevel)",
+                    "RTID(RailcartTutorial@CurrentLevel)",
+                    "RTID(CowboyRails@CurrentLevel)",
+                    "RTID(ProtectThePlant@CurrentLevel)",
+                    "RTID(ConveyorBelt@CurrentLevel)"
+                ],
+                "WrittenBy": "泰拉无名君",
+                "NameMultiLanguage": {
+                    "en":"Conceal-mint Family — Disapparition & Apparition",
+					"zh":" 暗影家族 —— 幻影移形"
+                },
+                "StageModule": "RTID(WestStage@LevelModules)",
+                "MusicType": "MiniGame_B"
+            }
+        },
+
+
+        {
+            "objclass": "NarrativeProperties",
+            "aliases": [
+                "Conceal_INTRO"
+            ],
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "By repeatedly entering and exiting shadow form, we can bring out the full potential of several plants in the Conceal-mint family.",
+                            "zh": "通过反复进出暗影状态，我们可以充分发挥暗影家族几位成员的潜力。"
+                        }
+                    },
+            
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Once a Nightshade in shadow form has locked onto a zombie, exiting shadow form right away lets it deal extra damage.",
+                            "zh": "暗影形态的夜影龙葵索敌僵尸后，快速退出暗影形态可以打出更高伤害。"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "When Shadow Peashooter and Grimrose refresh their shadow form, their remaining drag charges are reset.",
+                            "zh": "暗影豌豆和暗樱草刷新暗影形态后，会重置当前的可拖拽次数。"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "When Murkadamia refreshes its shadow form, its shield value is restored as well.",
+                            "zh": "暗影夏威夷果刷新暗影形态后，其护盾值也会被重置。"
+                        }
+                    }
+
+                ]
+            }
+        },
+
+        {
+      "aliases": [
+        "CowboyRails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+        {
+            "Column": 0,
+            "Row": 1
+          },
+          {
+            "Column": 1,
+            "Row": 1
+          },
+          {
+            "Column": 2,
+            "Row": 1
+          },
+          {
+            "Column": 4,
+            "Row": 1
+          }
+        ],
+        "Rails": [
+        {
+            "Column": 0,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 1,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 2,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 4,
+            "RowEnd": 4,
+            "RowStart": 0
+          }
+        ]
+      }
+    },
+
+    {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "LevelJam": "jam_pop",
+                "ZombieCountdownFirstWaveSecs": 5,
+                "FlagWaveInterval": 21,
+                "FlagWaveVeteranOverrideTypes": [
+                    1
+                ],
+                "WaveCount": 21,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)"
+                        
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent5@CurrentLevel)",
+                        "RTID(MissileColumn1@CurrentLevel)",
+                        "RTID(MissileColumn3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)",
+                        "RTID(MissileColumn4@CurrentLevel)",
+                        "RTID(MissileColumn5@CurrentLevel)",
+                        "RTID(MissileColumn6@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Waveextra@CurrentLevel)",
+                        "RTID(MissileColumn3@CurrentLevel)",
+                        "RTID(SpawnPlantsEventextra@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent9@CurrentLevel)",
+                        "RTID(MissileColumn4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)",
+                        "RTID(Wave10ModConveyor@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent10@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave11@CurrentLevel)",
+                        "RTID(MissileColumn1@CurrentLevel)",
+                        "RTID(MissileColumn3@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent11@CurrentLevel)"
+
+                    ],
+                    [
+                        "RTID(Wave12@CurrentLevel)",
+                        "RTID(MissileColumn5@CurrentLevel)",
+                        "RTID(MissileColumn6@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent1@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent10@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave13@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(WaveNormalTip@CurrentLevel)",
+                        "RTID(MissileColumn1@CurrentLevel)",
+                        "RTID(MissileColumn3@CurrentLevel)",
+                        "RTID(MissileColumn4@CurrentLevel)",
+                        "RTID(MissileColumn5@CurrentLevel)",
+                        "RTID(MissileColumn6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave14@CurrentLevel)",
+                        "RTID(Wave14ModConveyor@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent9@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent10@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent14@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave15@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave16@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave17@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave18@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave19@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "WaveNormalTip"
+            ],
+            "objclass": "WaveLevelAuthorMessageProps",
+            "objdata": {
+                "StringMultiLanguage": {
+                    "en": "From the next wave onward, wave progression returns to normal.",
+                    "zh": "从下一波开始，过波将恢复正常。"
+                },
+                "ThemeColor": "#FFDADE"
+            }
+        },
+
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 0.1,
+                        "MaxPackets": 0
+                    }
+                ],
+                "InitialPlantList": [],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 75
+                    }
+                ],
+                "AutoHide": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave10ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxDelivered": 1,
+                        "Type": "RTID(grimrose@PlantTypes)",
+                        "Weight": 1
+                    }
+                ],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave14ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxDelivered": 4,
+                        "Type": "RTID(grimrose@PlantTypes)",
+                        "Weight": 1
+                    }
+                ],
+                "Remove": []
+            }
+        },
+
+{
+            "aliases": [
+                "InitialPlantPlacement"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "GridX": 0,
+                        "GridY": 1,
+                        "TypeName": "nightshade"
+                    }
+                ]
+            }
+        },
+
+        {
+			"aliases": [
+				"ProtectThePlant"
+			],
+			"objclass": "ProtectThePlantChallengeProperties",
+			"objdata": {
+				"MustProtectCount": 1,
+				"Plants": [
+					{
+						"GridX": 1,
+						"GridY": 1,
+						"PlantType": "moonflower"
+					}
+				]
+			}
+		},
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent1"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 0,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 0,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 0,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 0,     
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 0,     
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent3"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "nightshade",
+                        "RandomSpawnMatrix": [
+                            "00100000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00100000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00100000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00100000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00100000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent5"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 5,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 5,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 5,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 5,
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 5,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent6"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "shadowpeashooter",
+                        "GridX": 2,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "shadowpeashooter",
+                        "GridX": 2,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "shadowpeashooter",
+                        "GridX": 2,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "shadowpeashooter",
+                        "GridX": 2,     
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "shadowpeashooter",
+                        "GridX": 2,     
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent9"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 0,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 0,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 0,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 0,     
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 0,     
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+            {
+            "aliases": [
+                "SpawnPlantsEvent10"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 2,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 2, 
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 2, 
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 2,                         
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 2,                         
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+            {
+            "aliases": [
+                "SpawnPlantsEvent11"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "murkadamia",
+                        "GridX": 5,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",               
+                        "GridX": 5,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",               
+                        "GridX": 5,         
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",               
+                        "GridX": 5,                              
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",
+                        "GridX": 5,     
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+            {
+            "aliases": [
+                "SpawnPlantsEvent14"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "murkadamia",
+                        "GridX": 5,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",               
+                        "GridX": 5,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",               
+                        "GridX": 5,         
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",               
+                        "GridX": 5,                              
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "murkadamia",
+                        "GridX": 5,     
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 4,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 2,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 3,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "nightshade",
+                        "GridX": 3,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+            {
+            "aliases": [
+                "SpawnPlantsEventextra"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "grimrose",
+                        "GridX": 3,
+                        "GridY": 4,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "moonflower",
+                        "GridX": 3, 
+                        "GridY": 1,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    },
+                    {
+                        "TypeName": "escaperoot",
+                        "GridX": 3, 
+                        "GridY": 0,
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+                }
+            },
+
+        {
+			"aliases": [
+				"MissileColumn1"
+			],
+			"objclass": "MissileLocateWaveActionProps",
+			"objdata": {
+				"ColumnStart": 0,
+				"ColumnEnd": 0,
+				"MissileCount": 5,
+				"MissileFallCountdown": 0.6,
+				"WaveStartMessage": "[WARNING_MISSILE]"
+			}
+		},
+
+        {
+			"aliases": [
+				"MissileColumn3"
+			],
+			"objclass": "MissileLocateWaveActionProps",
+			"objdata": {
+				"ColumnStart": 2,
+				"ColumnEnd": 2,
+				"MissileCount": 5,
+				"MissileFallCountdown": 0.6,  
+				"WaveStartMessage": "[WARNING_MISSILE]"
+			}
+		},
+
+        {
+			"aliases": [
+				"MissileColumn4"
+			],
+			"objclass": "MissileLocateWaveActionProps",
+			"objdata": {
+				"ColumnStart": 3,
+				"ColumnEnd": 3,
+				"MissileCount": 5,
+				"MissileFallCountdown": 0.6,  
+				"WaveStartMessage": "[WARNING_MISSILE]"
+			}
+		},
+        {
+			"aliases": [
+				"MissileColumn5"
+			],
+			"objclass": "MissileLocateWaveActionProps",
+			"objdata": {
+				"ColumnStart": 4,
+				"ColumnEnd": 4,
+				"MissileCount": 5,
+				"MissileFallCountdown": 0.6,  
+				"WaveStartMessage": "[WARNING_MISSILE]"
+			}
+		},
+        {
+			"aliases": [
+				"MissileColumn6"
+			],
+			"objclass": "MissileLocateWaveActionProps",
+			"objdata": {
+				"ColumnStart": 5,
+				"ColumnEnd": 5,
+				"MissileCount": 5,
+				"MissileFallCountdown": 0.6,  
+				"WaveStartMessage": "[WARNING_MISSILE]"
+			}
+		},
+        
+
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(dark_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(dark_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(dark_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(dark_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(dark_armor3@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "5",
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "6",
+                        "Row": "2",
+                        "Type": "RTID(eighties_glitter@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",
+                        "Row": "3",
+                        "Type": "RTID(eighties_glitter@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "4",
+                        "Type": "RTID(eighties_glitter@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "8",
+                        "Row": "3",
+                        "Type": "RTID(piano@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(dino_bully_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(west_bull_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(newspaper_veteran@ZombieTypes)"
+                    }
+
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(dino_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(beach_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(football_mech@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave11"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "8",
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",                      
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",                      
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave12"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+
+                    {
+                        "Row": "2",
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    }
+                    
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave13"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+
+                    {
+                        "Row": "2",
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    }
+                    
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave14"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(west_bullrider@ZombieTypes)"
+                    },  
+                    {
+                        "Type": "RTID(west_bullrider@ZombieTypes)"
+                    },  
+                    {
+                        "Type": "RTID(west_bullrider@ZombieTypes)"
+                    },  
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },  
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    }
+                    
+                    
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave15"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(newspaper_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(newspaper_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dino_bully_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dino_bully_veteran@ZombieTypes)"
+                    }
+
+                    
+                    
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave16"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dino_bully_veteran@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    }
+
+
+                    
+                    
+                ]
+            }
+        },
+
+               {
+            "aliases": [
+                "Wave17"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    }
+
+
+
+                    
+                    
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave18"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(lostcity_bug_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    }
+
+
+                    
+                    
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave19"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+
+                    {
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dino_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(beach_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(mech_cone@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(west_bull_veteran@ZombieTypes)"
+                    }
+
+                    
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Waveextra"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "8",
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",                      
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "7",                      
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "9",
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    },
+                    {
+                        "Column": "9",
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+    }
+    }
+]
+}

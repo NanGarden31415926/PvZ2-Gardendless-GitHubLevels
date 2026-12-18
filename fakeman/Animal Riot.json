@@ -1,0 +1,973 @@
+{
+  "#comment": "Animal Riot",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "NameMultiLanguage": {
+            "zh": "动物暴乱",
+            "en": "Animal Riot"
+        },
+            "Description": "[PLAYERS_HOUSE]",
+            "StartingSun": 50,
+            "StageModule": "RTID(FarmStage@LevelModules)",
+            "Modules": [
+                "RTID(StandardIntro@LevelModules)",
+                "RTID(DefaultSunDropper@LevelModules)",
+                "RTID(ZombiesDeadWinCon@LevelModules)",
+                "RTID(SeedBank@CurrentLevel)",
+                "RTID(DefaultZombieWinCondition@LevelModules)",
+                "RTID(NewWaves@CurrentLevel)"
+            ],
+            "WrittenBy": "fakeman"
+        }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "PlantExcludeList": [
+          "stunion",
+          "solarsage",
+          "loquat",
+          "blover",
+          "megagatling",
+          "umbrellaleaf",
+          "solartomato",
+          "powerlily"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 8,
+        "WaveCount": 16,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(Wave4SpiderRainEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8SpiderRainEvent0@CurrentLevel)",
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12SpiderRainEvent0@CurrentLevel)",
+            "RTID(Wave12SpiderRainEvent0_1@CurrentLevel)",
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16SpiderRainEvent0@CurrentLevel)",
+            "RTID(Wave16@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(poncho_no_plate@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(poncho_no_plate@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4SpiderRainEvent0"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 6,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 5,
+        "SpiderZombieName": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(poncho_no_plate@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(poncho_no_plate@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8SpiderRainEvent0"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 4,
+        "ColumnStart": 3,
+        "GroupSize": 2,
+        "SpiderCount": 6,
+        "SpiderZombieName": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_4@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12SpiderRainEvent0"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 5,
+        "ColumnStart": 4,
+        "GroupSize": 2,
+        "SpiderCount": 4,
+        "SpiderZombieName": "turkeypult_big_turkey",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave12SpiderRainEvent0_1"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 3,
+        "ColumnStart": 2,
+        "GroupSize": 4,
+        "SpiderCount": 12,
+        "SpiderZombieName": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_4@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_4@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave15"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_veteran_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16SpiderRainEvent0"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 4,
+        "ColumnStart": 3,
+        "GroupSize": 2,
+        "SpiderCount": 6,
+        "SpiderZombieName": "turkeypult_big_turkey",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_veteran_local_2@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(west_bull_veteran_local_2@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_veteran_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_4@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_4@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "west_bull_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(west_bull_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "west_bull"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "west_bull_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 175,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeSwallowedByChomper": true,
+        "EatDPS": 100,
+        "Toughness": 1300,
+        "NormalDeathWhenMowed": true,
+        "BullRunAgainDelay": 5,
+        "WalkSPS": 0.2,
+        "RushSPS": 1,
+        "ImpThrowDistance": 4,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 600,
+        "Weight": 1000,
+        "ImpType": "west_bull",
+        "HitRect": "RTID(CowboyBullHitRect@RectangleProps)",
+        "AttackRect": "RTID(CowboyBullAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor1"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "turkeypult_turkey_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(turkeypult_turkey_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "turkeypult_turkey"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "turkeypult_turkey_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 25,
+        "LivesInDeepWater": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "CanBeEasilySwallowedByChomper": true,
+        "ImmuneToSporeShroom": true,
+        "WalkSPS": 0.5,
+        "WalkSPSVarience": 0,
+        "EatDPS": 100,
+        "Toughness": 95,
+        "DoesNotDamageHeavilyToGarlic": true,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 10,
+        "Weight": 0,
+        "HitRect": "RTID(CowboyChickenHitRect@RectangleProps)",
+        "AttackRect": "RTID(TurkeyPultTurkeyAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ChickenTypeName": "chicken_farmer",
+        "ChickeningDuration": 3.5,
+        "ChillInsteadOfFreeze": true,
+        "ChickeningDurationVariance": 0,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 1,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor1"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_2"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_2_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_2_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ChickenTypeName": "chicken_farmer_local_1",
+        "ChickeningDuration": 3,
+        "ChillInsteadOfFreeze": true,
+        "ChickeningDurationVariance": 0,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.5,
+        "ChickeningIntervalVariance": 0,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor2"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_3"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_3_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_3_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ChickenTypeName": "turkeypult_big_turkey",
+        "ChickeningDuration": 2,
+        "ChillInsteadOfFreeze": true,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.3,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "halloween_armor3"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "west_bull_veteran_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(west_bull_veteran_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "west_bull_veteran"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "west_bull_veteran_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 250,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "CannotBeGrabbedByPtero": true,
+        "ChillInsteadOfFreeze": true,
+        "CannotBeSwallowedByChomper": true,
+        "EatDPS": 100,
+        "Toughness": 1400,
+        "NormalDeathWhenMowed": true,
+        "BullRunAgainDelay": 5,
+        "WalkSPS": 0.2,
+        "RushSPS": 1,
+        "BullRammingDamage": 2000,
+        "ImpThrowDistance": 1.5,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 1000,
+        "Weight": 1000,
+        "ImpType": "west_bull_veteran_local_1",
+        "HitRect": "RTID(CowboyBullHitRect@RectangleProps)",
+        "AttackRect": "RTID(CowboyBullAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor1"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_4"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_4_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_4_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ChickenTypeName": "west_bull",
+        "ChickeningDuration": 2,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChillInsteadOfFreeze": true,
+        "ChickeningInterval": 0.5,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor4"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cowboy_gargantuar_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(cowboy_gargantuar_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "cowboy_gargantuar"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cowboy_gargantuar_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 600,
+        "ZombieSort": "Gargantuar",
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotChangeLaneByPowerToss": true,
+        "CannotBeFlickedByPowerToss": true,
+        "CannotBeDraggedByTangleKelp": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "CannotCarryPlantfoodsInWaves": true,
+        "SmashDamage": 1500,
+        "LivesInDeepWater": true,
+        "WalkSPS": 0.24,
+        "EatDPS": 100,
+        "Toughness": 3600,
+        "NormalDeathWhenMowed": true,
+        "SplashDamageToZombies": 100,
+        "SplashDamageToPlants": 40,
+        "WavePointCost": 1500,
+        "Weight": 3000,
+        "ImpType": "west_bull",
+        "HitRect": "RTID(GargantuarHitRect@RectangleProps)",
+        "AttackRect": "RTID(GargantuarAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "west_bull_local_2"
+      ],
+      "objdata": {
+        "Properties": "RTID(west_bull_local_2_props@CurrentLevel)",
+        "ZombieBasedOn": "west_bull"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "west_bull_local_2_props"
+      ],
+      "objdata": {
+        "SunCost": 175,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeSwallowedByChomper": true,
+        "EatDPS": 100,
+        "Toughness": 1300,
+        "NormalDeathWhenMowed": true,
+        "BullRunAgainDelay": 5,
+        "WalkSPS": 0.2,
+        "RushSPS": 2,
+        "ImpThrowDistance": 6,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 600,
+        "Weight": 1000,
+        "ImpType": "chicken_farmer_local_3",
+        "HitRect": "RTID(CowboyBullHitRect@RectangleProps)",
+        "AttackRect": "RTID(CowboyBullAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor2"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "west_bull_veteran_local_2"
+      ],
+      "objdata": {
+        "Properties": "RTID(west_bull_veteran_local_2_props@CurrentLevel)",
+        "ZombieBasedOn": "west_bull_veteran"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "west_bull_veteran_local_2_props"
+      ],
+      "objdata": {
+        "SunCost": 250,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "CannotBeGrabbedByPtero": true,
+        "ChillInsteadOfFreeze": true,
+        "CannotBeSwallowedByChomper": true,
+        "EatDPS": 100,
+        "Toughness": 1400,
+        "NormalDeathWhenMowed": true,
+        "BullRunAgainDelay": 5,
+        "WalkSPS": 0.2,
+        "RushSPS": 2,
+        "BullRammingDamage": 2000,
+        "ImpThrowDistance": -2,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 1000,
+        "Weight": 1000,
+        "ImpType": "west_bull_local_2",
+        "HitRect": "RTID(CowboyBullHitRect@RectangleProps)",
+        "AttackRect": "RTID(CowboyBullAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "cowboy_armor2"
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我们农场上的动物发起了一场暴乱。看哪，他们甚至带上了防具！",
+                "en": "The animals on our farm have staged a riot. Look, they've even put on armor!"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "注意：那些带着防具的动物并没有表面看起来的那么安全。",
+                "en": "Warning: Those armored animals are not as safe as they appear."
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    }
+  ]
+}

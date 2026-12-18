@@ -1,0 +1,395 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(ConveyorBelt@CurrentLevel)",
+					"RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(EightiesMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(EightiesTutorialStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 1,
+                        "MaxPackets": 0
+                    }
+                ],
+                "InitialPlantList": [
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ],
+                "AutoHide": true
+            }
+		},
+		{
+			"aliases": [
+				"eighties_boombox"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(eighties_boombox@CurrentLevel)",
+				"ZombieBasedOn": "eighties_boombox"
+			}
+		},
+		{
+			"aliases": [
+				"eighties_boombox"
+			],
+			"objclass": "ZombieProperties",
+			"objdata": {
+			    "ChanceToReverse": 1
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 3,
+				"WaveCount": 6,
+				"SuppressFlagZombie": true,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)",
+            "RTID(Wave1ModConveyor0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)",
+            "RTID(Wave2ModConveyor0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)",
+            "RTID(Wave3ModConveyor0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)",
+            "RTID(Wave4ModConveyor0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)",
+            "RTID(Wave5ModConveyor0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)",
+            "RTID(Wave6ModConveyor0@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"NotificationEvents": [
+                        "jam_pop"
+                    ],
+				"Zombies": [
+					{
+                        "Row": "2",
+                        "Column": "1",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "3",
+                        "Column": "7",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Wave1ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(chilibean@PlantTypes)",
+                        "Weight": 100
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Row": "3",
+                        "Column": "1",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "1",
+                        "Column": "7",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "4",
+                        "Column": "8",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Wave2ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(chilibean@PlantTypes)",
+                        "Weight": 100
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Row": "5",
+                        "Column": "8",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "4",
+                        "Column": "5",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "2",
+                        "Column": "4",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Wave3ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(chilibean@PlantTypes)",
+                        "Weight": 100
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Row": "2",
+                        "Column": "1",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "3",
+                        "Column": "7",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "5",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Wave4ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(chilibean@PlantTypes)",
+                        "Weight": 100
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Row": "1",
+                        "Column": "8",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "3",
+                        "Column": "4",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "4",
+                        "Column": "3",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "1",
+                        "Column": "7",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Wave5ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 3,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(chilibean@PlantTypes)",
+                        "Weight": 100
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+                        "Row": "4",
+                        "Column": "0",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "4",
+                        "Column": "8",
+						"Type": "RTID(eighties_boombox@CurrentLevel)"
+					},
+					{
+                        "Row": "2",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "3",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "5",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "1",
+                        "Column": "7",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "3",
+                        "Column": "4",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "4",
+                        "Column": "6",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					},
+					{
+                        "Row": "3",
+                        "Column": "8",
+						"Type": "RTID(eighties_glitter@ZombieTypes)"
+					}
+				]
+			}
+        },
+        {
+            "aliases": [
+                "Wave6ModConveyor0"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxCount": 4,
+                        "MaxWeightFactor": 0,
+                        "Type": "RTID(chilibean@PlantTypes)",
+                        "Weight": 100
+                    }
+                ]
+			}
+		},
+		{}
+	],
+	"version": 1
+}

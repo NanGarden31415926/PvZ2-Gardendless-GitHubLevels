@@ -1,0 +1,966 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "DescriptionMultiLanguage":{
+					"en":"moonbean —— 4 lane bombardment",
+					"zh":"月亮豆 —— 四行轰炸"
+				},
+                "FirstIntroNarrative": "Moonbean_INTRO",
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(BowlingBulbMinigame@CurrentLevel)",
+                    "RTID(LevelScheduler0@CurrentLevel)",
+                    "RTID(InitialPlantPlacement@CurrentLevel)",
+                    "RTID(Gravestones@CurrentLevel)"
+                ],
+                "WrittenBy": "泰拉无名君",
+                "NameMultiLanguage": {
+                    "en":"moonbean —— 4 lane bombardment",
+					"zh":"月亮豆 —— 四行轰炸"
+                },
+                "StageModule": "RTID(ModernStage@LevelModules)",
+                "MusicType": "MiniGame_B"
+            }
+        },
+         {
+            "objclass": "NarrativeProperties",
+            "aliases": [
+                "Moonbean_INTRO"
+            ],
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "During the brief moment right after Moon Bean's on-defeat effect triggers, detonating a Sun Bomb can damage zombies one row farther up.",
+                            "zh": "在月亮豆的亡语触发的最初一小段时间内，引爆阳光炸弹可以伤害到更上一行的僵尸。"
+                        }
+                    },
+                    
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Likewise, detonating a Sun Bomb just before it disappears can damage zombies one row farther down.",
+                            "zh": "同理，在阳光炸弹即将消失前，引爆阳光炸弹可以伤害到更下一行的僵尸。"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "However, doing so will not damage obstacles one row above.",
+                            "zh": "但是，这么做并不能伤害到更上一行的障碍物。"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Additionally, certain instant-kill effects can prevent Moon Bean's on-defeat effect from triggering.",
+                            "zh": "并且，部分秒杀效果会导致月亮豆的亡语无法触发"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_EXIT"
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER"
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Oh, I almost forgot — after Moon Bean triggers its on-defeat effect, it can be revived by Intensive Carrot.",
+                            "zh": "差点忘了，月亮豆触发亡语后可以被复活萝卜植物复活。"
+                        }
+                    },
+
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Also, when the Sun Bomb explodes, it will damage nearby plants.",
+                            "zh": "还有，阳光炸弹爆炸时会伤到附近的植物。"
+                        }
+                    },
+
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Each Sun Bomb deals 900 damage. Plan carefully and defeat the zombies!",
+                            "zh": "每颗阳光炸弹的伤害是900。合理规划，打败僵尸！"
+                        }
+                    }
+
+                ]
+            }
+        },
+        {
+
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "ForceSpawnData": [
+          {
+            "GridX": 1,
+            "GridY": 0
+          },
+          {
+            "GridX": 1,
+            "GridY": 1
+          },
+          {
+            "GridX": 1,
+            "GridY": 2
+          },
+          {
+            "GridX": 1,
+            "GridY": 3
+          },
+          {
+            "GridX": 1,
+            "GridY": 4
+          },
+
+          {
+            "GridX": 3,
+            "GridY": 0
+          },
+          
+          {
+            "GridX": 3,
+            "GridY": 1
+          },
+          
+          {
+            "GridX": 2,
+            "GridY": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 2
+          },
+          
+          {
+            "GridX": 2,
+            "GridY": 3
+          },
+          {
+            "GridX": 3,
+            "GridY": 3
+          },
+          {
+            "GridX": 3,
+            "GridY": 4
+          }
+          
+        ]
+      }
+    },
+
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 0.5,
+                        "MaxPackets": 0
+                    }
+                ],
+                "InitialPlantList": [],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 75
+                    }
+                ],
+                "AutoHide": true
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "ZombieCountdownFirstWaveSecs": 5,
+                "SuppressFlagZombie": true,
+                "FlagWaveInterval": 9,
+                "FlagWaveVeteranOverrideTypes": [
+                    1
+                ],
+                "WaveCount": 9,
+                "Waves": [
+                    [
+                        "RTID(Wave1ModConveyor@CurrentLevel)",
+                        "RTID(Wave1Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2ModConveyor@CurrentLevel)",
+                        "RTID(Wave2Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3ModConveyor@CurrentLevel)",
+                        "RTID(Wave3Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent0@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent1@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent5@CurrentLevel)"
+
+                    ],
+                     [
+                        "RTID(Wave8ModConveyor@CurrentLevel)",
+                        "RTID(Wave8Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent0@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)"
+                        
+                    ],
+                   
+                    [
+                        "RTID(Wave6ModConveyor@CurrentLevel)",
+                        "RTID(Wave6Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)"
+
+                    ],
+                    [
+                        "RTID(Wave7ModConveyor@CurrentLevel)",
+                        "RTID(Wave7Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent0@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent1@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent4@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent5@CurrentLevel)"
+
+                    ],
+                    [
+                        "RTID(Wave4ModConveyor@CurrentLevel)",
+                        "RTID(Wave4Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)"
+                    ],
+
+                    [
+                        "RTID(Wave5ModConveyor@CurrentLevel)",
+                        "RTID(Wave5Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent1@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent2@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent3@CurrentLevel)"
+
+                    ],
+                    [
+                        "RTID(Wave9ModConveyor@CurrentLevel)",
+                        "RTID(Wave9Underground@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent0@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent6@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent7@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent8@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent9@CurrentLevel)",
+                        "RTID(SpawnPlantsEvent10@CurrentLevel)"
+                        
+                    ]
+                    
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent0"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00100000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent1"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00100000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent2"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00100000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent3"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "01000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent4"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00100000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent5"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00100000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent6"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "10000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent7"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "01000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent8"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00010000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent9"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000000",
+                            "00000000",
+                            "00001000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "SpawnPlantsEvent10"
+            ],
+            "objclass": "SpawnPlantsWaveActionProps",
+            "objdata": {
+                "Plants": [
+                    {
+                        "TypeName": "moonbean",
+                        "RandomSpawnMatrix": [
+                            "00000100",
+                            "00000000",
+                            "00000000",
+                            "00000000",
+                            "00000000"
+                        ],
+                        "SpawnAnim": "grow",
+                        "AllowSpawnOnOtherPlants": true
+                    }
+                ]
+            }
+        },
+
+
+        {
+            "aliases": [
+                "Wave1ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [],
+                "Remove": []
+            }
+        },
+        {
+            "aliases": [
+                "Wave1Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "5",
+                        "Row": "1",
+                        "Type": "RTID(tutorial@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "2",
+                        "Type": "RTID(tutorial@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(tutorial@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "4",
+                        "Type": "RTID(tutorial@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave2ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [],
+                "Remove": []
+            }
+        },
+        {
+            "aliases": [
+                "Wave2Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "5",
+                        "Row": "2",
+                        "Type": "RTID(tutorial_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(tutorial_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "4",
+                        "Type": "RTID(tutorial_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "5",
+                        "Type": "RTID(tutorial_armor1@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave3ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave3Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    
+                    {
+                        "Column": "5",
+                        "Row": "1",
+                        "Type": "RTID(abbot_fan@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(abbot_3section_staff@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "5",
+                        "Type": "RTID(monk_drink@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave4ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                  
+                    {
+                        "MaxDelivered": 1,
+                        "Type": "RTID(intensivecarrot@PlantTypes)",
+                        "Weight": 1
+                    }
+                ],
+                "Remove": []
+            }
+        },
+        
+
+        {
+            "aliases": [
+                "Wave4Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "7",
+                        "Row": "2",
+                        "Type": "RTID(lostcity_bug@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(tutorial_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "4",
+                        "Type": "RTID(modern_newspaper@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "5",
+                        "Type": "RTID(beach_octopus@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave5ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxDelivered": 1,
+                        "Type": "RTID(intensivecarrot@PlantTypes)",
+                        "Weight": 1
+                    }
+                ],
+                "Remove": [
+                    {}
+                    
+
+                ]
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave5Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "5",
+                        "Row": "1",
+                        "Type": "RTID(dark_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "2",
+                        "Type": "RTID(abbot_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(pharaoh@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "4",
+                        "Type": "RTID(tutorial_armor4@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave6ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [
+                    {
+                        "MaxDelivered": 1,
+                        "Type": "RTID(stunion@PlantTypes)",
+                        "Weight": 1
+                    }
+                ],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave6Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "5",
+                        "Row": "2",
+                        "Type": "RTID(chicken_farmer@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "3",
+                        "Type": "RTID(beach_surfer@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "4",
+                        "Type": "RTID(dark_imp_dragon@ZombieTypes)"
+                    },
+                    {
+                        "Column": "5",
+                        "Row": "5",
+                        "Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave7ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [],
+                "Remove": []
+            }
+        },
+    {
+            "aliases": [
+                "Wave7Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "6",
+                        "Row": "2",
+                        "Type": "RTID(explorer@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "1",
+                        "Type": "RTID(abbot_torch@ZombieTypes)"
+                    },
+                    {
+                        "Column": "9",
+                        "Row": "3",
+                        "Type": "RTID(modern_allstar@ZombieTypes)"
+                    },
+                    {
+                        "Column": "6",
+                        "Row": "4",
+                        "Type": "RTID(monk_torch@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "5",
+                        "Type": "RTID(kongfu_bomb@ZombieTypes)"
+                    }
+
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave8ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave8Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "7",
+                        "Row": "3",
+                        "Type": "RTID(west_bull_veteran@ZombieTypes)"
+                    }
+                ],
+                "MustKillAllToNextWave": true
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave9ModConveyor"
+            ],
+            "objclass": "ModifyConveyorWaveActionProps",
+            "objdata": {
+                "Add": [],
+                "Remove": []
+            }
+        },
+
+        {
+            "aliases": [
+                "Wave9Underground"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Column": "8",
+                        "Row": "2",
+                        "Type": "RTID(egypt_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "1",
+                        "Type": "RTID(lostcity_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Column": "8",
+                        "Row": "3",
+                        "Type": "RTID(beach_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Column": "9",
+                        "Row": "4",
+                        "Type": "RTID(tutorial_gargantuar@ZombieTypes)"
+                    }
+                    
+                ],
+                "MustKillAllToNextWave": true
+            }
+        }
+
+        
+        
+    ]
+
+
+
+
+    
+
+}

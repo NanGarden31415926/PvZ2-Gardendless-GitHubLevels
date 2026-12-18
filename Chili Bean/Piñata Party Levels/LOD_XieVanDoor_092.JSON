@@ -1,0 +1,362 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+				    "RTID(LevelOfTheDayIntro@LevelModules)",
+					"RTID(ConveyorBelt@CurrentLevel)",
+					"RTID(ModernMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(FrozenZombiePlacement@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"MusicType": "MiniGame_B",
+				"StageModule": "RTID(ModernStage@LevelModules)",
+				"VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+                "IsLevelOfTheDay": true
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 5,
+                        "MaxPackets": 0
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "sweetpotato",
+                        "Weight": 60
+                    },
+                    {
+                        "MaxCount": 3,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "spikerock",
+                        "Weight": 50
+                    },
+                    {
+                        "MaxCount": 7,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "bambooshoot",
+                        "Weight": 50
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FrozenZombiePlacement"
+            ],
+            "objclass": "InitialZombieProperties",
+            "objdata": {
+                "InitialZombiePlacements": [
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 6,
+                        "GridY": 0,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 3,
+                        "GridY": 1,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 6,
+                        "GridY": 2,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 3,
+                        "GridY": 3,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 6,
+                        "GridY": 4,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 0,
+                        "GridY": 0,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 0,
+                        "GridY": 2,
+                        "TypeName": "eighties_glitter"
+                    },
+                    {
+                        "Condition": "icecubed",
+                        "GridX": 0,
+                        "GridY": 4,
+                        "TypeName": "eighties_glitter"
+                    }
+                ]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 8,
+				"WaveCount": 8,
+				"LevelJam": "jam_pop",
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(tutorial_imp@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+                    {
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{}
+	],
+	"version": 1
+}
