@@ -1,0 +1,517 @@
+{
+  "#comment": "Sample Level",
+  "Information": {
+    "Author": "hinanarukami",
+    "Introduction": "A sandbox level based on Mr. Blues' which was based on Altverz's sandbox levels.",
+    "Version": "1.0",
+    "CreatedAt": "2026-11-12",
+    "UpdatedAt": "2026-11-12",
+    "Difficulty": "Normal",
+    "Category": "Survival"
+  },
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "A random quest for a random plant in a random world",
+        "LevelNumber": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(KillZombies@CurrentLevel)",
+          "RTID(SunHoldout@CurrentLevel)",
+          "RTID(InitialTide@CurrentLevel)",
+          "RTID(TaichiTile@CurrentLevel)"
+        ],
+        "Name": "Reinforce-mint - Level 4",
+        "WrittenBy": "hinanarukami",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(BeachTutorialStage@LevelModules)",
+        "MusicType": "MiniGame_B"
+      }
+    },
+    {
+      "aliases": [
+          "TaichiTile"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "taichitile"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialTide"
+      ],
+      "objclass": "TideProperties",
+      "objdata": {
+        "StartingWaveLocation": 6
+      }
+    },
+    {
+      "aliases": [
+        "SunHoldout"
+      ],
+      "objclass": "StarChallengeSpendSunHoldoutProps",
+      "objdata": {
+        "HoldoutSeconds": 75
+      }
+    },
+    {
+      "aliases": [
+        "KillZombies"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "Time": 1,
+        "ZombiesToKill": 80
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [
+          {
+            "PlantType": "reinforcemint",
+            "Level": -1
+          },
+          {
+            "PlantType": "blover",
+            "Level": -1
+          },
+          {
+            "PlantType": "tallnut",
+            "Level": -1
+          },
+          {
+            "PlantType": "imitater",
+            "Level": -1
+          }
+        ],
+        "SelectionMethod": "chooser",
+        "PlantExcludeList": [
+          "chardguard",
+          "filamint",
+          "bombardmint",
+          "enlightenmint",
+          "ailmint",
+          "appeasemint",
+          "armamint",
+          "containmint",
+          "enchantmint",
+          "spearmint",
+          "peppermint",
+          "wintermint",
+          "concealmint",
+          "enforcemint",
+          "glaciershroom",
+          "doomshroom"
+        ],
+        "CardDecks": {
+          "Recommended": [
+            {
+              "Name": {
+                "en": "Can't Let Go",
+                "zh": "无法放手"
+              },
+              "Leader": 6,
+              "Plants": [
+                "reinforcemint",
+                "blover",
+                "tallnut",
+                "imitater",
+                "sunflower",
+                "powerlily",
+                "thymewarp",
+                "hollyknight"
+              ]
+            }
+                
+                          
+                                         
+                                  
+                   
+                             
+                            
+                               
+                              
+                               
+                               
+                                 
+                           
+                                
+                                
+                  
+                
+          ],
+          "ChallengingLocked": false,
+          "Challenging": [
+            {
+              "Name": {
+                "en": "Batch Processing",
+                "zh": "批量处理"
+              },
+              "Leader": 5,
+              "HugeWaveGem": 1,
+              "Plants": [
+                "reinforcemint",
+                "blover",
+                "tallnut",
+                "imitater",
+                "sunflower",
+                "loquat",
+                "hurrikale"
+              ]
+            },
+            {
+              "Name": {
+                "en": "Boing Boing",
+                "zh": "弹跳"
+              },
+              "Leader": 5,
+              "HugeWaveGem": 3,
+              "Plants": [
+                "reinforcemint",
+                "blover",
+                "tallnut",
+                "imitater",
+                "sunflower",
+                "umbrellaleaf"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 5,
+        "WaveCount": 10,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(PlantFoodSpawner0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(PlantFoodSpawner1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(PlantFoodSpawner2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(PlantFoodSpawner3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave1"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(kongfu_gong@ZombieTypes)" }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave2"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(chicken_farmer@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(chicken_farmer@ZombieTypes)", "Row": 2 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave3"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(disco_mech@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(west_bull@ZombieTypes)" }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave4"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(abbot_3section_staff@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(abbot_3section_staff@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(abbot_3section_staff@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave5"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(beach_surfer@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(west_bull@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(beach_surfer@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(west_bull@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(west_bull@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave6"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(tomb_raiser@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 1 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave7"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(disco_mech@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(disco_mech@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave8"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(tomb_raiser@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(abbot_3section_staff@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(tomb_raiser@ZombieTypes)", "Row": 3 },
+          { "Type": "RTID(abbot_3section_staff@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(tomb_raiser@ZombieTypes)", "Row": 5 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave9"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(beach_surfer@ZombieTypes)", "Row": 1 },
+          { "Type": "RTID(beach_surfer@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(beach_surfer@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(disco_mech@ZombieTypes)", "Row": 2 },
+          { "Type": "RTID(disco_mech@ZombieTypes)", "Row": 4 }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave10"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          { "Type": "RTID(kongfu_gong@ZombieTypes)" },
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 4 },
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 5 },
+          { "Type": "RTID(eighties_punk_veteran@ZombieTypes)", "Row": 2 }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 0,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "AdditionalPlantfood": "0",
+        "GridTypes": [
+          "RTID(gravestone_egypt@GridItemTypes)"
+        ],
+        "WaveStartMessage": "[WARNING_GRAVESTONE_SPAWN]",
+        "ZombieSpawnWaitTime": "1",
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "AdditionalPlantfood": "0",
+        "GridTypes": [
+          "RTID(gravestone_egypt@GridItemTypes)"
+        ],
+        "WaveStartMessage": "[WARNING_GRAVESTONE_SPAWN]",
+        "ZombieSpawnWaitTime": "1",
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(beach@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(beach@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(beach@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(beach@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}

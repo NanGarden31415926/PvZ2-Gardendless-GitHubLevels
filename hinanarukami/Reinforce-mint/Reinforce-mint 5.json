@@ -1,0 +1,1396 @@
+{
+  "#comment": "Sample Level",
+  "Information": {
+    "Author": "hinanarukami",
+    "Introduction": "Sandbox levels based on Blue Gutsy's",
+    "Version": "1.0",
+    "CreatedAt": "2026-11-12",
+    "UpdatedAt": "2026-11-12",
+    "Difficulty": "Normal",
+    "Category": "Survival"
+  },
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "A random quest for a random plant in a random world",
+        "LevelNumber": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(LostCityMowers@LevelModules)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(LevelDeadLine@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(PlantsLost@CurrentLevel)"
+        ],
+        "Name": "Reinforce-mint - Level 5",
+        "MusicType": "MiniGame_A",
+        "WrittenBy": "hinanarukami",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(LostCityNightStage@LevelModules)"
+      }
+    },
+    {
+      "objclass": "StarChallengePlantsLostProps",
+      "aliases": [
+        "PlantsLost"
+      ],
+      "objdata": {
+        "MaximumPlantsLost": 4
+      }
+    },
+    {
+      "objclass": "LevelDeadLineProps",
+      "aliases": [
+        "LevelDeadLine"
+      ],
+      "objdata": {
+        "SuppressObjectiveTip": true,
+        "Countdown": 75,
+        "Events": [
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(BeatTheLevel@CurrentLevel)"
+          ]
+        ],
+        "ChallengeAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Descriptions": [
+          "All plants except Reinforce-mint are delivered from the beginning. Put them down before the first wave.",
+          "You have 7 Heavenly Peaches, 5 Snow Peas, 5 Spikerocks, 12 Pumpkins, 4 Bowling Bulbs, 4 Bamboo Shoots, 4 Split Peas, 4 Fume shrooms, 2 Umbrella Leaves, 1 Bamboozle and 1 Holly Knight.",
+          "The first wave comes in 75 seconds."
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "Delay": 0.4,
+            "MaxPackets": 0
+          },
+          {
+            "Delay": 0.4,
+            "MaxPackets": 3
+          },
+          {
+            "Delay": 0.4,
+            "MaxPackets": 6
+          },
+          {
+            "Delay": 0.4,
+            "MaxPackets": 10
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 7,
+            "MaxCount": 7,
+            "PlantType": "peach",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 5,
+            "MaxCount": 5,
+            "PlantType": "snowpea",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 5,
+            "MaxCount": 5,
+            "PlantType": "spikerock",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 12,
+            "MaxCount": 12,
+            "PlantType": "pumpkin",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 4,
+            "MaxCount": 4,
+            "PlantType": "bowlingbulb",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 4,
+            "MaxCount": 4,
+            "PlantType": "bambooshoot",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 4,
+            "MaxCount": 4,
+            "PlantType": "splitpea",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 4,
+            "MaxCount": 4,
+            "PlantType": "fumeshroom",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 2,
+            "MaxCount": 2,
+            "PlantType": "umbrellaleaf",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 1,
+            "MaxCount": 1,
+            "PlantType": "bamboozle",
+            "Weight": 10
+          },
+          {
+            "MaxWeightFactor": 0,
+            "MaxDelivered": 1,
+            "MaxCount": 1,
+            "PlantType": "hollyknight",
+            "Weight": 10
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 200
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {
+            "PointIncrementPerWave": 60,                         
+            "StartingPoints": 350,
+            "StartingWave": 7,
+            "ZombiePool": [
+              "RTID(lostcity_bug@ZombieTypes)",
+              "RTID(lostcity_bug_armor1@ZombieTypes)",
+              "RTID(lostcity_bug_armor2@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 80,                        
+            "StartingPoints": 400,
+            "StartingWave": 6,
+            "ZombiePool": [
+              "RTID(lostcity_bug@ZombieTypes)",
+              "RTID(lostcity_bug_armor1@ZombieTypes)",
+              "RTID(lostcity_bug_armor2@ZombieTypes)",
+              "RTID(lostcity_bug_armor4@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 100,                          
+            "StartingPoints": 500,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(lostcity_bug_armor1@ZombieTypes)",
+              "RTID(lostcity_bug_armor2@ZombieTypes)",
+              "RTID(lostcity_bug_armor4@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 120,                        
+            "StartingPoints": 600,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(lostcity_bug_armor2@ZombieTypes)",
+              "RTID(lostcity_bug_armor4@ZombieTypes)"
+            ]
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 4,
+        "WaveCount": 16,
+        "ZombieCountdownFirstWaveSecs": 75,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)",
+            "RTID(Delete@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(Barrel3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(ModConveyor@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(PlantFoodSpawner0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Barrel5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(ModConveyor@CurrentLevel)",
+            "RTID(PlantFoodSpawner1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)",
+            "RTID(PlantFoodSpawner2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)",
+            "RTID(ModConveyor@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)",
+            "RTID(Barrel8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)",
+            "RTID(PlantFoodSpawner3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)",
+            "RTID(Barrel11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16@CurrentLevel)",
+            "RTID(ModConveyor@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor1@ZombieTypes)",
+            "Row": 3
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_armor2@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(lostcity_armor2@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor2@ZombieTypes)",
+            "Row": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug_armor2@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor2@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor2@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor4@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor4@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 2
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(sky_dropship@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(dino_bully_veteran@ZombieTypes)",
+            "Row": 5
+          },
+          {
+            "Type": "RTID(lostcity_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 1
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 2
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": 3
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(zomboni@ZombieTypes)",
+            "Row": 4
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": ["Wave13"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": { "Zombies": [
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 1 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 4 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 2 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 5 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 3 }
+      ] }
+    },
+    {
+      "aliases": ["Wave14"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": { "Zombies": [
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 1 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 3 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 5 },
+        { "Type": "RTID(prospector@ZombieTypes)", "Row": 2 },
+        { "Type": "RTID(sky_dropship@ZombieTypes)" }
+      ] }
+    },
+    {
+      "aliases": ["Wave15"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": { "Zombies": [
+        { "Type": "RTID(catapult@ZombieTypes)", "Row": 2 },
+        { "Type": "RTID(catapult@ZombieTypes)", "Row": 4 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 1 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 3 },
+        { "Type": "RTID(lostcity_armor2@ZombieTypes)", "Row": 5 }
+      ] }
+    },
+    {
+      "aliases": ["Wave16"],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": { "Zombies": [
+        { "Type": "RTID(zomboni@ZombieTypes)", "Row": 4 },
+        { "Type": "RTID(zomboni@ZombieTypes)", "Row": 1 },
+        { "Type": "RTID(zomboni@ZombieTypes)", "Row": 3 },
+        { "Type": "RTID(zomboni@ZombieTypes)", "Row": 5 },
+        { "Type": "RTID(zomboni@ZombieTypes)", "Row": 2 },
+        { "Type": "RTID(catapult@ZombieTypes)", "Row": 1 },
+        { "Type": "RTID(catapult@ZombieTypes)", "Row": 3 },
+        { "Type": "RTID(catapult@ZombieTypes)", "Row": 5 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 4 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 1 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 3 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 5 },
+        { "Type": "RTID(dino_bully_veteran@ZombieTypes)", "Row": 2 }
+      ] }
+    },
+    {
+      "aliases": [
+          "ModConveyor"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "MaxDelivered": 1,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0,
+            "Type": "RTID(reinforcemint@PlantTypes)",
+            "Weight": 1000
+          }
+        ],
+        "Remove": [
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Delete"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+        ],
+        "Remove": [
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(peach@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(snowpea@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(spikerock@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(pumpkin@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(bowlingbulb@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(bambooshoot@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(splitpea@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(fumeshroom@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(umbrellaleaf@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(bamboozle@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          },
+          {
+            "MaxWeightFactor": 0.0,
+            "MinWeightFactor": 0.0,
+            "Type": "RTID(hollyknight@PlantTypes)",
+            "MaxCount": 0,
+            "Weight": 0
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Barrel3"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 7,
+        "ColumnStart": 6,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 1,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Barrel5"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 7,
+        "ColumnStart": 6,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 1,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Barrel8"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 7,
+        "ColumnStart": 6,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Barrel11"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 7,
+        "ColumnStart": 6,
+        "GroupSize": 4,
+        "TimeBetweenGroups": 4,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 5,
+        "ColumnStart": 3,
+        "GroupSize": 1,
+        "SpiderCount": 8,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": "1",
+        "TimeBetweenGroups": "0.2",
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": "1.5"
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 2,
+        "SpiderCount": 10,
+        "SpiderZombieName": "lostcity_lostpilot_veteran",
+        "TimeBeforeFullSpawn": "1",
+        "TimeBetweenGroups": "0.2",
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": "1.5",
+        "ZombiesToBringWith": [
+          {
+            "Type": "lostcity_armor2",
+            "mY": 0,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 1,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 2,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 3,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 4,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor1",
+            "mY": 0,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor1",
+            "mY": 1,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor1",
+            "mY": 2,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor1",
+            "mY": 3,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor1",
+            "mY": 4,
+            "mX": 0
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 5,
+        "ColumnStart": 0,
+        "GroupSize": 3,
+        "SpiderCount": 18,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": "1",
+        "TimeBetweenGroups": "0.2",
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": "1.5"
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 1,
+        "SpiderCount": 10,
+        "SpiderZombieName": "lostcity_lostpilot_veteran",
+        "TimeBeforeFullSpawn": "1",
+        "TimeBetweenGroups": "0.2",
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": "1.5",
+        "ZombiesToBringWith": [
+          {
+            "Type": "lostcity_armor2",
+            "mY": 0,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 1,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 2,
+            "mX": 0
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 0,
+            "mX": 1
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 1,
+            "mX": 1
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 2,
+            "mX": 1
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 2,
+            "mX": 3
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 2,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 3,
+            "mX": 4
+          },
+          {
+            "Type": "lostcity_armor2",
+            "mY": 4,
+            "mX": 4
+          }
+        ]
+      }
+    },
+                                                                                                              
+                                                        
+    {
+      "aliases": [
+        "PlantFoodSpawner0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PlantFoodSpawner3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}
