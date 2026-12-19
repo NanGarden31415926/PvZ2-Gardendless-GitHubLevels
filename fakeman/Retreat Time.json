@@ -1,0 +1,1166 @@
+{
+  "#comment": "Retreat Time",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative1",
+        "NameMultilanguage": {
+          "en": "Retreat Time",
+          "zh": "战术撤退"
+        },
+        "MusicType": "MiniGame_A",
+        "Description": "Watch Out for the Retreating Zombies!",
+        "StartingSun": 50,
+        "StageModule": "RTID(FarmStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)"
+        ],
+        "WrittenBy": "fakeman"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(SimultaneousPlants@CurrentLevel)",
+            "RTID(ZombieDistance@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SimultaneousPlants"
+      ],
+      "objclass": "StarChallengeSimultaneousPlantsProps",
+      "objdata": {
+        "MaximumPlants": 4
+      }
+    },
+    {
+      "aliases": [
+        "ZombieDistance"
+      ],
+      "objclass": "StarChallengeZombieDistanceProps",
+      "objdata": {
+        "TargetDistance": 8
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 3,
+            "Row": 0
+          },
+          {
+            "Column": 1,
+            "Row": 4
+          },
+          {
+            "Column": 5,
+            "Row": 2
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 3,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 1,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 5,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "CardDecks": {
+          "Challenging": []
+        },
+        "SelectionMethod": "chooser",
+        "UnlockAll": true
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 6,
+        "WaveCount": 12,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(Wave4GroundSpawnEvent0@CurrentLevel)",
+            "RTID(Wave4ParachuteRainEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(Wave5GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Wave6GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(Wave7GroundSpawnEvent0@CurrentLevel)",
+            "RTID(Wave8ParachuteRainEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(Wave9GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12GroundSpawnEvent0@CurrentLevel)",
+            "RTID(Wave12GroundSpawnEvent0_1@CurrentLevel)",
+            "RTID(Wave12@CurrentLevel)",
+            "RTID(Wave12ParachuteRainEvent0@CurrentLevel)"
+          ]
+        ],
+        "SuppressFlagZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(sky@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 9,
+        "ColumnStart": 9,
+        "GroupSize": 3,
+        "SpiderCount": 3,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(sky_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(sky_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(birthday_jetpack@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 4,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 3,
+        "ColumnEnd": 4,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 9,
+        "ColumnStart": 9,
+        "GroupSize": 2,
+        "SpiderCount": 2,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(sky_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(sky_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(sky_battleplane@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(sky_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(sky_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 5,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(chicken_farmer_local_2@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12GroundSpawnEvent0_1"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_bug_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 9,
+        "ColumnStart": 9,
+        "GroupSize": 4,
+        "SpiderCount": 4,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_balloon_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(modern_balloon_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "modern_balloon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "modern_balloon_local_1_props"
+      ],
+      "objdata": {
+        "ChooseToSpawnOnNonDeckRows": true,
+        "WalkSPS": -0.4,
+        "BalloonWalkSPS": 0.4,
+        "EatDPS": 25,
+        "Toughness": 190,
+        "BalloonToughness": 50,
+        "WavePointCost": 400,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "HitRectWithBalloon": "RTID(BalloonHitRect@RectangleProps)",
+        "AttackRectWithBalloon": "RTID(BalloonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "kongfu_rocket_imp_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(kongfu_rocket_imp_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "kongfu_rocket_imp"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "kongfu_rocket_imp_local_1_props"
+      ],
+      "objdata": {
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "WalkSPS": -0.4,
+        "WalkSpeedMultFlying": -2,
+        "EatDPS": 25,
+        "Toughness": 95,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "HitRect": "RTID(ImpHitRect@RectangleProps)",
+        "AttackRect": "RTID(ImpAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_superfanimp_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(modern_superfanimp_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "modern_superfanimp"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "modern_superfanimp_local_1_props"
+      ],
+      "objdata": {
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "ExplosionDamage": 301,
+        "MinTriggerColumn": 0,
+        "MaxTriggerColumn": 8,
+        "CanBeKickedByAllstar": true,
+        "WalkSPS": 0.22,
+        "EatDPS": 25,
+        "Toughness": 270,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "HitRect": "RTID(ImpHitRect@RectangleProps)",
+        "AttackRect": "RTID(ImpAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cannon_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(cannon_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "cannon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cannon_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeGrabbedByPtero": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 600,
+        "ImpType": "modern_superfanimp_local_1",
+        "NormalDeathWhenMowed": true,
+        "TimeBefore": 3,
+        "TimeBeforeAdditional": 1,
+        "ShootInterval": 7.5,
+        "ShootIntervalAdditional": 0.5,
+        "MaxImpCount": 5,
+        "MaxImpCountAdditional": 0,
+        "ExplodeImpCount": 5,
+        "ExplodeImpCountAdditional": 0,
+        "IgnoredByThymeWarp": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 700,
+        "Weight": 1500,
+        "HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)",
+        "ShootColumns": [
+          5,
+          4
+        ],
+        "ExplodeColumns": [
+          5,
+          4,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "lostcity_bug_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(lostcity_bug_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "lostcity_bug"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "lostcity_bug_local_1_props"
+      ],
+      "objdata": {
+        "ZombieSort": "Normal",
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 250,
+        "BugToughness": 50,
+        "BuggedSPS": -0.4,
+        "WavePointCost": 350,
+        "Weight": 2000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.185,
+        "EatDPS": 25,
+        "Toughness": 190,
+        "ChickenTypeName": "chicken_local_1",
+        "ChickeningDuration": 2,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.2,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeEnlightenedBySolarSage": true,
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "CanBeEasilySwallowedByChomper": true,
+        "ImmuneToSporeShroom": true,
+        "WalkSPS": -0.4,
+        "WalkSPSVarience": 0,
+        "EatDPS": 12.5,
+        "Toughness": 1,
+        "DoesNotDamageHeavilyToGarlic": true,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 10,
+        "Weight": 0,
+        "HitRect": "RTID(CowboyChickenHitRect@RectangleProps)",
+        "AttackRect": "RTID(CowboyChickenAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_2"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_2_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_2_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.1,
+        "EatDPS": 25,
+        "Toughness": 190,
+        "ChickenTypeName": "future_jetpack_veteran_local_1",
+        "ChickeningDuration": 2,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.2,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "zoybean_armor2_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(zoybean_armor2_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "zoybean_armor2"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "zoybean_armor2_local_1_props"
+      ],
+      "objdata": {
+        "ZombieSort": "Normal",
+        "WalkSPS": 0.185,
+        "EatDPS": 0,
+        "Toughness": 300,
+        "WavePointCost": 400,
+        "Weight": 4000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "zoybean_armor2"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "future_jetpack_veteran_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(future_jetpack_veteran_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "future_jetpack_veteran"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "future_jetpack_veteran_local_1_props"
+      ],
+      "objdata": {
+        "ImmuneToSweetPotato": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "WalkSPS": -0.75,
+        "EatDPS": 150,
+        "Toughness": 390,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 450,
+        "Weight": 4000,
+        "HitRect": "RTID(FutureJetpackHitRect@RectangleProps)",
+        "AttackRect": "RTID(FutureJetpackAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "看样子远处又来了一大批僵尸。",
+              "en": "It looks like another huge wave of zombies is coming from afar."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "......",
+              "en": "..."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "后台数据显示，这些僵尸比起上次的僵尸更有威胁。",
+              "en": "Background data shows these zombies pose a greater threat than the last ones."
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "...(训斥手下)真是一群无能的家伙！",
+              "en": "...(scolding his subordinates) What a bunch of useless fools!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "我已经训练了你们这么久，结果现在你们连啃食植物这一项都不及格！",
+              "en": "I've trained you for so long, yet you can't even pass the test of eating the plants!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "现在我要带你们进行实战训练！...",
+              "en": "Now I'm going to take you for combat training!..."
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "...(众僵尸)呃啊...",
+              "en": "...(the zombies) Ughh..."
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "(僵王)这次我请了几名优秀的僵尸亲自为你们做示范！",
+              "en": "(Dr. Zomboss) This time I've invited several elite zombies to show you how it's done!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_EXIT",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "看样子僵王也很急。扫描结果显示，他的失事飞行员僵尸错误地使用了极为坚固的绳子，需要60秒才会落地。",
+              "en": "It seems Dr. Zomboss is also in a hurry. Scans show his crashed pilot zombie used extremely sturdy rope by mistake and will take 60 seconds to land."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "另外，除了僵王亲自找来的几个，其他僵尸的行动逻辑都比较...诡异。",
+              "en": "Besides, apart from the ones Dr. Zomboss brought himself, the other zombies have rather... strange movement patterns."
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "即便如此，我们依旧需要严阵以待。",
+              "en": "Even so, we still need to stand ready."
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative1"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "prospector_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(prospector_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "prospector"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "prospector_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.16,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "LandingStunnTime": 2.5,
+        "ExplodeCountdown": 10,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "lostcity_lostpilot_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(lostcity_lostpilot_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "lostcity_lostpilot"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "lostcity_lostpilot_local_1_props"
+      ],
+      "objdata": {
+        "HangingNoEatTimeUntilDrop": 60,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 350,
+        "WavePointCost": 150,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "ZombiesToBringWith": []
+      }
+    }
+  ]
+}

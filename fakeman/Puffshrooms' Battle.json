@@ -1,0 +1,2027 @@
+{
+  "#comment": "Puffshrooms' Battle",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+        "objdata": {
+            "LevelNumber": 1,
+            "Loot": "RTID(NoLoot@LevelModules)",
+            "FirstIntroNarrative": "EditorFirstIntroNarrative1",
+            "FirstOutroNarrative": "EditorFirstOutroNarrative",
+            "NameMultilanguage": {
+                "en": "Puffshrooms' Battle",
+                "zh": "以小博大"
+            },
+            "Description": "Puffshroom Is NOT Weak!",
+            "StartingSun": 50,
+            "StageModule": "RTID(HalloweenStage@LevelModules)",
+            "Modules": [
+                "RTID(StandardIntro@LevelModules)",
+                "RTID(ZombiesDeadWinCon@LevelModules)",
+                "RTID(SeedBank@CurrentLevel)",
+                "RTID(DefaultZombieWinCondition@LevelModules)",
+                "RTID(NewWaves@CurrentLevel)",
+                "RTID(ChallengeModule@CurrentLevel)",
+                "RTID(ProtectThePlant@CurrentLevel)",
+                "RTID(Rails@CurrentLevel)"
+            ],
+            "WrittenBy": "fakeman",
+            "MusicType": "MiniGame_A"
+        }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(SunUsed@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SunUsed"
+      ],
+      "objclass": "StarChallengeSunUsedProps",
+      "objdata": {
+        "MaximumSun": 2375
+      }
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 2,
+        "Plants": [
+          {
+            "GridX": 3,
+            "GridY": 0,
+            "PlantType": "sunbean"
+          },
+          {
+            "GridX": 3,
+            "GridY": 1,
+            "PlantType": "sunbean"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 3,
+            "Row": 0
+          },
+          {
+            "Column": 3,
+            "Row": 1
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 3,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "OverrideSeedSlotsCount": 8,
+        "PlantIncludeList": [
+          "puffshroom_local_1",
+          "puffshroom_local_2",
+          "puffshroom_local_3",
+          "puffshroom_local_4",
+          "puffshroom_local_5",
+          "puffshroom",
+          "repeater_local_1",
+          "cherry_bomb_local_1"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 10,
+        "WaveCount": 20,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave17@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave18@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave19@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave20ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave20@CurrentLevel)"
+          ]
+        ],
+        "SuppressFlagZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_veteran_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 4,
+            "mY": 2,
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_king@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 5,
+        "SpiderCount": 5,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_veteran_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 3,
+            "mY": 2,
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "mX": 3,
+            "mY": 1,
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "mX": 3,
+            "mY": 0,
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "mX": 3,
+            "mY": 4,
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "mX": 3,
+            "mY": 3,
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_king@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave15"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave17"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave18"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_king@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave19"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(halloween@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave20ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 5,
+        "SpiderCount": 10,
+        "SpiderZombieName": "RTID(lostcity_lostpilot_veteran_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave20"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(halloween_armor1_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_chi_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(abbot_torch_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(foodfight_gobbler_king_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "puffshroom_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "puffshroom",
+        "Properties": "RTID(puffshroom_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "puffshroom_local_1_props"
+      ],
+      "objdata": {
+        "PeaType": "puffshroom_spore",
+        "PeaTypePlantfood": "puffshroom_spore",
+        "ShootInterval": 0.1,
+        "ShootIntervalAdditional": 0,
+        "PlantfoodPeaCount": 200,
+        "LifeSpan": 7.5,
+        "Cooldown": 20,
+        "CooldownFrom": 0,
+        "SunCost": 0,
+        "BeghouledCost": 300,
+        "Toughness": 150,
+        "Family": "Poison",
+        "MintIgnoringLifeSpan": true,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "puffshroom_local_2"
+      ],
+      "objdata": {
+        "PlantBasedOn": "puffshroom",
+        "Properties": "RTID(puffshroom_local_2_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "puffshroom_local_2_props"
+      ],
+      "objdata": {
+        "PeaType": "coconut",
+        "PeaTypePlantfood": "coconut",
+        "ShootInterval": 10,
+        "ShootIntervalAdditional": 0.15,
+        "PlantfoodPeaCount": 30,
+        "LifeSpan": 20,
+        "Cooldown": 30,
+        "CooldownFrom": 0,
+        "SunCost": 0,
+        "BeghouledCost": 300,
+        "Toughness": 150,
+        "Family": "Poison",
+        "MintIgnoringLifeSpan": true,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "coconutcannon_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "coconutcannon",
+        "Properties": "RTID(coconutcannon_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "coconutcannon_local_1_props"
+      ],
+      "objdata": {
+        "PeaType": "coconut",
+        "PeaTypePlantfood": "coconut_pf",
+        "RestTime": 15,
+        "AlwaysShoots": false,
+        "Cooldown": 5,
+        "CooldownFrom": 1,
+        "SunCost": 400,
+        "BeghouledCost": 3000,
+        "Toughness": 300,
+        "Family": "Lobber",
+        "ImmuneToIceblock": true,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 3,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "puffshroom_local_3"
+      ],
+      "objdata": {
+        "PlantBasedOn": "puffshroom",
+        "Properties": "RTID(puffshroom_local_3_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "puffshroom_local_3_props"
+      ],
+      "objdata": {
+        "PeaType": "puffshroom_spore",
+        "PeaTypePlantfood": "puffshroom_spore",
+        "ShootInterval": 30,
+        "ShootIntervalAdditional": 0.15,
+        "PlantfoodPeaCount": 1,
+        "LifeSpan": 30,
+        "Cooldown": 5,
+        "CooldownFrom": 1,
+        "SunCost": 0,
+        "BeghouledCost": 300,
+        "Toughness": 10000000000,
+        "Family": "Poison",
+        "MintIgnoringLifeSpan": true,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "puffshroom_local_4"
+      ],
+      "objdata": {
+        "PlantBasedOn": "puffshroom",
+        "Properties": "RTID(puffshroom_local_4_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "puffshroom_local_4_props"
+      ],
+      "objdata": {
+        "PeaType": "puffshroom_spore",
+        "PeaTypePlantfood": "puffshroom_spore",
+        "ShootInterval": 10,
+        "ShootIntervalAdditional": 0.15,
+        "PlantfoodPeaCount": 2,
+        "LifeSpan": 60,
+        "Cooldown": 1,
+        "CooldownFrom": 1,
+        "SunCost": 0,
+        "BeghouledCost": 300,
+        "Toughness": 1,
+        "Family": "Poison",
+        "MintIgnoringLifeSpan": true,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "repeater_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "repeater",
+        "Properties": "RTID(repeater_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "repeater_local_1_props"
+      ],
+      "objdata": {
+        "ShootInterval": 10,
+        "ShootIntervalAdditional": 0.15,
+        "PeaType": "puffshroom_spore",
+        "PeaTypePlantfood": "puffshroom_spore",
+        "PeaTypeMega": "pea_mega",
+        "PlantfoodPeaCount": 114,
+        "Cooldown": 30,
+        "CooldownFrom": 1,
+        "SunCost": 0,
+        "BeghouledCost": 2000,
+        "Toughness": 300,
+        "Family": "Peashooter",
+        "EvolutionRecipes": [
+          {
+            "Name": "mgp_evolution",
+            "ReadOthersCostume": true,
+            "OtherPlantType": "megagatling",
+            "TargetPlantType": "repeater_mgp",
+            "MaxCount": 1
+          }
+        ],
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "kongfu_bomb_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(kongfu_bomb_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "kongfu_bomb"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "kongfu_bomb_local_1_props"
+      ],
+      "objdata": {
+        "ExplodeDamageToPlants": 0,
+        "ExplodeDamageToZombies": 500000000,
+        "WalkSPS": 1,
+        "EatDPS": 0,
+        "Toughness": 50000000,
+        "WavePointCost": 40,
+        "Weight": 800,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "snowpea_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "snowpea",
+        "Properties": "RTID(snowpea_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "snowpea_local_1_props"
+      ],
+      "objdata": {
+        "PeaType": "pea_snow",
+        "PeaTypePlantfood": "pea_snow",
+        "PeaFreezeType": "pea_snow",
+        "ShootInterval": 1.35,
+        "ShootIntervalAdditional": 0.15,
+        "PlantfoodPeaCount": 60,
+        "PlantfoodChillDuration": 5,
+        "PlantfoodFreezeDuration": 0,
+        "ChanceToFreeze": 0,
+        "Cooldown": 5,
+        "CooldownFrom": 0.5,
+        "SunCost": 150,
+        "BeghouledCost": 2500,
+        "Toughness": 300,
+        "Family": "Cold",
+        "ImmuneToIceblock": true,
+        "EvolutionRecipes": [
+          {
+            "Name": "mgp_evolution",
+            "ReadOthersCostume": true,
+            "OtherPlantType": "megagatling",
+            "TargetPlantType": "snowpea_mgp",
+            "MaxCount": 1
+          }
+        ],
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "puffshroom_local_5"
+      ],
+      "objdata": {
+        "PlantBasedOn": "puffshroom",
+        "Properties": "RTID(puffshroom_local_5_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "puffshroom_local_5_props"
+      ],
+      "objdata": {
+        "PeaType": "pea_snow",
+        "PeaTypePlantfood": "pea_snow",
+        "ShootInterval": 1.35,
+        "ShootIntervalAdditional": 0.15,
+        "PlantfoodPeaCount": 30,
+        "LifeSpan": 60,
+        "Cooldown": 20,
+        "CooldownFrom": 1,
+        "SunCost": 0,
+        "BeghouledCost": 300,
+        "Toughness": 150,
+        "Family": "Poison",
+        "MintIgnoringLifeSpan": true,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "chicken_farmer_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(chicken_farmer_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "chicken_farmer"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "chicken_farmer_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ChickenTypeName": "chicken_ge",
+        "ChickeningDuration": 2,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.2,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "foodfight_gobbler_king_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(foodfight_gobbler_king_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "foodfight_gobbler_king"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "foodfight_gobbler_king_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.185,
+        "EatDPS": 0,
+        "Toughness": 190,
+        "ChickenTypeName": "kongfu_bomb_local_1",
+        "ChickeningDuration": 2,
+        "ChickeningDurationVariance": 1,
+        "ChickeningHealthPercentage": 0.8,
+        "ChickeningInterval": 0.2,
+        "ChickeningIntervalVariance": 0.1,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "abbot_torch_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(abbot_torch_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "abbot_torch"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "abbot_torch_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.5,
+        "EatDPS": 100,
+        "FireDPS": 0,
+        "Toughness": 500,
+        "WavePointCost": 350,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "HitRectWithFire": "RTID(ExplorerWithFireHitRect@RectangleProps)",
+        "AttackRectWithFire": "RTID(ExplorerWithFireAttackRect@RectangleProps)",
+        "FlameDetectDistance": 2.5,
+        "FlameAttackDistance": 3,
+        "FireDuration": 3
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_balloon_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(modern_balloon_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "modern_balloon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "modern_balloon_local_1_props"
+      ],
+      "objdata": {
+        "ChooseToSpawnOnNonDeckRows": true,
+        "WalkSPS": -1,
+        "BalloonWalkSPS": 0.1,
+        "EatDPS": 0,
+        "Toughness": 250,
+        "BalloonToughness": 45,
+        "WavePointCost": 400,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "HitRectWithBalloon": "RTID(BalloonHitRect@RectangleProps)",
+        "AttackRectWithBalloon": "RTID(BalloonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "west_bull_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(west_bull_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "west_bull"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "west_bull_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeSwallowedByChomper": true,
+        "EatDPS": 0,
+        "Toughness": 1300,
+        "NormalDeathWhenMowed": true,
+        "BullRunAgainDelay": 5,
+        "WalkSPS": 0.2,
+        "RushSPS": 0,
+        "ImpThrowDistance": 0,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 600,
+        "Weight": 1000,
+        "ImpType": "zombossmech_cowboy_local_1",
+        "HitRect": "RTID(CowboyBullHitRect@RectangleProps)",
+        "AttackRect": "RTID(CowboyBullAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "beach_octopus_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(beach_octopus_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "beach_octopus"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "beach_octopus_local_1_props"
+      ],
+      "objdata": {
+        "OctopusType": "octopus",
+        "TimeBeforeFirst": 7,
+        "TimeBeforeFirstAdditional": 2,
+        "TimeBetween": 11,
+        "TimeBetweenAdditional": 3,
+        "LivesInDeepWater": true,
+        "WalkSPS": 0.12,
+        "EatDPS": 100,
+        "Toughness": 910,
+        "WavePointCost": 900,
+        "Weight": 3500,
+        "HitRect": "RTID(BullyHitRect@RectangleProps)",
+        "AttackRect": "RTID(BullyAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "zombossmech_cowboy_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(zombossmech_cowboy_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "zombossmech_cowboy"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "zombossmech_cowboy_local_1_props"
+      ],
+      "objdata": {
+        "MissileType": "zomboss_missile_cowboy",
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ZombieSort": "Zomboss",
+        "IgnoredBySnapPea": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeDetectedByPowerToss": true,
+        "CannotBeDraggedByTangleKelp": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeDetectedBySapfling": true,
+        "CannotBeSwallowedByChomper": true,
+        "ChiliStunDurationMult": 0,
+        "CannotCarryPlantfoodsInWaves": true,
+        "FoeEatDamageReflectPct": 0.5,
+        "LivesInDeepWater": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 100,
+        "Weight": 0,
+        "HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+        "AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+        "ZombossMechLevel": 0,
+        "ZombossStages": [
+          {
+            "AnimRateModifier": 1,
+            "ChilledDurationFromFrozen": 10,
+            "DamageIndexFull": 0,
+            "DamageIndexHalf": 2,
+            "HitPoints": 200,
+            "MaxIdleTime": 1,
+            "MinIdleTime": 0.5,
+            "StunDamageScale": 1.5,
+            "StunStaggerBackMovement": 1,
+            "StunStaggerBackTime": 0.4,
+            "StunTime": 4,
+            "Actions": [
+              {
+                "actionName": "summon",
+                "weight": 10,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 700,
+                  "pointMax": 3200,
+                  "zombieList": [
+                    "kongfu_bomb_local_1"
+                  ]
+                }
+              },
+              {
+                "actionName": "walk",
+                "weight": 5,
+                "repeatMax": 3,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              }
+            ]
+          },
+          {
+            "AnimRateModifier": 1.1,
+            "ChilledDurationFromFrozen": 10,
+            "DamageIndexFull": 3,
+            "DamageIndexHalf": 4,
+            "HitPoints": 200,
+            "MaxIdleTime": 0.5,
+            "MinIdleTime": 0.3,
+            "StunDamageScale": 1.5,
+            "StunStaggerBackMovement": 1,
+            "StunStaggerBackTime": 0.4,
+            "StunTime": 3,
+            "Actions": [
+              {
+                "actionName": "summon",
+                "weight": 12,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 2500,
+                  "pointMax": 4400,
+                  "zombieList": [
+                    "kongfu_bomb_local_1"
+                  ]
+                }
+              },
+              {
+                "actionName": "walk",
+                "weight": 5,
+                "repeatMax": 3,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              }
+            ]
+          },
+          {
+            "AnimRateModifier": 1.25,
+            "ChilledDurationFromFrozen": 10,
+            "DamageIndexFull": 5,
+            "DamageIndexHalf": 6,
+            "HitPoints": 200,
+            "MaxIdleTime": 0.5,
+            "MinIdleTime": 0.2,
+            "StunDamageScale": 1.5,
+            "StunStaggerBackMovement": 1,
+            "StunStaggerBackTime": 0.4,
+            "StunTime": 2,
+            "Actions": [
+              {
+                "actionName": "summon",
+                "weight": 12,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 2800,
+                  "pointMax": 4200,
+                  "zombieList": [
+                    "kongfu_bomb_local_1"
+                  ]
+                }
+              },
+              {
+                "actionName": "walk",
+                "weight": 5,
+                "repeatMax": 3,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "lostcity_lostpilot_veteran_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(lostcity_lostpilot_veteran_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "lostcity_lostpilot_veteran"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "lostcity_lostpilot_veteran_local_1_props"
+      ],
+      "objdata": {
+        "HangingNoEatTimeUntilDrop": 1000000000000,
+        "WalkSPS": 0.185,
+        "EatDPS": 0,
+        "Toughness": 500,
+        "WavePointCost": 250,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "ZombiesToBringWith": []
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "lostcity_crystalskull_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(lostcity_crystalskull_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "lostcity_crystalskull"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "lostcity_crystalskull_local_1_props"
+      ],
+      "objdata": {
+        "MaxAbsorbValue": 250,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 250,
+        "LaserBeamDamage": 4001,
+        "LaserBeamLength": 220,
+        "LaserCooldownTime": 5,
+        "ChargingTime": 999999999999,
+        "ChargingTimeDecrementPer50Sun": 0.2,
+        "WavePointCost": 500,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "sky_battleplane_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(sky_battleplane_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "sky_battleplane"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "sky_battleplane_local_1_props"
+      ],
+      "objdata": {
+        "objclass": "ZombieProperties",
+        "aliases": [
+          "sky_battleplane"
+        ],
+        "objdata": {
+          "NormalDeathWhenMowed": true,
+          "CannotBeTransformedByWitchHazel": true,
+          "CannotBeEnlightenedBySolarSage": true,
+          "ChooseToSpawnOnDeepWaterRows": true,
+          "CannotBeSwallowedByChomper": true,
+          "CannotBeDraggedByTangleKelp": true,
+          "ChooseToSpawnOnNonDeckRows": true,
+          "WalkSPS": 0.2,
+          "EatDPS": 100,
+          "Toughness": 1000,
+          "ImpToughness": 390,
+          "BulletType": "kongfu_bomb_local_1",
+          "CrashDamage": 1200,
+          "CrashDamageToShip": 1200,
+          "ImpDeathSpeedMult": 2,
+          "BulletSpeed": 0.1,
+          "ArmDroppingHealthPct": -100,
+          "ImpArmDroppingHealthPct": 0.5,
+          "WavePointCost": 700,
+          "Weight": 4000,
+          "SkyCityShipDetectXOffset": -60,
+          "HitRect": "RTID(SkyBattlePlaneHitRect@RectangleProps)",
+          "AttackRect": "RTID(SkyBattlePlaneAttackRect@RectangleProps)"
+        }
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "sapfling_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "sapfling",
+        "Properties": "RTID(sapfling_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "sapfling_local_1_props"
+      ],
+      "objdata": {
+        "CabbageType": "sapfling",
+        "CabbageTypePlantfood": "sapfling_pf",
+        "ThrowInterval": 2.85,
+        "ThrowIntervalAdditional": 0.15,
+        "Cooldown": 5,
+        "CooldownFrom": 1,
+        "SunCost": 75,
+        "BeghouledCost": 1000,
+        "Toughness": 300,
+        "Family": "Slow",
+        "MintKnockBackDistance": 3,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 3,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "kongfu_rocket_imp_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(kongfu_rocket_imp_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "kongfu_rocket_imp"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "kongfu_rocket_imp_local_1_props"
+      ],
+      "objdata": {
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "WalkSPS": 0.4,
+        "WalkSpeedMultFlying": 0.1,
+        "EatDPS": 0,
+        "Toughness": 95,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "HitRect": "RTID(ImpHitRect@RectangleProps)",
+        "AttackRect": "RTID(ImpAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "abbot_chi_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(abbot_chi_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "abbot_chi"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "abbot_chi_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeGrabbedByPtero": true,
+        "CannotCarryPlantfoodsInWaves": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "TimeBeforeFirst": 9999999999,
+        "TimeBetween": 9999999999,
+        "Toughness": 1100,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 700,
+        "Weight": 2500,
+        "ChiType": "abbot_chi",
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "PlantablePlants": [
+          "solarsage",
+          "cherry_bomb"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "dark_juggler_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(dark_juggler_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "dark_juggler"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "dark_juggler_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.2,
+        "EatDPS": 0,
+        "Toughness": 420,
+        "MoveSpeedMultiplierWhileJuggling": -20,
+        "RotateDuration": 3,
+        "WavePointCost": 450,
+        "Weight": 3500,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "halloween_armor1_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(halloween_armor1_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "halloween_armor1"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "halloween_armor1_local_1_props"
+      ],
+      "objdata": {
+        "ZombieSort": "Normal",
+        "WalkSPS": 0.185,
+        "EatDPS": 0,
+        "Toughness": 190,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "halloween_armor1"
+        ]
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "cherry_bomb_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "cherry_bomb",
+        "Properties": "RTID(cherry_bomb_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "cherry_bomb_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeSheepenedByWizard": true,
+        "Damage": 114514,
+        "Cooldown": 35,
+        "CooldownFrom": 1,
+        "SunCost": 0,
+        "BeghouledCost": 1000,
+        "Toughness": 300,
+        "Family": "Explosive",
+        "ImmuneToBoomBox": true,
+        "ImmuneToIceblock": true,
+        "MintDamageFactor": 3,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 1,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "这里是哪？是我们的房子吗？",
+                "en": "Where is this? Is this our house?"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "正在调用ZPS定位系统...很遗憾，这里并不是我们的房子。具体位置正在进一步分析中。",
+                "en": "Calling the ZPS positioning system... Unfortunately, this is not our house. The exact location is being analyzed further."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "注意，远处有一大波僵尸正在逼近。初步扫描结果显示，这次来袭的僵尸个个身怀绝技。",
+                "en": "Warning, a huge wave of zombies is approaching in the distance. Initial scans show that every zombie coming this way has special abilities."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "僵王博士甚至提前切断了我们的阳光补给。好消息是，最新改造的双发射手和樱桃炸弹都不需要阳光。",
+                "en": "Dr. Zomboss has even cut off our sun supply in advance. The good news is that the newly upgraded Repeater and Cherry Bomb don't require sun."
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "哦不，难道我们又要面临一场恶战了吗？我这里还有一些小喷菇...",
+                "en": "Oh no, are we about to face another fierce battle? I still have some Puffshrooms here..."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我突然收到一条僵尸发来的信息“不要让牛撞到植物“。无法解读这条消息的含义。",
+                "en": "I suddenly received a message from a zombie: 'Don't let the cows hit the plants.' The meaning of this message cannot be interpreted."
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative1"
+      ]
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "就这么结束了？",
+                "en": "Is that all?"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "......",
+                "en": "..."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "...定位完成，这里不是我们的房子，而是我们的前院。",
+                "en": "...Positioning complete. This is not our house, but our front yard."
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstOutroNarrative"
+      ]
+    }
+  ]
+}

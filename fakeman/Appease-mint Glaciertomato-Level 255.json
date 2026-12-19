@@ -1,0 +1,902 @@
+{
+  "#comment": "Appease-mint Glaciertomato-Level 255",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "NameMultiLanguage": {
+          "zh": "平射寒冰番茄-第255关",
+          "en": "Appease-mint Glaciertomato-Level 255"
+        },
+        "MusicType": "MiniGame_B",
+        "Description": "VERY EASY?",
+        "StartingSun": 50,
+        "StageModule": "RTID(LostCityStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(LostCityMowers@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ProtectThePlant@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)"
+        ],
+        "WrittenBy": "fakeman"
+      }
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 5,
+        "Plants": [
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "PlantType": "glaciershroom"
+          },
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "PlantType": "wallnut"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "PlantType": "glaciershroom"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 2,
+            "Row": 0
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 2,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "PresetPlantList": [
+          {
+            "PlantType": "marigold_orange",
+            "Level": -1
+          },
+          {
+            "PlantType": "solartomato",
+            "Level": -1
+          },
+          {
+            "PlantType": "solartomato",
+            "Level": -1
+          },
+          {
+            "PlantType": "iceburg",
+            "Level": -1
+          },
+          {
+            "PlantType": "wallnut",
+            "Level": -1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 7,
+        "WaveCount": 7,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1StormEvent0_1@CurrentLevel)",
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave2ParachuteRainEvent0_1@CurrentLevel)",
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3Scheduler0@CurrentLevel)",
+            "RTID(Wave1_1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4Scheduler0@CurrentLevel)",
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave4ParachuteRainEvent0_1@CurrentLevel)",
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6Scheduler0@CurrentLevel)",
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7Scheduler0@CurrentLevel)",
+            "RTID(Wave7@CurrentLevel)"
+          ]
+        ],
+        "SuppressFlagZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "pumpkin"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "pumpkin"
+          },
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "TypeName": "megagatling"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "pirate_barrel_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(pirate_barrel_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "pirate_barrel"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "pirate_barrel_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 100,
+        "CannotBeTransformedByWitchHazel": true,
+        "IgnoredBySnapPea": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "CannotBeDetectedBySapfling": true,
+        "CannotBeSwallowedByChomper": true,
+        "ChiliStunDurationMult": 0,
+        "CannotCarryPlantfoodsInWaves": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 100,
+        "NormalDeathWhenMowed": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 100,
+        "Weight": 0,
+        "ImpType": "monk_nunchaku",
+        "HitRect": "RTID(PirateBarrelHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateBarrelAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "aliases": [
+        "Wave1StormEvent0_1"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 1,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(birthday_barrelroller_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 3
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2ParachuteRainEvent0_1"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "monk_nunchaku",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 7,
+            "mY": 3,
+            "Type": "monk_nunchaku"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3Scheduler0"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "RewardWhenEnded": false,
+        "SuppressRewardState": false,
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(Wave3StormEvent0@CurrentLevel)",
+          "RTID(Wave3ParachuteRainEvent0@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1_1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4Scheduler0"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "RewardWhenEnded": false,
+        "SuppressRewardState": false,
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(Wave4StormEvent0@CurrentLevel)",
+          "RTID(Wave4ParachuteRainEvent0_2@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 4,
+            "Type": "RTID(monk_nunchaku_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4ParachuteRainEvent0_1"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "monk_nunchaku",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 7,
+            "mY": 4,
+            "Type": "monk_nunchaku"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6Scheduler0"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "RewardWhenEnded": false,
+        "SuppressRewardState": false,
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(Wave6StormEvent0@CurrentLevel)",
+          "RTID(Wave6ParachuteRainEvent0@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7Scheduler0"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "RewardWhenEnded": false,
+        "SuppressRewardState": false,
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(Wave7StormEvent0@CurrentLevel)",
+          "RTID(Wave7ParachuteRainEvent0_1@CurrentLevel)",
+          "RTID(Wave7ParachuteRainEvent0@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller_local_2@CurrentLevel)",
+            "Row": 1,
+            "Column": 1,
+            "Style": "sandstorm"
+          }
+        ],
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 1,
+        "RowEnd": 1
+      }
+    },
+    {
+      "aliases": [
+        "Wave3ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 1,
+        "SpiderCount": 2,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller_local_2@CurrentLevel)",
+            "Row": 1,
+            "Column": 1,
+            "Style": "sandstorm"
+          }
+        ],
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 3,
+        "RowEnd": 3
+      }
+    },
+    {
+      "aliases": [
+        "Wave4ParachuteRainEvent0_2"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 1,
+        "SpiderCount": 2,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller_local_2@CurrentLevel)",
+            "Row": 1,
+            "Column": 1,
+            "Style": "sandstorm"
+          }
+        ],
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 2,
+        "RowEnd": 2
+      }
+    },
+    {
+      "aliases": [
+        "Wave6ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 1,
+        "SpiderCount": 2,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 1,
+            "Type": "RTID(monk_nunchaku_local_1@CurrentLevel)"
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller_local_2@CurrentLevel)",
+            "Row": 1,
+            "Column": 1,
+            "Style": "sandstorm"
+          }
+        ],
+        "ColumnStart": 0,
+        "ColumnEnd": 0,
+        "RowStart": 3,
+        "RowEnd": 3
+      }
+    },
+    {
+      "aliases": [
+        "Wave7ParachuteRainEvent0_1"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 1,
+        "SpiderZombieName": "monk_nunchaku",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 7,
+            "mY": 0,
+            "Type": "monk_nunchaku"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 0,
+        "GroupSize": 1,
+        "SpiderCount": 3,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 0,
+            "mY": 0,
+            "Type": "RTID(monk_nunchaku_local_1@CurrentLevel)"
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "birthday_barrel_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(birthday_barrel_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "birthday_barrel"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "birthday_barrel_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 100,
+        "CannotBeTransformedByWitchHazel": true,
+        "IgnoredBySnapPea": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "CannotBeDetectedBySapfling": true,
+        "CannotBeSwallowedByChomper": true,
+        "ChiliStunDurationMult": 0,
+        "CannotCarryPlantfoodsInWaves": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 100,
+        "NormalDeathWhenMowed": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 100,
+        "Weight": 0,
+        "ImpType": "pirate_imp",
+        "HitRect": "RTID(PirateBarrelHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateBarrelAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "birthday_barrelroller_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(birthday_barrelroller_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "birthday_barrelroller"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "birthday_barrelroller_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 150,
+        "BarrelType": "birthday_barrel_local_1",
+        "ImmuneToSweetPotato": true,
+        "WalkSPS": 0.2,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 500,
+        "Weight": 2000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "monk_nunchaku_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(monk_nunchaku_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "monk_nunchaku"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "monk_nunchaku_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 125,
+        "HammerDuration": 4,
+        "RestDuration": 0.1,
+        "ProjectileDamageMult": 3,
+        "WalkSPS": 0.2,
+        "EatDPS": 100,
+        "Toughness": 300,
+        "WavePointCost": 200,
+        "Weight": 2000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "barrelroller_local_2"
+      ],
+      "objdata": {
+        "Properties": "RTID(barrelroller_local_2_props@CurrentLevel)",
+        "ZombieBasedOn": "barrelroller"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "barrelroller_local_2_props"
+      ],
+      "objdata": {
+        "SunCost": 150,
+        "BarrelType": "pirate_barrel_local_1",
+        "ImmuneToSweetPotato": true,
+        "WalkSPS": 0.2,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 500,
+        "Weight": 2000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    }
+  ]
+}
