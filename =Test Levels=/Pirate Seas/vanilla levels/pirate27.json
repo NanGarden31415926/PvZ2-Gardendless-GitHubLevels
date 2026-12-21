@@ -1,17 +1,18 @@
 {
-  "#comment": "Pirate Challenge Laststand C",
+  "#comment": "Pirate Challenge Last Stand B",
   "objects": [
     {
       "objclass": "LevelDefinition",
       "objdata": {
         "Description": "[PLAYERS_TRIP_TO_PIRATE_SHIP]",
+        "FirstIntroNarrative": "PIRATE_CHALLENGE_LASTSTAND_B",
         "LevelNumber": 27,
         "Loot": "RTID(DefaultLoot@LevelModules)",
         "Modules": [
-          "RTID(StandardIntro@LevelModules)",
           "RTID(ChallengeModule@CurrentLevel)",
           "RTID(ZombiesDeadWinCon@LevelModules)",
           "RTID(PirateMowers@LevelModules)",
+          "RTID(Waves@CurrentLevel)",
           "RTID(PiratePlanks@CurrentLevel)",
           "RTID(LastStandSeedBank@CurrentLevel)",
           "RTID(LastStand@CurrentLevel)",
@@ -31,7 +32,8 @@
       "objdata": {
         "Challenges": [
           [
-            "RTID(BeatTheLevel@CurrentLevel)"
+            "RTID(BeatTheLevel@CurrentLevel)",
+            "RTID(SaveMowers@LevelModules)"
           ]
         ],
         "ChallengesAlwaysAvailable": true
@@ -53,8 +55,8 @@
       ],
       "objclass": "LastStandMinigameProperties",
       "objdata": {
-        "StartingPlantfood": 2,
-        "StartingSun": 2750
+        "StartingPlantfood": 3,
+        "StartingSun": 2250
       }
     },
     {
@@ -67,66 +69,25 @@
           "sunflower",
           "twinsunflower",
           "iceburg",
-          "sunshroom",
-          "sunbean",
-          "puffshroom",
-          "seashroom",
-          "melonpult",
-          "toadstool",
-          "goldleaf",
-          "stallia",
-          "primalsunflower",
-          "goldbloom"
-        ],
-        "SuggestPlantList": [
-          [
-            "bonkchoy",
-            "springbean"
-          ],
-          [
-            "wallnut"
-          ],
-          [
-            "spikeweed",
-            "potatomine"
-          ],
-          [
-            "kernelpult",
-            "cabbagepult"
-          ],
-          [
-            "primalpeashooter",
-            "repeater"
-          ],
-          [
-            "snapdragon",
-            "bloomerang"
-          ],
-          [
-            "sporeshroom",
-            "xshot"
-          ],
-          [
-            "electricblueberry",
-            "lightningreed"
-          ]
+          "melonpult"
         ],
         "CardDecks": {
           "Recommended": [
             {
               "Name": {
-                "en": "Sit By and Wait",
-                "zh": "坐以待毙"
+                "en": "Future Technology",
+                "zh": "未来科技"
               },
               "Leader": 0,
               "Plants": [
-                "spikeweed"
+                "laser_bean",
+                "blover"
               ]
             },
             {
               "Name": {
-                "en": "Precise Strike",
-                "zh": "精准打击"
+                "en": "Cannon-checkmate",
+                "zh": "三炮将死"
               },
               "Leader": 0,
               "Plants": [
@@ -156,12 +117,14 @@
             },
             {
               "Name": {
-                "en": "Future Technology",
-                "zh": "未来科技"
+                "en": "Just Enough",
+                "zh": "勉勉强强"
               },
               "Leader": 0,
               "Plants": [
-                "laser_bean"
+                "snapdragon",
+                "spikerock",
+                "springbean"
               ]
             }
           ],
@@ -176,7 +139,272 @@
       ],
       "objclass": "PiratePlankProperties",
       "objdata": {
-        "PlankRows": []
+        "PlankRows": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveGeneratorProperties",
+      "objdata": {
+        "AddToZombiePool": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(pirate@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(pirate_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(seagull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          }
+        ],
+        "FlagWaveInterval": 10,
+        "LevelXMLFilename": "pirate_challenge_laststand_b.xml",
+        "WaveCount": 10,
+        "WaveSpendingPointIncrement": 50,
+        "WaveSpendingPoints": 600,
+        "Waves": [
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "2",
+                "Type": "RTID(barrelroller@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(barrelroller@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pirate_captain@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "4",
+                "Type": "RTID(seagull@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pirate@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(seagull@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnColEnd": 4,
+            "SpawnColStart": 0,
+            "Zombies": [
+              {
+                "Row": "4",
+                "Type": "RTID(cannon@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(cannon@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "3",
+                "Type": "RTID(barrelroller@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(seagull@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(seagull@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pirate_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pirate_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "3",
+                "Type": "RTID(barrelroller@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(pirate_captain@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pirate_captain@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pirate@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(pirate_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(seagull@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(swashbuckler@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 5,
+              "Enabled": true,
+              "TimeSpread": 5,
+              "Waves": 5
+            },
+            "SpawnColEnd": 4,
+            "SpawnColStart": 0,
+            "Zombies": [
+              {
+                "Row": "3",
+                "Type": "RTID(barrelroller@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(cannon@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(pirate_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pirate_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(cannon@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(seagull@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(seagull@ZombieTypes)"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -186,6 +414,99 @@
       "objclass": "WaveManagerModuleProperties",
       "objdata": {
         "ManualStartup": true,
+        "DynamicZombies": [
+          {
+            "PointIncrementPerWave": -10,
+            "StartingPoints": -100,
+            "StartingWave": 3,
+            "ZombiePool": [
+              "RTID(barrelroller@ZombieTypes)",
+              "RTID(cannon@ZombieTypes)",
+              "RTID(pirate@ZombieTypes)",
+              "RTID(pirate_armor1@ZombieTypes)",
+              "RTID(pirate_armor2@ZombieTypes)",
+              "RTID(pirate_captain@ZombieTypes)",
+              "RTID(seagull@ZombieTypes)",
+              "RTID(swashbuckler@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": -10,
+            "StartingPoints": -50,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(barrelroller@ZombieTypes)",
+              "RTID(cannon@ZombieTypes)",
+              "RTID(pirate@ZombieTypes)",
+              "RTID(pirate_armor1@ZombieTypes)",
+              "RTID(pirate_armor2@ZombieTypes)",
+              "RTID(pirate_captain@ZombieTypes)",
+              "RTID(seagull@ZombieTypes)",
+              "RTID(swashbuckler@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": -10,
+            "StartingPoints": -1,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(barrelroller@ZombieTypes)",
+              "RTID(cannon@ZombieTypes)",
+              "RTID(pirate@ZombieTypes)",
+              "RTID(pirate_armor1@ZombieTypes)",
+              "RTID(pirate_armor2@ZombieTypes)",
+              "RTID(pirate_captain@ZombieTypes)",
+              "RTID(seagull@ZombieTypes)",
+              "RTID(swashbuckler@ZombieTypes)"
+            ]
+          },
+          {},
+          {
+            "PointIncrementPerWave": 30,
+            "StartingPoints": 300,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(barrelroller@ZombieTypes)",
+              "RTID(cannon@ZombieTypes)",
+              "RTID(pirate@ZombieTypes)",
+              "RTID(pirate_armor1@ZombieTypes)",
+              "RTID(pirate_armor2@ZombieTypes)",
+              "RTID(pirate_captain@ZombieTypes)",
+              "RTID(seagull@ZombieTypes)",
+              "RTID(swashbuckler@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 50,
+            "StartingPoints": 400,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(barrelroller@ZombieTypes)",
+              "RTID(cannon@ZombieTypes)",
+              "RTID(pirate@ZombieTypes)",
+              "RTID(pirate_armor1@ZombieTypes)",
+              "RTID(pirate_armor2@ZombieTypes)",
+              "RTID(pirate_captain@ZombieTypes)",
+              "RTID(seagull@ZombieTypes)",
+              "RTID(swashbuckler@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 100,
+            "StartingPoints": 600,
+            "StartingWave": 3,
+            "ZombiePool": [
+              "RTID(barrelroller@ZombieTypes)",
+              "RTID(cannon@ZombieTypes)",
+              "RTID(pirate@ZombieTypes)",
+              "RTID(pirate_armor1@ZombieTypes)",
+              "RTID(pirate_armor2@ZombieTypes)",
+              "RTID(pirate_captain@ZombieTypes)",
+              "RTID(seagull@ZombieTypes)",
+              "RTID(swashbuckler@ZombieTypes)"
+            ]
+          }
+        ],
         "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
       }
     },
@@ -195,9 +516,7 @@
       ],
       "objclass": "WaveManagerProperties",
       "objdata": {
-        "SuppressFlagZombie": true,
         "FlagWaveInterval": 10,
-        "IgnoreFlagCarriers": true,
         "WaveCount": 10,
         "WaveSpendingPointIncrement": 50,
         "WaveSpendingPoints": 600,
@@ -218,8 +537,7 @@
             "RTID(Wave5@CurrentLevel)"
           ],
           [
-            "RTID(Wave6@CurrentLevel)",
-            "RTID(Wave6Event@CurrentLevel)"
+            "RTID(Wave6@CurrentLevel)"
           ],
           [
             "RTID(Wave7@CurrentLevel)"
@@ -245,8 +563,16 @@
       "objdata": {
         "Zombies": [
           {
+            "Row": "5",
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          },
+          {
             "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
           }
         ]
       }
@@ -259,20 +585,12 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "5",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
-          },
-          {
-            "Row": "4",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
-          },
-          {
             "Row": "2",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(barrelroller@ZombieTypes)"
           },
           {
             "Row": "1",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(barrelroller@ZombieTypes)"
           }
         ]
       }
@@ -285,12 +603,16 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Row": "5",
+            "Type": "RTID(swashbuckler@ZombieTypes)"
           },
           {
             "Row": "4",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(pirate_captain@ZombieTypes)"
           }
         ]
       }
@@ -303,24 +625,24 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Row": "4",
+            "Type": "RTID(seagull@ZombieTypes)"
           },
           {
             "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(pirate@ZombieTypes)"
           },
           {
-            "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Row": "1",
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
           },
           {
             "Row": "2",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
           },
           {
             "Row": "5",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(seagull@ZombieTypes)"
           }
         ]
       }
@@ -332,18 +654,6 @@
       "objclass": "SpawnZombiesJitteredWaveActionProps",
       "objdata": {
         "Zombies": [
-          {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
           {
             "Row": "4",
             "Type": "RTID(cannon@ZombieTypes)"
@@ -363,37 +673,26 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
             "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(barrelroller@ZombieTypes)"
           },
           {
             "Row": "4",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(seagull@ZombieTypes)"
           },
           {
             "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(seagull@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
           }
         ]
-      }
-    },
-    {
-      "aliases": [
-        "Wave6Event"
-      ],
-      "objclass": "RaidingPartyZombieSpawnerProps",
-      "objdata": {
-        "GroupSize": 1,
-        "SwashbucklerCount": 5,
-        "TimeBetweenGroups": 1
       }
     },
     {
@@ -404,35 +703,19 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Row": "5",
+            "Type": "RTID(swashbuckler@ZombieTypes)"
           },
           {
             "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(pirate_armor2@ZombieTypes)"
           },
           {
             "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(pirate_armor2@ZombieTypes)"
           },
           {
             "Row": "4",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "1",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
-          },
-          {
-            "Row": "3",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
-          },
-          {
-            "Row": "5",
             "Type": "RTID(swashbuckler@ZombieTypes)"
           }
         ]
@@ -446,32 +729,16 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
             "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(barrelroller@ZombieTypes)"
           },
           {
-            "Row": "4",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Row": "1",
+            "Type": "RTID(pirate_captain@ZombieTypes)"
           },
           {
             "Row": "2",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
-          },
-          {
-            "Row": "4",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(pirate_captain@ZombieTypes)"
           }
         ]
       }
@@ -484,43 +751,27 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "4",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
             "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "1",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
-          },
-          {
-            "Row": "2",
             "Type": "RTID(swashbuckler@ZombieTypes)"
           },
           {
             "Row": "3",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(pirate@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(pirate_armor1@ZombieTypes)"
           },
           {
             "Row": "4",
-            "Type": "RTID(swashbuckler@ZombieTypes)"
+            "Type": "RTID(seagull@ZombieTypes)"
           },
           {
-            "Row": "5",
+            "Row": "4",
             "Type": "RTID(swashbuckler@ZombieTypes)"
           }
         ]
@@ -534,44 +785,32 @@
       "objdata": {
         "Zombies": [
           {
-            "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
-            "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
             "Row": "3",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(barrelroller@ZombieTypes)"
           },
           {
             "Row": "4",
             "Type": "RTID(cannon@ZombieTypes)"
           },
           {
-            "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
-          },
-          {
             "Row": "1",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(pirate_armor2@ZombieTypes)"
           },
           {
             "Row": "2",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(pirate_armor2@ZombieTypes)"
           },
           {
-            "Row": "3",
+            "Row": "5",
             "Type": "RTID(cannon@ZombieTypes)"
           },
           {
             "Row": "4",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(seagull@ZombieTypes)"
           },
           {
             "Row": "5",
-            "Type": "RTID(cannon@ZombieTypes)"
+            "Type": "RTID(seagull@ZombieTypes)"
           }
         ]
       }
@@ -583,7 +822,7 @@
       "objclass": "RaidingPartyZombieSpawnerProps",
       "objdata": {
         "GroupSize": 1,
-        "SwashbucklerCount": 15,
+        "SwashbucklerCount": 5,
         "TimeBetweenGroups": 1
       }
     }
