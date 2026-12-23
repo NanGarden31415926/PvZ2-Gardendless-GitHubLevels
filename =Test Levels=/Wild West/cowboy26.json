@@ -16,8 +16,7 @@
                     "RTID(SeedBank@CurrentLevel)",
                     "RTID(DefaultZombieWinCondition@LevelModules)",
                     "RTID(NewWaves@CurrentLevel)",
-                    "RTID(ProtectThePlant@CurrentLevel)",
-                    "RTID(SunUsed@CurrentLevel)"
+                    "RTID(ProtectThePlant@CurrentLevel)"
                 ],
                 "WrittenBy": "SansGrinder",
                 "MusicType": "MiniGame_B",
@@ -34,20 +33,34 @@
             "objclass": "RailcartProperties",
             "objdata": {
                 "RailcartType": "railcart_cowboy",
-                "Railcarts": [],
+                "Railcarts": [
+                    {
+                        "Column": 2,
+                        "Row": 0
+                    },
+                    {
+                        "Column": 2,
+                        "Row": 4
+                    }
+                ],
                 "Rails": [
                     {
-                        "Column": 6,
+                        "Column": 2,
+                        "RowEnd": 1,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 2,
+                        "RowEnd": 4,
+                        "RowStart": 3
+                    },
+                    {
+                        "Column": 0,
                         "RowEnd": 4,
                         "RowStart": 0
                     },
                     {
-                        "Column": 7,
-                        "RowEnd": 4,
-                        "RowStart": 0
-                    },
-                    {
-                        "Column": 8,
+                        "Column": 1,
                         "RowEnd": 4,
                         "RowStart": 0
                     }
@@ -64,14 +77,14 @@
                 "MustProtectCount": 2,
                 "Plants": [
                     {
-                        "GridX": 5,
-                        "GridY": 1,
+                        "GridX": 2,
+                        "GridY": 0,
                         "PlantType": "wintermelon",
                         "Level": -1
                     },
                     {
-                        "GridX": 5,
-                        "GridY": 3,
+                        "GridX": 2,
+                        "GridY": 4,
                         "PlantType": "wintermelon",
                         "Level": -1
                     }
@@ -84,9 +97,11 @@
             ],
             "objclass": "SeedBankProperties",
             "objdata": {
-                "PlantExcludeList": [
-                    "kernelpult",
-                    "repeater"
+                "PresetPlantList": [
+                    {
+                        "PlantType": "splitpea",
+                        "Level": -1
+                    }
                 ],
                 "SelectionMethod": "chooser"
             }
@@ -103,7 +118,8 @@
                         "StartingPoints": -100,
                         "StartingWave": 3,
                         "ZombiePool": [
-                            "RTID(cowboy_armor2@ZombieTypes)"
+                            "RTID(cowboy_armor2@ZombieTypes)",
+                            "RTID(prospector@ZombieTypes)"
                         ]
                     },
                     {
@@ -111,7 +127,8 @@
                         "StartingPoints": -100,
                         "StartingWave": 4,
                         "ZombiePool": [
-                            "RTID(cowboy_armor2@ZombieTypes)"
+                            "RTID(cowboy_armor2@ZombieTypes)",
+                            "RTID(prospector@ZombieTypes)"
                         ]
                     },
                     {
@@ -119,7 +136,8 @@
                         "StartingPoints": -100,
                         "StartingWave": 5,
                         "ZombiePool": [
-                            "RTID(cowboy_armor2@ZombieTypes)"
+                            "RTID(cowboy_armor2@ZombieTypes)",
+                            "RTID(prospector@ZombieTypes)"
                         ]
                     },
                     {},
@@ -128,7 +146,8 @@
                         "StartingPoints": 100,
                         "StartingWave": 5,
                         "ZombiePool": [
-                            "RTID(cowboy_armor2@ZombieTypes)"
+                            "RTID(cowboy_armor2@ZombieTypes)",
+                            "RTID(prospector@ZombieTypes)"
                         ]
                     },
                     {
@@ -136,7 +155,8 @@
                         "StartingPoints": 200,
                         "StartingWave": 4,
                         "ZombiePool": [
-                            "RTID(cowboy_armor2@ZombieTypes)"
+                            "RTID(cowboy_armor2@ZombieTypes)",
+                            "RTID(prospector@ZombieTypes)"
                         ]
                     },
                     {
@@ -144,7 +164,8 @@
                         "StartingPoints": 400,
                         "StartingWave": 3,
                         "ZombiePool": [
-                            "RTID(cowboy_armor2@ZombieTypes)"
+                            "RTID(cowboy_armor2@ZombieTypes)",
+                            "RTID(prospector@ZombieTypes)"
                         ]
                     }
                 ],
@@ -153,21 +174,12 @@
         },
         {
             "aliases": [
-                "SunUsed"
-            ],
-            "objclass": "StarChallengeSunUsedProps",
-            "objdata": {
-                "MaximumSun": 4000
-            }
-        },
-        {
-            "aliases": [
                 "WaveManagerProps"
             ],
             "objclass": "WaveManagerProperties",
             "objdata": {
-                "FlagWaveInterval": 7,
-                "WaveCount": 7,
+                "FlagWaveInterval": 13,
+                "WaveCount": 13,
                 "WaveSpendingPointIncrement": 50,
                 "WaveSpendingPoints": 100,
                 "Waves": [
@@ -191,6 +203,24 @@
                     ],
                     [
                         "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave11@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave12@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave13@CurrentLevel)"
                     ]
                 ]
             }
@@ -203,8 +233,12 @@
             "objdata": {
                 "Zombies": [
                     {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
                         "Row": "4",
-                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
                     }
                 ]
             }
@@ -219,6 +253,18 @@
                     {
                         "Row": "2",
                         "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
                     }
                 ]
             }
@@ -232,23 +278,23 @@
                 "Zombies": [
                     {
                         "Row": "1",
-                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
                         "Row": "2",
-                        "Type": "RTID(cowboy@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
                     },
                     {
                         "Row": "3",
-                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
                     },
                     {
                         "Row": "4",
-                        "Type": "RTID(cowboy@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
                     },
                     {
                         "Row": "5",
-                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -272,7 +318,27 @@
                 "Zombies": [
                     {
                         "Row": "2",
-                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(prospector@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(prospector@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(prospector@ZombieTypes)"
                     }
                 ]
             }
@@ -295,16 +361,16 @@
                 ],
                 "Zombies": [
                     {
-                        "Row": "3",
-                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                        "Row": "1",
+                        "Type": "RTID(piano@ZombieTypes)"
                     },
                     {
                         "Row": "3",
-                        "Type": "RTID(west_bull@ZombieTypes)"
+                        "Type": "RTID(piano@ZombieTypes)"
                     },
                     {
-                        "Row": "3",
-                        "Type": "RTID(chicken_farmer@ZombieTypes)"
+                        "Row": "5",
+                        "Type": "RTID(piano@ZombieTypes)"
                     }
                 ]
             }
@@ -317,11 +383,11 @@
             "objdata": {
                 "Zombies": [
                     {
-                        "Row": "2",
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Row": "1",
+                        "Type": "RTID(west_bull@ZombieTypes)"
                     },
                     {
-                        "Row": "4",
+                        "Row": "3",
                         "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
                     },
                     {
@@ -354,7 +420,7 @@
                     },
                     {
                         "Row": "2",
-                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                        "Type": "RTID(piano@ZombieTypes)"
                     },
                     {
                         "Row": "3",
@@ -362,7 +428,7 @@
                     },
                     {
                         "Row": "4",
-                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                        "Type": "RTID(piano@ZombieTypes)"
                     },
                     {
                         "Row": "5",
@@ -370,19 +436,217 @@
                     },
                     {
                         "Row": "1",
-                        "Type": "RTID(chicken_farmer@ZombieTypes)"
-                    },
-                    {
-                        "Row": "2",
-                        "Type": "RTID(chicken_farmer@ZombieTypes)"
-                    },
-                    {
-                        "Row": "4",
-                        "Type": "RTID(chicken_farmer@ZombieTypes)"
+                        "Type": "RTID(west_bull@ZombieTypes)"
                     },
                     {
                         "Row": "5",
-                        "Type": "RTID(chicken_farmer@ZombieTypes)"
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(piano@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(piano@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "DynamicPlantfood": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave11"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "DynamicPlantfood": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave12"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(prospector@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(prospector@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(prospector@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave13"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "DynamicPlantfood": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0
+                ],
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(piano@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(piano@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(prospector@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(west_bull@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(prospector@ZombieTypes)"
                     }
                 ]
             }
