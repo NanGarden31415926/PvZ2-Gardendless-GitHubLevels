@@ -1,0 +1,2737 @@
+{
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "MusicType": "MiniGame_B",
+        "StageModule": "RTID(IceageTutorialStage@LevelModules)",
+        "FirstIntroNarrative": "FrozenStand_INTRO",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ChargeMissileScheduler@CurrentLevel)",
+          "RTID(LevelDeadLine@CurrentLevel)",
+          "RTID(IceageMowers@LevelModules)",
+          "RTID(ModPlants@CurrentLevel)"
+        ],
+        "WrittenBy": "泰拉无名君",
+        "NameMultiLanguage": {
+          "en": "Frozen Stand",
+          "zh": "极寒坚守"
+        },
+        "DescriptionMultiLanguage": {
+          "en": "Frozen Stand",
+          "zh": "极寒坚守"
+        }
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "aliases": [
+        "FrozenStand_INTRO"
+      ],
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SHOUT",
+            "Lines": {
+              "en": "Whoa! It is really — so~ cold here!",
+              "zh": "呜哇！这里真的 —— 好~ 冷！"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "en": "In weather this cold, the plants can hardly stand it either.",
+              "zh": "这么冷的天气，植物们也很难撑得住。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "en": "The plants' attack speed will drop sharply, and sun-producing plants will also need much more time to produce sun.",
+              "zh": "植物们的攻速会大幅降低，生产类植物也要花更多的时间来生产阳光。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "en": "Hang in there — the weather will clear up soon.",
+              "zh": "坚持住，天气很快就会好转的。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PlantExcludeList": [
+          "squash",
+          "cherry_bomb",
+          "lightningreed",
+          "lightningreedbaby",
+          "jalapeno",
+          "chillypepper",
+          "blover",
+          "doomshroom",
+          "peach",
+          "electricblueberry",
+          "grapeshot",
+          "anthurium",
+          "escaperoot",
+          "noctarine",
+          "cranjelly",
+          "buduhboom",
+          "electricpeashooter",
+          "electriccurrant",
+          "icebloom",
+          "lavaguava",
+          "moonbean",
+          "explodeonut",
+          "hotdate",
+          "guacodile",
+          "goldleaf",
+          "primalpotatomine"
+        ],
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "ModPlants"
+      ],
+      "objclass": "PlantModifierProperties",
+      "objdata": {
+        "List": [
+          {
+            "Type": "sunflower",
+            "NewObjdata": {
+              "ProduceInterval": 32
+            }
+          },
+          {
+            "Type": "twinsunflower",
+            "NewObjdata": {
+              "ProduceInterval": 32
+            }
+          },
+          {
+            "Type": "sunshroom",
+            "NewObjdata": {
+              "ProduceInterval": 42
+            }
+          },
+          {
+            "Type": "shinevine",
+            "NewObjdata": {
+              "ProduceInterval": 32
+            }
+          },
+          {
+            "Type": "primalsunflower",
+            "NewObjdata": {
+              "ProduceInterval": 32
+            }
+          },
+          {
+            "Type": "moonflower",
+            "NewObjdata": {
+              "ProduceInterval": 32
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "charge_positive_t"
+      ],
+      "objclass": "ProjectileType",
+      "objdata": {
+        "ProjectileBasedOn": "sky_bolt_positive",
+        "Props": "RTID(charge_positive_p@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "charge_positive_p"
+      ],
+      "objclass": "ProjectileProperties",
+      "objdata": {
+        "Damage": 0,
+        "PositiveCharge": 1,
+        "SpawnedScale": 1,
+        "Size": {
+          "w": 20,
+          "h": 20
+        }
+      }
+    },
+    {
+      "aliases": [
+        "charge_negative_t"
+      ],
+      "objclass": "ProjectileType",
+      "objdata": {
+        "ProjectileBasedOn": "sky_bolt_negative",
+        "Props": "RTID(charge_negative_p@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "charge_negative_p"
+      ],
+      "objclass": "ProjectileProperties",
+      "objdata": {
+        "Damage": 0,
+        "NegativeCharge": 1,
+        "SpawnedScale": 1,
+        "Size": {
+          "w": 20,
+          "h": 20
+        }
+      }
+    },
+    {
+      "aliases": [
+        "ChargePositiveEvent"
+      ],
+      "objclass": "MissileLocateWaveActionProps",
+      "objdata": {
+        "MissileFallCountdown": 0,
+        "WaveStartMessage": "",
+        "ProjectileType": "charge_positive_t",
+        "Locations": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 1,
+            "mY": 0
+          },
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          },
+          {
+            "mX": 6,
+            "mY": 0
+          },
+          {
+            "mX": 7,
+            "mY": 0
+          },
+          {
+            "mX": 8,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 1
+          },
+          {
+            "mX": 1,
+            "mY": 1
+          },
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 1
+          },
+          {
+            "mX": 6,
+            "mY": 1
+          },
+          {
+            "mX": 7,
+            "mY": 1
+          },
+          {
+            "mX": 8,
+            "mY": 1
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 1,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 3,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          },
+          {
+            "mX": 6,
+            "mY": 2
+          },
+          {
+            "mX": 7,
+            "mY": 2
+          },
+          {
+            "mX": 8,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          },
+          {
+            "mX": 1,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 3,
+            "mY": 3
+          },
+          {
+            "mX": 4,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          },
+          {
+            "mX": 6,
+            "mY": 3
+          },
+          {
+            "mX": 7,
+            "mY": 3
+          },
+          {
+            "mX": 8,
+            "mY": 3
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 1,
+            "mY": 4
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 4,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          },
+          {
+            "mX": 6,
+            "mY": 4
+          },
+          {
+            "mX": 7,
+            "mY": 4
+          },
+          {
+            "mX": 8,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ChargeNegativeEvent"
+      ],
+      "objclass": "MissileLocateWaveActionProps",
+      "objdata": {
+        "MissileFallCountdown": 0,
+        "WaveStartMessage": "",
+        "ProjectileType": "charge_negative_t",
+        "Locations": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 1,
+            "mY": 0
+          },
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          },
+          {
+            "mX": 6,
+            "mY": 0
+          },
+          {
+            "mX": 7,
+            "mY": 0
+          },
+          {
+            "mX": 8,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 1
+          },
+          {
+            "mX": 1,
+            "mY": 1
+          },
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 1
+          },
+          {
+            "mX": 6,
+            "mY": 1
+          },
+          {
+            "mX": 7,
+            "mY": 1
+          },
+          {
+            "mX": 8,
+            "mY": 1
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 1,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 3,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          },
+          {
+            "mX": 6,
+            "mY": 2
+          },
+          {
+            "mX": 7,
+            "mY": 2
+          },
+          {
+            "mX": 8,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          },
+          {
+            "mX": 1,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 3,
+            "mY": 3
+          },
+          {
+            "mX": 4,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          },
+          {
+            "mX": 6,
+            "mY": 3
+          },
+          {
+            "mX": 7,
+            "mY": 3
+          },
+          {
+            "mX": 8,
+            "mY": 3
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 1,
+            "mY": 4
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 4,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          },
+          {
+            "mX": 6,
+            "mY": 4
+          },
+          {
+            "mX": 7,
+            "mY": 4
+          },
+          {
+            "mX": 8,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {
+            "PointIncrementPerWave": 80,
+            "StartingPoints": 600,
+            "StartingWave": 12,
+            "ZombiePool": [
+              "RTID(feastivus_gargantuar@ZombieTypes)",
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(iceage_dodo@ZombieTypes)",
+              "RTID(mech_cone@ZombieTypes)",
+              "RTID(beach_octopus@ZombieTypes)",
+              "RTID(dino_bully_veteran@ZombieTypes)",
+              "RTID(tutorial_armor4@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 80,
+            "StartingPoints": 600,
+            "StartingWave": 12,
+            "ZombiePool": [
+              "RTID(feastivus_gargantuar@ZombieTypes)",
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(iceage_dodo@ZombieTypes)",
+              "RTID(mech_cone@ZombieTypes)",
+              "RTID(beach_octopus@ZombieTypes)",
+              "RTID(dino_bully_veteran@ZombieTypes)",
+              "RTID(tutorial_armor4@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 80,
+            "StartingPoints": 600,
+            "StartingWave": 12,
+            "ZombiePool": [
+              "RTID(feastivus_gargantuar@ZombieTypes)",
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(iceage_dodo@ZombieTypes)",
+              "RTID(mech_cone@ZombieTypes)",
+              "RTID(beach_octopus@ZombieTypes)",
+              "RTID(dino_bully_veteran@ZombieTypes)",
+              "RTID(tutorial_armor4@ZombieTypes)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 80,
+            "StartingPoints": 600,
+            "StartingWave": 12,
+            "ZombiePool": [
+              "RTID(feastivus_gargantuar@ZombieTypes)",
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(iceage_dodo@ZombieTypes)",
+              "RTID(mech_cone@ZombieTypes)",
+              "RTID(beach_octopus@ZombieTypes)",
+              "RTID(dino_bully_veteran@ZombieTypes)",
+              "RTID(tutorial_armor4@ZombieTypes)"
+            ]
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave15"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave17"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave18"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave19"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave20"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave21"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave22"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave23"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave24"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave25"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave26"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave27"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave28"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave29"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave30"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave31"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave32"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave33"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave34"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave35"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 50,
+        "WaveCount": 35,
+        "WaveSpendingPointIncrement": 50,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave17@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave18@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave19@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave20@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave21@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave22@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave23@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave24@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave25@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave26@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave27@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave28@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave29@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave30@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave31@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave32@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave33@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave34@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave35@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(BeatTheLevel@CurrentLevel)",
+            "RTID(LevelDeadLine@CurrentLevel)",
+            "RTID(BTL@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_COWBOY_FINALE]",
+        "DescriptiveName": "[STARCHALLENGE_COWBOY_FINALE_NAME]"
+      }
+    },
+    {
+      "aliases": [
+        "BTL"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "DescriptionsMultilanguage": [
+          {
+            "en": "Survive 450 seconds to beat the level!",
+            "zh": "存活 450 秒以通过关卡！"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LevelDeadLine"
+      ],
+      "objclass": "LevelDeadLineProps",
+      "objdata": {
+        "SuppressObjectiveTip": true,
+        "Countdown": 450,
+        "Events": [
+          "RTID(Win@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Win"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "RewardWhenEnded": true,
+        "SuppressRewardState": false,
+        "Events": [
+          "RTID(ThereIsNoEvent@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ChargeMissileScheduler"
+      ],
+      "objclass": "LevelSchedulerProps",
+      "objdata": {
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "RewardWhenEnded": false,
+        "SuppressRewardState": false,
+        "Events": [
+          "RTID(PositiveCycle@CurrentLevel)",
+          "RTID(NegativeCycle@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "PositiveCycle"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Repeat": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Events": [
+          "RTID(ChargePositiveEvent@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NegativeCycle"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "TimeBeforeFirst": {
+          "Min": 0,
+          "Max": 0
+        },
+        "TimeBetween": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Repeat": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Events": [
+          "RTID(ChargeNegativeEvent@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(explorer@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "2"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(explorer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "2"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_1block@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(feastivus@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ]
+}

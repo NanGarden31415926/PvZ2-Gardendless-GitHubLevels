@@ -1,0 +1,419 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "NameMultiLanguage": {
+                    "en": "Christmas Day <LEVELNUMBER>",
+                    "zh": "圣诞节 - 第 <LEVELNUMBER> 幕"
+                },
+                "DescriptionMultiLanguage": {
+                    "en": "Merry Christmas!",
+                    "zh": "圣诞快乐！"
+                },
+                "FirstIntroNarrative": "TX_1_INTRO",
+                "LevelNumber": 10,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(IceageZombossIntro@LevelModules)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(ZombossBattle@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)"
+                ],
+                "NormalPresentTable": "egypt_normal_01",
+                "ShinyPresentTable": "egypt_shiny_01",
+                "StageModule": "RTID(FeastivusNightStage@LevelModules)",
+                "VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 2,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 3,
+                        "MaxPackets": 4
+                    },
+                    {
+                        "Delay": 5,
+                        "MaxPackets": 6
+                    },
+                    {
+                        "Delay": 8,
+                        "MaxPackets": 9
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "MaxCount": 1,
+                        "MinCount": 1,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "powerlily",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 7,
+                        "MinCount": 7,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "starfruit",
+                        "Weight": 20
+                    },
+                    {
+                        "MaxCount": 6,
+                        "MinCount": 6,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "pyrevine",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 3,
+                        "MinCount": 3,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "celerystalker",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MinCount": 5,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "melonpult",
+                        "Weight": 20
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MinCount": 5,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "firepeashooter",
+                        "Weight": 20
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MinCount": 5,
+                        "MinWeightFactor": 1,
+                        "MaxWeightFactor": 0,
+                        "PlantType": "peanut",
+                        "Weight": 20
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 4,
+                        "Speed": 180
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattle"
+            ],
+            "objclass": "ZombossBattleModuleProperties",
+            "objdata": {
+                "ReservedColumnCount": 3,
+                "ZombossDeathColumn": 5,
+                "ZombossDeathRow": 3,
+                "ZombossMechType": "1zombossmech_iceage2",
+                "ZombossSpawnGridPosition": {
+                    "mX": 6,
+                    "mY": 3
+                }
+            }
+        },
+        {
+            "aliases": [
+                "1zombossmech_iceage2"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(1zombossmech_iceage2@CurrentLevel)",
+                "ZombieBasedOn": "zombossmech_iceage2"
+            }
+        },
+        {
+            "aliases": [
+                "1zombossmech_iceage2"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "MissileType": "zomboss_missile_iceage",
+                "CannotBeEnlightenedBySolarSage": true,
+                "ImmuneToSweetPotato": true,
+                "ImmuneToShrinkingViolet": true,
+                "ZombieSort": "Zomboss",
+                "CannotBeGrabbedByPtero": true,
+                "CannotBeDetectedByPowerToss": true,
+                "CannotBeDraggedByTangleKelp": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeDetectedBySapfling": true,
+                "CannotBeSwallowedByChomper": true,
+                "ChiliStunDurationMult": 0,
+                "CannotCarryPlantfoodsInWaves": true,
+                "LivesInDeepWater": true,
+                "FoeEatDamageReflectPct": 0.5,
+                "WalkSPS": 0.185,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "ImmuneToGarlic": true,
+                "WavePointCost": 100,
+                "Weight": 0,
+                "HitRect": "RTID(IceageZombossMechHitRect@RectangleProps)",
+                "AttackRect": "RTID(IceageZombossMechAttackRect@RectangleProps)",
+                "ZombossMechLevel": 1,
+                "ZombossStages": [
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "plantfoodchance": 1,
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 30,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "plantfoodchance": 1,
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 30,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "plantfoodchance": 1,
+                                    "zombieList": [
+                                        "iceage_imp"
+                                    ],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 40,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.35,
+                        "ChilledDurationFromFrozen": 10,
+                        "DamageIndexFull": 0,
+                        "DamageIndexHalf": 2,
+                        "HitPoints": 8000,
+                        "MaxIdleTime": 2.5,
+                        "MinIdleTime": 0.5,
+                        "StunDamageScale": 1.5,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 2.5
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "plantfoodchance": 1,
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 45,
+                                "repeatMax": 4,
+                                "repeatMin": 3
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "plantfoodchance": 1,
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 50,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "plantfoodchance": 1,
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 5,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.7,
+                        "ChilledDurationFromFrozen": 10,
+                        "DamageIndexFull": 0,
+                        "DamageIndexHalf": 2,
+                        "HitPoints": 14000,
+                        "MaxIdleTime": 1.0,
+                        "MinIdleTime": 0.2,
+                        "StunDamageScale": 1.5,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 2.5
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "plantfoodchance": 1,
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 30,
+                                "repeatMax": 5,
+                                "repeatMin": 5
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "plantfoodchance": 1,
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 70,
+                                "repeatMax": 5,
+                                "repeatMin": 5
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "plantfoodchance": 1,
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 0,
+                                "repeatMax": 2,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 2.7,
+                        "ChilledDurationFromFrozen": 10,
+                        "DamageIndexFull": 5,
+                        "DamageIndexHalf": 6,
+                        "HitPoints": 20000,
+                        "MaxIdleTime": 1.5,
+                        "MinIdleTime": 0.5,
+                        "StunDamageScale": 1.5,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 1.5
+                    }
+                ],
+                "GlacierToughness": 3000,
+                "GlacierBlockZombieList": [
+                    [],
+                    [
+                        "feastivus",
+                        "feastivus_armor1",
+                        "feastivus_imp"
+                    ],
+                    [
+                        "feastivus_armor2",
+                        "feastivus_armor1"
+                    ],
+                    [
+                        "feastivus_armor1",
+                        "feastivus_armor2",
+                        "feastivus_poncho",
+                        "feastivus_camel_threehump"
+                    ],
+                    [
+                        "feastivus_armor2",
+                        "feastivus_poncho",
+                        "feastivus_gargantuar",
+                        "feastivus_camel_threehump"
+                    ],
+                    [
+                        "feastivus_armor4",
+                        "feastivus_piano",
+                        "feastivus_gargantuar",
+                        "feastivus_camel_threehump"
+                    ],
+                    [
+                        "feastivus_armor4",
+                        "feastivus_piano",
+                        "feastivus_gargantuar",
+                        "feastivus_poncho_plate"
+                    ],
+                    [
+                        "feastivus_armor4",
+                        "feastivus_piano",
+                        "feastivus_gargantuar",
+                        "feastivus_poncho_plate"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor4"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(feastivus_armor4@CurrentLevel)",
+                "ZombieBasedOn": "feastivus"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "feastivus_armor4"
+            ],
+            "objdata": {
+                "StartingArmors": [
+                    "modern_armor4"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "Waves": []
+            }
+        }
+    ],
+    "version": 1
+}

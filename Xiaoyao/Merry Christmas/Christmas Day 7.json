@@ -1,0 +1,708 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "NameMultiLanguage": {
+                    "en": "Christmas Day <LEVELNUMBER>",
+                    "zh": "圣诞节 - 第 <LEVELNUMBER> 幕"
+                },
+                "DescriptionMultiLanguage": {
+                    "en": "Merry Christmas!",
+                    "zh": "圣诞快乐！"
+                },
+                "FirstIntroNarrative": "TX_1_INTRO",
+                "LevelNumber": 7,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ModPlants@CurrentLevel)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)"
+                ],
+                "NormalPresentTable": "egypt_normal_01",
+                "ShinyPresentTable": "egypt_shiny_01",
+                "StageModule": "RTID(FeastivusNightStage@LevelModules)",
+                "VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "UnlockAll": true,
+                "PlantIncludeList": [
+                    "peashooter",
+                    "sunflower",
+                    "potatomine",
+                    "wallnut"
+                ],
+                "OverrideSeedSlotsCount": 4,
+                "SelectionMethod": "chooser"
+            }
+        },
+        {
+            "aliases": [
+                "ModPlants"
+            ],
+            "objclass": "PlantModifierProperties",
+            "objdata": {
+                "HidePlantfood": true,
+                "SuppressParticle": true,
+                "List": [
+                    {
+                        "Type": "sunflower",
+                        "NewObjdata": {
+                            "EvolutionRecipes": [
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "sunflower",
+                                    "TargetPlantType": "twinsunflower"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "peashooter",
+                                    "TargetPlantType": "sunbean"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "potatomine",
+                                    "TargetPlantType": "solarsage"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "wallnut",
+                                    "TargetPlantType": "shinevine"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "Type": "peashooter",
+                        "NewObjdata": {
+                            "EvolutionRecipes": [
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "peashooter",
+                                    "TargetPlantType": "repeater"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "sunflower",
+                                    "TargetPlantType": "sunbean"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "wallnut",
+                                    "TargetPlantType": "peanut"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "potatomine",
+                                    "TargetPlantType": "firegourd"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "Type": "repeater",
+                        "NewObjdata": {
+                            "EvolutionRecipes": [
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "peashooter",
+                                    "TargetPlantType": "threepeater"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "Type": "threepeater",
+                        "NewObjdata": {
+                            "EvolutionRecipes": [
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "peashooter",
+                                    "TargetPlantType": "gatling1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "Type": "wallnut",
+                        "NewObjdata": {
+                            "EvolutionRecipes": [
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "wallnut",
+                                    "TargetPlantType": "tool_projectile_bowling_wallnut"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "peashooter",
+                                    "TargetPlantType": "peanut"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "sunflower",
+                                    "TargetPlantType": "shinevine"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "potatomine",
+                                    "TargetPlantType": "explodeonut"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "Type": "potatomine",
+                        "NewObjdata": {
+                            "EvolutionRecipes": [
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "potatomine",
+                                    "TargetPlantType": "primalpotatomine"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "sunflower",
+                                    "TargetPlantType": "solarsage"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "peashooter",
+                                    "TargetPlantType": "firegourd"
+                                },
+                                {
+                                    "Name": "mix",
+                                    "OtherPlantType": "wallnut",
+                                    "TargetPlantType": "explodeonut"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "gatling1"
+            ],
+            "objclass": "PlantType",
+            "objdata": {
+                "PlantBasedOn": "gatling",
+                "Properties": "RTID(gatling1@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "gatling1"
+            ],
+            "objclass": "PlantProperties",
+            "objdata": {
+                "ShootInterval": 1.25,
+                "ShootIntervalAdditional": 0.15,
+                "PeaType": "pea",
+                "PeaTypePlantfood": "pea",
+                "PeaTypesPlantfood": [
+                    "pea"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "feastivus"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(feastivus@CurrentLevel)",
+                "ZombieBasedOn": "feastivus"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "ZombieSort": "Normal",
+                "WalkSPS": 0.185,
+                "Toughness": 890,
+                "EatDPS": 200,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor1"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(feastivus_armor1@CurrentLevel)",
+                "ZombieBasedOn": "feastivus_armor1"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor1"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "ZombieSort": "Normal",
+                "StartingArmors": [
+                    "feastivus4_armor1"
+                ],
+                "WalkSPS": 0.185,
+                "Toughness": 890,
+                "EatDPS": 200,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor2"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(feastivus_armor2@CurrentLevel)",
+                "ZombieBasedOn": "feastivus_armor2"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor2"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "ZombieSort": "Normal",
+                "StartingArmors": [
+                    "feastivus4_armor2"
+                ],
+                "WalkSPS": 0.185,
+                "Toughness": 890,
+                "EatDPS": 200,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "HitRect": "RTID(CommonHitRect@RectangleProps)",
+                "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus4_armor1"
+            ],
+            "objclass": "ArmorType",
+            "objdata": {
+                "Properties": "RTID(feastivus4_armor1@CurrentLevel)",
+                "ArmorBasedOn": "feastivus_armor1"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus4_armor1"
+            ],
+            "objclass": "ArmorProperties",
+            "objdata": {
+                "isMetal": false,
+                "isIce": false,
+                "Toughness": 2200,
+                "BowlingLevel": 4
+            }
+        },
+        {
+            "aliases": [
+                "feastivus4_armor2"
+            ],
+            "objclass": "ArmorType",
+            "objdata": {
+                "Properties": "RTID(feastivus4_armor2@CurrentLevel)",
+                "ArmorBasedOn": "feastivus_armor2"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus4_armor2"
+            ],
+            "objclass": "ArmorProperties",
+            "objdata": {
+                "isMetal": false,
+                "isIce": false,
+                "Toughness": 3200,
+                "BowlingLevel": 4
+            }
+        },
+        {
+            "objclass": "NarrativeProperties",
+            "aliases": [
+                "TX_1_INTRO"
+            ],
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "将不同植物进行叠种可以发挥原先所不具有的能力...",
+                            "zh": "将不同植物进行叠种可以发挥原先所不具有的能力..."
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "比如坚果和豌豆，会培育出花生...",
+                            "zh": "比如坚果和豌豆，会培育出花生..."
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "同时，关卡中会出现 4 阶僵尸...",
+                            "zh": "同时，关卡中会出现 4 阶僵尸..."
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [
+                    {
+                        "PointIncrementPerWave": -40,
+                        "StartingPoints": -100,
+                        "StartingWave": 3,
+                        "ZombiePool": [
+                            "RTID(feastivus@CurrentLevel)",
+                            "RTID(feastivus_armor1@CurrentLevel)",
+                            "RTID(feastivus_armor2@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": -25,
+                        "StartingPoints": -100,
+                        "StartingWave": 4,
+                        "ZombiePool": [
+                            "RTID(feastivus@CurrentLevel)",
+                            "RTID(feastivus_armor1@CurrentLevel)",
+                            "RTID(feastivus_armor2@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": -10,
+                        "StartingPoints": -100,
+                        "StartingWave": 5,
+                        "ZombiePool": [
+                            "RTID(feastivus@CurrentLevel)",
+                            "RTID(feastivus_armor1@CurrentLevel)",
+                            "RTID(feastivus_armor2@CurrentLevel)"
+                        ]
+                    },
+                    {},
+                    {
+                        "PointIncrementPerWave": 20,
+                        "StartingPoints": 100,
+                        "StartingWave": 5,
+                        "ZombiePool": [
+                            "RTID(feastivus@CurrentLevel)",
+                            "RTID(feastivus_armor1@CurrentLevel)",
+                            "RTID(feastivus_armor2@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": 40,
+                        "StartingPoints": 200,
+                        "StartingWave": 4,
+                        "ZombiePool": [
+                            "RTID(feastivus_armor1@CurrentLevel)",
+                            "RTID(feastivus_armor2@CurrentLevel)"
+                        ]
+                    },
+                    {
+                        "PointIncrementPerWave": 40,
+                        "StartingPoints": 200,
+                        "StartingWave": 5,
+                        "ZombiePool": [
+                            "RTID(feastivus_armor1@CurrentLevel)",
+                            "RTID(feastivus_armor2@CurrentLevel)"
+                        ]
+                    }
+                ],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "FlagWaveInterval": 5,
+                "WaveCount": 10,
+                "WaveSpendingPointIncrement": 100,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)",
+                        "RTID(Wave5PortalsEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)",
+                        "RTID(Wave8PortalsEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)",
+                        "RTID(Wave10PortalsEvent0@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    
+                    {
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    
+                    
+                   
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "4",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Row": "4",
+                        "Type": "RTID(feastivus_armor2@CurrentLevel)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus_armor2@CurrentLevel)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Row": "5",
+                        "Type": "RTID(feastivus_armor2@CurrentLevel)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(feastivus_armor2@CurrentLevel)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "5",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(feastivus_armor2@CurrentLevel)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(feastivus@CurrentLevel)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(feastivus_armor2@CurrentLevel)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(feastivus_armor1@CurrentLevel)"
+                    }
+                ]
+            }
+        }
+    ]
+}

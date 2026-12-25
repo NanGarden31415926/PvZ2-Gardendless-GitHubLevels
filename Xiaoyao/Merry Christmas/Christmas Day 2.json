@@ -1,0 +1,614 @@
+{
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "NameMultiLanguage": {
+          "en": "Christmas Day <LEVELNUMBER>",
+          "zh": "圣诞节 - 第 <LEVELNUMBER> 幕"
+        },
+        "DescriptionMultiLanguage": {
+          "en": "Merry Christmas!",
+          "zh": "圣诞快乐！"
+        },
+        "LevelNumber": 2,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(Gravestones@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)"
+        ],
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(FeastivusStage@LevelModules)",
+        "VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "GravestoneCount": 10,
+        "SpawnColumnEnd": 5,
+        "SpawnColumnStart": 3
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "Condition": "icecubed",
+            "GridX": 3,
+            "GridY": 0,
+            "TypeName": "firepeashooter"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "goldbloom"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 4,
+            "GridY": 2,
+            "TypeName": "firepeashooter"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "goldbloom"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 3,
+            "GridY": 4,
+            "TypeName": "firepeashooter"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "UnlockAll": true,
+        "PlantIncludeList": [
+          "sunshroom",
+          "chardguard",
+          "citron",
+          "akee",
+          "snapdragon",
+          "snowpea",
+          "bloomerang",
+          "primalpotatomine",
+          "phatbeet",
+          "repeater",
+          "kernelpult",
+          "peapod",
+          "twinsunflower",
+          "lilypad",
+          "stallia",
+          "plantern",
+          "hypnoshroom",
+          "starfruit",
+          "sapfling",
+          "shrinkingviolet"
+        ],
+        "OverrideSeedSlotsCount": 6,
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "birthday_troglobite"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "Properties": "RTID(iceage_troglobite@CurrentLevel)",
+        "ZombieBasedOn": "birthday_troglobite"
+      }
+    },
+    {
+      "aliases": [
+        "iceage_troglobite"
+      ],
+      "objclass": "ZombieProperties",
+      "objdata": {
+        "ChillInsteadOfFreeze": true,
+        "ImpTypes": [
+          "feastivus_armor1",
+          "feastivus_armor2"
+        ],
+        "NumberOfIceblocksToSpawnWith": 3,
+        "WalkSPS": 0.225,
+        "EatDPS": 100,
+        "Toughness": 670,
+        "WavePointCost": 600,
+        "Weight": 3500,
+        "HitRect": "RTID(BullyHitRect@RectangleProps)",
+        "AttackRect": "RTID(BullyAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "LevelJamList": [
+          "jam_rap",
+          "jam_8bit",
+          "jam_metal",
+          "jam_punk",
+          "jam_pop"
+        ],
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {},
+          {
+            "PointIncrementPerWave": 100,
+            "StartingPoints": 200,
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(birthday_troglobite@CurrentLevel)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 100,
+            "StartingPoints": 300,
+            "StartingWave": 4,
+            "ZombiePool": [
+              "RTID(birthday_troglobite@CurrentLevel)"
+            ]
+          },
+          {
+            "PointIncrementPerWave": 100,
+            "StartingPoints": 400,
+            "StartingWave": 3,
+            "ZombiePool": [
+              "RTID(birthday_troglobite@CurrentLevel)"
+            ]
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 4,
+        "WaveCount": 12,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 1,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 3,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 1,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 1,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 1,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 1,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 1,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 1,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 1,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 3,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": 1,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(birthday_troglobite@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 1,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(birthday_troglobite@CurrentLevel)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 2,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 3,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_piano@ZombieTypes)"
+          },
+          {
+            "Row": 4,
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(feastivus_armor1@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(feastivus_armor2@ZombieTypes)"
+          },
+          {
+            "Row": 5,
+            "Type": "RTID(feastivus_swashbuckler@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "#comment": "Cowboy",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[PLAYERS_TRIP_TO_WEST]",
+        "LevelNumber": 3,
+        "FirstIntroNarrative": "Full Invasion",
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(CowboyRails@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(ProtectThePlant@CurrentLevel)",
+          "RTID(Single@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)"
+        ],
+        "Name": "Full Invasion",
+        "NameMultiLanguage": {
+          "en": "Full Invasion - Level <LEVELNUMBER>",
+          "zh": "总动员 - 第 <LEVELNUMBER> 关"
+        },
+        "WrittenBy": "累",
+        "MusicType": "MiniGame_B",
+        "StageModule": "RTID(WestStage@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "Full Invasion"
+      ],
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "Mine carts always bring back bad memories.",
+              "zh": "矿车总是给人带来不好的回忆。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "User Dave, watch out for zombie chickens.",
+              "zh": "用户戴夫，小心僵尸鸡出没。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "Stickybomb Rice's sticky bombs can stop a Chicken Wrangler Zombie from releasing its flock.",
+              "zh": "糯米投弹手的粘性炸弹可以阻止牧鸡僵尸释放鸡群。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "But if the blast reaches other wranglers, they'll release their flocks.",
+              "zh": "但要是爆炸波及到其他牧鸡，它们就会释放鸡群。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "So do keep an eye on where the zombies happen to be standing.",
+              "zh": "所以，请多留意僵尸站的位置。"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "Oh, and one more thing. Normally those mechanical bulls are completely immune to the charms of Sweet Potato and Hot Date, but the data shows they're very hungry today.",
+              "zh": "对了，还有一件事。通常情况下，那些机械牛对甜薯和热辣海枣的魅力是完全免疫的，但数据显现今天它们非常饥饿。"
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "TIRED",
+            "Lines": {
+              "en": "Looks like even machines can't resist an empty stomach.",
+              "zh": "看来就算是机器，也扛不住肚子饿。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CowboyRails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "Railcarts": [
+          {
+            "Column": 0,
+            "Row": 2
+          },
+          {
+            "Column": 4,
+            "Row": 2
+          },
+          {
+            "Column": 6,
+            "Row": 1
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 0,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 2,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 4,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 6,
+            "RowEnd": 4,
+            "RowStart": 0
+          },
+          {
+            "Column": 8,
+            "RowEnd": 4,
+            "RowStart": 0
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "bamboobusket"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 3,
+        "Plants": [
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "PlantType": "stickybombrice"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "PlantType": "hotdate"
+          },
+          {
+            "GridX": 4,
+            "GridY": 2,
+            "PlantType": "hotdate"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [
+          {
+            "Level": -1,
+            "PlantType": "moonbean"
+          },
+          {
+            "Level": -1,
+            "PlantType": "stallia"
+          }
+        ],
+        "SelectionMethod": "preset"
+      }
+    },
+    {
+      "aliases": [
+        "attractable_bull"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "Properties": "RTID(attractable_bull_prop@CurrentLevel)",
+        "ZombieBasedOn": "west_bull"
+      }
+    },
+    {
+      "aliases": [
+        "attractable_bull_prop"
+      ],
+      "objclass": "ZombieProperties",
+      "objdata": {
+        "ImmuneToSweetPotato": false
+      }
+    },
+    {
+      "aliases": [
+        "attractable_bull_veteran"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "Properties": "RTID(attractable_bull_veteran_prop@CurrentLevel)",
+        "ZombieBasedOn": "west_bull_veteran"
+      }
+    },
+    {
+      "aliases": [
+        "FixedFlagEvent1"
+      ],
+      "objclass": "RandomEventsProps",
+      "objdata": {
+        "EventCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(FixedFlagSpawn1@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FixedFlagSpawn1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(cowboy_flag@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FixedFlagEvent2"
+      ],
+      "objclass": "RandomEventsProps",
+      "objdata": {
+        "EventCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(FixedFlagSpawn2@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FixedFlagSpawn2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(cowboy_flag_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FixedFlagEvent3"
+      ],
+      "objclass": "RandomEventsProps",
+      "objdata": {
+        "EventCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(FixedFlagSpawn3@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FixedFlagSpawn3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(cowboy_flag_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "attractable_bull_veteran_prop"
+      ],
+      "objclass": "ZombieProperties",
+      "objdata": {
+        "ImmuneToSweetPotato": false
+      }
+    },
+    {
+      "aliases": [
+        "LateZombieEvent1"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "TimeBeforeFirst": {
+          "Min": 2.5,
+          "Max": 2.5
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(LateZombieEvent1Prop@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LateZombieSpawn1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(prospector@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LateZombieEvent1Prop"
+      ],
+      "objclass": "RandomEventsProps",
+      "objdata": {
+        "EventCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(LateZombieSpawn1@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LateZombieEvent2"
+      ],
+      "objclass": "WaveSchedulerProps",
+      "objdata": {
+        "TimeBeforeFirst": {
+          "Min": 6,
+          "Max": 6
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Repeat": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(LateZombieEvent2Prop@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LateZombieSpawn2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(cowboy@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LateZombieEvent2Prop"
+      ],
+      "objclass": "RandomEventsProps",
+      "objdata": {
+        "EventCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Events": [
+          "RTID(LateZombieSpawn2@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 3,
+        "SuppressFlagZombie": true,
+        "FlagWaveVeteranOverrideTypes": [
+          0,
+          1,
+          1
+        ],
+        "WaveCount": 9,
+        "WaveSpendingPointIncrement": 300,
+        "WaveSpendingPoints": 500,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(FixedFlagEvent1@CurrentLevel)",
+            "RTID(LateZombieEvent1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(LateZombieEvent2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(FixedFlagEvent2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(FixedFlagEvent3@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(cowboy_armor2@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(prospector@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(prospector@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(cowboy_armor4@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(cowboy_armor2@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(attractable_bull_veteran@CurrentLevel)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(piano@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(poncho_plate@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(attractable_bull@CurrentLevel)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(attractable_bull@CurrentLevel)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(chicken_farmer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}

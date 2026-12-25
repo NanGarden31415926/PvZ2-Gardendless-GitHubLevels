@@ -1,0 +1,656 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+                "Description": "[PLAYERS_TRIP_TO_LOD]",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(ZombossIntro@LevelModules)",
+                    "RTID(ZombossBattle@CurrentLevel)",
+                    "RTID(SkyMiniGame@CurrentLevel)",
+                    "RTID(AutoCollect@LevelModules)",
+					"RTID(AirRaidZombieWinCondition@LevelModules)"
+				],
+				"Name": "[LOD_LEVEL_NAME]",
+				"WrittenBy": "屑豌豆",
+				"StageModule": "RTID(SkyShiplessNightStage@LevelModules)",
+				"IsLevelOfTheDay": true,
+				"VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattle"
+            ],
+            "objclass": "ZombossBattleModuleProperties",
+            "objdata": {
+                "ReservedColumnCount": 3,
+                "ZombossDeathColumn": 5,
+                "ZombossDeathRow": 3,
+                "ZombossMechType": "zombossmech_sky",
+                "ZombossSpawnGridPosition": {
+                  "mX": 6,
+                  "mY": 3
+                }
+			}
+		},
+		{
+			"aliases": [
+				"gatling"
+			],
+			"objclass": "PlantType",
+			"objdata": {
+				"PlantBasedOn": "gatling",
+				"Properties": "RTID(gatling@CurrentLevel)"
+            }
+		},
+		{
+			"aliases": [
+				"gatling"
+			],
+			"objclass": "PlantProperties",
+			"objdata": {
+				"ShootInterval": 0.4,
+				"Toughness": 1000,
+				"PeaType": "pea",
+				"PeaTypePlantfood": "pea",
+				"PeaTypesPlantfood": [
+					"pea"
+				],
+				"PlantfoodPeaCount": 40,
+				"ShootIntervalAdditional": 0,
+				"SpawnedScale": 0.8,
+				"SpawnedWithGuns": true,
+				"AlwaysShoots": true
+            }
+        },
+        {
+            "aliases": [
+                "SkyMiniGame"
+            ],
+            "objclass": "SkyMiniGameProperties",
+            "objdata": {
+                "Name": {
+                    "en": "Pea Team",
+                    "zh": "豌豆小队"
+                    },
+                "TargetPoint": 0,
+                "Teams": [
+                    {
+                    "Difficulty": 0,
+                    "Members": [
+                        {
+                            "Type": "gatling"
+                        }
+                    ]
+                }
+            ]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			    "WaveManagerProps": "RTID(WaveManager@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManager"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 4,
+				"WaveCount": 12,
+				"ZombieCountdownFirstWaveSecs": 99999999999,
+				"Waves": []
+			}
+		},
+		{
+			"aliases": [
+				"sky"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky@CurrentLevel)",
+				"ZombieBasedOn": "sky"
+			}
+		},
+		{
+			"aliases": [
+				"sky_armor1"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky_armor1@CurrentLevel)",
+				"ZombieBasedOn": "sky_armor1"
+			}
+		},
+		{
+			"aliases": [
+				"sky_armor2"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky_armor2@CurrentLevel)",
+				"ZombieBasedOn": "sky_armor2"
+			}
+		},
+		{
+			"aliases": [
+				"sky_armor3"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky_armor3@CurrentLevel)",
+				"ZombieBasedOn": "sky"
+			}
+		},
+		{
+			"aliases": [
+				"sky_gargantuar"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky_gargantuar@CurrentLevel)",
+				"ZombieBasedOn": "sky_gargantuar"
+			}
+		},
+		{
+			"aliases": [
+				"zombossmech_sky"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(zombossmech_sky@CurrentLevel)",
+				"ZombieBasedOn": "zombossmech_sky"
+			}
+        },
+        {
+            "aliases": [
+                "sky"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "WalkSPS": 0.27,
+                "SpawnedScale": 0.8,
+                "EatDPS": 100,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "AlwaysShoots": true,
+                "ProjectileType": "airraid_0",
+                "ProjectileCountPerShot": 1,
+                "ProjectileAngle": 0,
+                "ShootsTowardsAirRaidPlant": false,
+                "ProjectileSpeed": {
+                  "Min": 6,
+                  "Max": 6
+                },
+                "TimeBeforeFirst": {
+                  "Min": 0,
+                  "Max": 0
+                },
+                "TimeBetween": {
+                  "Min": 4,
+                  "Max": 6
+                }
+            }
+        },
+        {
+            "aliases": [
+                "sky_armor1"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "WalkSPS": 0.27,
+                "SpawnedScale": 0.8,
+                "EatDPS": 100,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "AlwaysShoots": true,
+                "ProjectileType": "airraid_2",
+                "ProjectileCountPerShot": 1,
+                "ProjectileAngle": 0,
+                "ShootsTowardsAirRaidPlant": true,
+                "ProjectileSpeed": {
+                  "Min": 5,
+                  "Max": 5
+                },
+                "TimeBeforeFirst": {
+                  "Min": 0,
+                  "Max": 0
+                },
+                "TimeBetween": {
+                  "Min": 4,
+                  "Max": 6
+                }
+            }
+        },
+        {
+            "aliases": [
+                "sky_armor2"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "WalkSPS": 0.27,
+                "SpawnedScale": 0.8,
+                "EatDPS": 100,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "AlwaysShoots": true,
+                "ProjectileType": "airraid_1",
+                "ProjectileCountPerShot": 5,
+                "ProjectileAngle": 30,
+                "ShootsTowardsAirRaidPlant": false,
+                "ProjectileSpeed": {
+                  "Min": 6,
+                  "Max": 6
+                },
+                "TimeBeforeFirst": {
+                  "Min": 0,
+                  "Max": 0
+                },
+                "TimeBetween": {
+                  "Min": 6,
+                  "Max": 8
+                }
+            }
+        },
+        {
+            "aliases": [
+                "sky_armor3"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "WalkSPS": 0.27,
+                "SpawnedScale": 0.8,
+                "EatDPS": 100,
+                "WavePointCost": 100,
+                "Weight": 1000,
+                "StartingArmors": [
+                    "sky_armor3"
+                ],
+                "AlwaysShoots": true,
+                "ProjectileType": "star",
+                "ProjectileCountPerShot": 12,
+                "ProjectileAngle": 360,
+                "ShootsTowardsAirRaidPlant": false,
+                "ProjectileSpeed": {
+                  "Min": 6,
+                  "Max": 6
+                },
+                "TimeBeforeFirst": {
+                  "Min": 0,
+                  "Max": 0
+                },
+                "TimeBetween": {
+                  "Min": 6,
+                  "Max": 9
+                }
+            }
+		},
+		{
+			"aliases": [
+				"star"
+			],
+			"objclass": "ProjectileType",
+			"objdata": {
+				"MintBoostedType": "star2",
+				"ProjectileBasedOn": "shootingstar2",
+				"Props": "RTID(star@CurrentLevel)"
+            }
+		},
+		{
+			"aliases": [
+				"star"
+			],
+			"objclass": "ProjectileProperties",
+			"objdata": {
+				"Damage": 20,
+				"Size": {
+					"w": 16,
+					"h": 16
+				}
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_sky"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "BatteryType": "sky_battery",
+                "SpawnedScale": 0.8,
+                "BatteryLowerType": "sky_battery_lower",
+                "ThunderStormType": "sky_zomboss_storm",
+                "BulletType": "sky_battleplane_bullet",
+                "StompDamageToZombies": 1500,
+                "SmashDistance": 1,
+                "CannotBeEnlightenedBySolarSage": true,
+                "ImmuneToSweetPotato": true,
+                "ImmuneToShrinkingViolet": true,
+                "IgnoredBySnapPea": true,
+                "ZombieSort": "Zomboss",
+                "CannotBeGrabbedByPtero": true,
+                "CannotBeDetectedByPowerToss": true,
+                "CannotBeDraggedByTangleKelp": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeDetectedBySapfling": true,
+                "CannotBeSwallowedByChomper": true,
+                "ChiliStunDurationMult": 0,
+                "CannotCarryPlantfoodsInWaves": true,
+                "FoeEatDamageReflectPct": 0.5,
+                "LivesInDeepWater": true,
+                "WalkSPS": 0.185,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "ImmuneToGarlic": true,
+                "WavePointCost": 100,
+                "Weight": 0,
+                "IdleColumn": 6,
+                "HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+                "AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+                "ZombossMechLevel": 0,
+                "ZombossStages": [
+                  {
+                    "Actions": [
+                      {
+                        "actionName": "walk",
+                        "summonProps": {
+                          "zombieList": [],
+                          "pointMin": 1000,
+                          "pointMax": 2000
+                        },
+                        "weight": 2,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky"
+                          ],
+                          "pointMin": 300,
+                          "pointMax": 400
+                        },
+                        "weight": 9,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor1"
+                          ],
+                          "pointMin": 200,
+                          "pointMax": 300
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor2"
+                          ],
+                          "pointMin": 100,
+                          "pointMax": 200
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      }
+                    ],
+                    "AnimRateModifier": 1,
+                    "ChilledDurationFromFrozen": 10,
+                    "DamageIndexFull": 6,
+                    "DamageIndexHalf": 6,
+                    "HitPoints": 10000,
+                    "MaxIdleTime": 3,
+                    "MinIdleTime": 2,
+                    "StunDamageScale": 1.5,
+                    "StunStaggerBackMovement": 1,
+                    "StunStaggerBackTime": 0.4,
+                    "StunTime": 3,
+                    "ShipRushProjectileCount": 160
+                  },
+                  {
+                "Actions": [
+                  {
+                    "actionName": "walk",
+                    "summonProps": {
+                      "zombieList": [],
+                      "pointMin": 1000,
+                      "pointMax": 2000
+                    },
+                    "weight": 2,
+                    "repeatMax": 2,
+                    "repeatMin": 1
+                  },
+                  {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky"
+                          ],
+                          "pointMin": 400,
+                          "pointMax": 500
+                        },
+                        "weight": 9,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor1"
+                          ],
+                          "pointMin": 300,
+                          "pointMax": 300
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor2"
+                          ],
+                          "pointMin": 200,
+                          "pointMax": 300
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor3"
+                          ],
+                          "pointMin": 100,
+                          "pointMax": 200
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                  {
+                    "actionName": "shoot",
+                    "summonProps": {
+                      "zombieList": [],
+                      "pointMin": 1000,
+                      "pointMax": 2000
+                    },
+                    "weight": 3,
+                    "repeatMax": 1,
+                    "repeatMin": 1
+                  }
+                ],
+                "TurnsIntoShipInThisStage": true,
+                "AnimRateModifier": 1,
+                "ChilledDurationFromFrozen": 10,
+                "DamageIndexFull": 6,
+                "DamageIndexHalf": 6,
+                "HitPoints": 15000,
+                "MaxIdleTime": 3,
+                "MinIdleTime": 2,
+                "StunDamageScale": 1.5,
+                "StunStaggerBackMovement": 1,
+                "StunStaggerBackTime": 0.4,
+                "StunTime": 3,
+                "ShipRushProjectileCount": 160
+              },
+              {
+                "Actions": [
+                  {
+                    "actionName": "walk",
+                    "summonProps": {
+                      "zombieList": [],
+                      "pointMin": 1000,
+                      "pointMax": 2000
+                    },
+                    "weight": 2,
+                    "repeatMax": 2,
+                    "repeatMin": 1
+                  },
+                  {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky"
+                          ],
+                          "pointMin": 600,
+                          "pointMax": 700
+                        },
+                        "weight": 9,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor1"
+                          ],
+                          "pointMin": 400,
+                          "pointMax": 500
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor2"
+                          ],
+                          "pointMin": 300,
+                          "pointMax": 400
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                      {
+                        "actionName": "summon",
+                        "summonProps": {
+                          "zombieList": [
+                            "sky_armor3"
+                          ],
+                          "pointMin": 200,
+                          "pointMax": 300
+                        },
+                        "weight": 6,
+                        "repeatMax": 1,
+                        "repeatMin": 1
+                      },
+                  {
+                    "actionName": "summon",
+                    "summonProps": {
+                      "zombieList": [
+                        "sky_gargantuar"
+                      ],
+                      "pointMin": 3000,
+                      "pointMax": 3000
+                    },
+                    "weight": 4,
+                    "repeatMax": 2,
+                    "repeatMin": 1
+                  },
+                  {
+                    "actionName": "shoot",
+                    "summonProps": {
+                      "zombieList": [],
+                      "pointMin": 1000,
+                      "pointMax": 2000
+                    },
+                    "weight": 3,
+                    "repeatMax": 1,
+                    "repeatMin": 1
+                  }
+                ],
+                "AnimRateModifier": 1,
+                "ChilledDurationFromFrozen": 10,
+                "DamageIndexFull": 6,
+                "DamageIndexHalf": 6,
+                "HitPoints": 22500,
+                "MaxIdleTime": 2,
+                "MinIdleTime": 1.5,
+                "StunDamageScale": 1.5,
+                "StunStaggerBackMovement": 1,
+                "StunStaggerBackTime": 0.4,
+                "StunTime": 3,
+                "ShipRushProjectileCount": 160
+              }
+            ]
+          }
+        },          
+        {
+            "aliases": [
+                "sky_gargantuar"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "Toughness": 1800,
+                "SpawnedScale": 0.8,
+                "WalksTowardsAirRaidPlant": true,
+                "WalkSPS": 0.35
+            }
+		},
+		{
+			"aliases": [
+				"sky_imp"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"Properties": "RTID(sky_imp@CurrentLevel)",
+				"ZombieBasedOn": "sky_imp"
+            }
+        },          
+        {
+            "aliases": [
+                "sky_imp"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "SpawnedScale": 0.8
+			}
+		},
+		{}
+	],
+	"version": 1
+}

@@ -1,0 +1,1246 @@
+{
+  "#comment": "Piñata Party 1 by Glaciershroom",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(LevelOfTheDayOutro@LevelModules)",
+        "IsLevelOfTheDay": false,
+        "MusicType": "Normal",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "WrittenBy": "不怎么聪明寒冰菇",
+        "Name": "[LOD_LEVEL_NAME]",
+        "Description": "[PLAYERS_TRIP_TO_LOD]",
+        "StartingSun": 150,
+        "StageModule": "RTID(EightiesTutorialStage@LevelModules)",
+        "Modules": [
+          "RTID(LevelOfTheDayIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(EightiesMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(LevelFog@CurrentLevel)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(InitialGridItems@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)",
+          "RTID(tide0@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "OverrideSeedSlotsCount": 8,
+        "PresetPlantList": [
+          {
+            "PlantType": "plantern",
+            "Level": -1
+          },
+          {
+            "PlantType": "lilypad",
+            "Level": -1
+          },
+          {
+            "PlantType": "seashroom",
+            "Level": -1
+          },
+          {
+            "PlantType": "goldleaf",
+            "Level": -1
+          },
+          {
+            "PlantType": "scaredyshroom",
+            "Level": -1
+          },
+          {
+            "PlantType": "bamboozle",
+            "Level": -1
+          },
+          {
+            "PlantType": "snowdrop",
+            "Level": -1
+          },
+          {
+            "PlantType": "ghostpepper",
+            "Level": -1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "SpawnColEnd": 1,
+        "SpawnColStart": 1,
+        "MinNextWaveHealthPercentage": 0.55,
+        "MaxNextWaveHealthPercentage": 0.7,
+        "FlagWaveInterval": 7,
+        "WaveCount": 21,
+        "WaveSpendingPointIncrement": 0,
+        "WaveSpendingPoints": 0,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)",
+            "RTID(Message1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(FogAdd0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)",
+            "RTID(Message2@CurrentLevel)",
+            "RTID(Wave15TidalChangeEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16@CurrentLevel)",
+            "RTID(Wave16TidalChangeEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave17@CurrentLevel)",
+            "RTID(Wave17TidalChangeEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave18@CurrentLevel)",
+            "RTID(Wave18TidalChangeEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave19@CurrentLevel)",
+            "RTID(Wave19TidalChangeEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave20@CurrentLevel)",
+            "RTID(Wave20TidalChangeEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave21@CurrentLevel)",
+            "RTID(FogRemove0@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Message1"
+      ],
+      "objclass": "WaveLevelAuthorMessageProps",
+      "objdata": {
+        "StringMultiLanguage": {
+          "en": "The tide will rise after the second flag",
+          "zh": "潮水将在第2旗后上涨"
+        },
+        "ThemeColor": "#FF0000"
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FogAdd0"
+      ],
+      "objclass": "WaveFogEventProperties",
+      "objdata": {
+        "Fogs": [
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": -2
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": -1
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": 0
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": 1
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": 2
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": 3
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": 4
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "add",
+            "BasePosition": {
+              "x": -1,
+              "y": 5
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(catapult@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(catapult@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(birthday_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave15"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Message2"
+      ],
+      "objclass": "WaveLevelAuthorMessageProps",
+      "objdata": {
+        "StringMultiLanguage": {
+          "en": "The tide is rising!",
+          "zh": "潮水正在上涨！"
+        },
+        "ThemeColor": "#FF0000"
+      }
+    },
+    {
+      "aliases": [
+        "Wave15TidalChangeEvent0"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 1,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16TidalChangeEvent0"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 2,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave17"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(birthday_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave17TidalChangeEvent0"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 3,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave18"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave18TidalChangeEvent0"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 4,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave19"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave19TidalChangeEvent0"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 5,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave20"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave20TidalChangeEvent0"
+      ],
+      "objclass": "TidalChangeWaveActionProps",
+      "objdata": {
+        "TidalChange": {
+          "ChangeAmount": 6,
+          "ChangeType": "absolute"
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave21"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(birthday_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(modern_balloon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_flag_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(duckytube@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FogRemove0"
+      ],
+      "objclass": "WaveFogEventProperties",
+      "objdata": {
+        "Fogs": [
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": -2
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": -1
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": 0
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": 1
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": 2
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": 3
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": 4
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          },
+          {
+            "ModifyingType": "remove",
+            "BasePosition": {
+              "x": -1,
+              "y": 5
+            },
+            "FogMatrix": [
+              "111111111111111"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialGridItems"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 8,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 8,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 6,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 4,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 4,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 3,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 3,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 2,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 4,
+            "GridY": 1,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "lilypad"
+          },
+          {
+            "GridX": 5,
+            "GridY": 2,
+            "TypeName": "lilypad"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LevelFog"
+      ],
+      "objclass": "LevelFogProperties",
+      "objdata": {
+        "Fogs": [
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": -2
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": -1
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": 0
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": 1
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": 2
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": 3
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": 4
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111"
+            ]
+          },
+          {
+            "BasePosition": {
+              "x": 4,
+              "y": 5
+            },
+            "Color": {
+              "r": 200,
+              "g": 200,
+              "b": 200
+            },
+            "FogMatrix": [
+              "11111111",
+              "11111111"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "tide0"
+      ],
+      "objclass": "TideProperties",
+      "objdata": {
+        "StartingWaveLocation": 0
+      }
+    }
+  ]
+}
