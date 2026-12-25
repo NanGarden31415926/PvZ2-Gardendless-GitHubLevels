@@ -1,0 +1,913 @@
+{
+  "#comment": "custom_level_1",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "Name": "Modern Night Nightmare: Day 1",
+        "Description": "Custom Level",
+        "StartingSun": 50,
+        "StageModule": "RTID(ModernNightStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(FutureLinkedTileGroups@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(FutureLinkedTileGroups2@CurrentLevel)",
+          "RTID(FutureLinkedTileGroups3@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)"
+        ],
+        "WrittenBy": "GazingMaltese"
+      }
+    },
+    {
+      "aliases": [
+        "FutureLinkedTileGroups"
+      ],
+      "objclass": "PowerTileProperties",
+      "objdata": {
+        "LinkedTiles": [
+          {
+            "Group": "delta",
+            "Location": {
+              "mX": 0,
+              "mY": 1
+            },
+            "PropagationDelay": 0.25
+          },
+          {
+            "Group": "delta",
+            "Location": {
+              "mX": 0,
+              "mY": 3
+            },
+            "PropagationDelay": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 1,
+            "Row": 0
+          },
+          {
+            "Column": 1,
+            "Row": 3
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 1,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "MaxPackets": 5,
+            "Delay": 3
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "Weight": 15,
+            "MaxCount": 2,
+            "PlantType": "wintermelon"
+          },
+          {
+            "Weight": 15,
+            "MaxCount": 3,
+            "PlantType": "banana"
+          },
+          {
+            "Weight": 15,
+            "MaxDelivered": 2,
+            "PlantType": "electricblueberry"
+          },
+          {
+            "Weight": 45,
+            "MaxCount": 5,
+            "PlantType": "citron"
+          },
+          {
+            "Weight": 15,
+            "MaxCount": 3,
+            "PlantType": "caulipower"
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 5,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 2,
+        "WaveCount": 6,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2RaidingPartyEvent0@CurrentLevel)",
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(Wave3GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4RaidingPartyEvent0@CurrentLevel)",
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(Wave4StormEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5_1@CurrentLevel)",
+            "RTID(Wave5GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(Wave6SpiderRainEvent0@CurrentLevel)",
+            "RTID(Wave6RaidingPartyEvent0@CurrentLevel)",
+            "RTID(Wave6GroundSpawnEvent0@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "1"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "applemortar"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "applemortar"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FutureLinkedTileGroups2"
+      ],
+      "objclass": "PowerTileProperties",
+      "objdata": {
+        "LinkedTiles": []
+      }
+    },
+    {
+      "aliases": [
+        "FutureLinkedTileGroups3"
+      ],
+      "objclass": "PowerTileProperties",
+      "objdata": {
+        "LinkedTiles": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave2RaidingPartyEvent0"
+      ],
+      "objclass": "RaidingPartyZombieSpawnerProps",
+      "objdata": {
+        "ZombieType": "RTID(prospector@ZombieTypes)",
+        "SwashbucklerCount": 10,
+        "GroupSize": 5,
+        "TimeBetweenGroups": 3
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_king_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_king_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 8,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4RaidingPartyEvent0"
+      ],
+      "objclass": "RaidingPartyZombieSpawnerProps",
+      "objdata": {
+        "ZombieType": "RTID(future_jetpack_veteran@ZombieTypes)",
+        "SwashbucklerCount": 10,
+        "GroupSize": 10,
+        "TimeBetweenGroups": 1
+      }
+    },
+    {
+      "aliases": [
+        "Wave4StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 3,
+        "ColumnEnd": 6,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 4,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": []
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "aliases": [
+        "Wave5_1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dino_armor4@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_king_veteran@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 8,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(newspaper_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_juggler@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dark_juggler@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_juggler@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_king_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_king_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_king_veteran@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_wizard_veteran@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6SpiderRainEvent0"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 7,
+        "ColumnStart": 1,
+        "GroupSize": 1,
+        "SpiderCount": 15,
+        "SpiderZombieName": "future_imp",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave6RaidingPartyEvent0"
+      ],
+      "objclass": "RaidingPartyZombieSpawnerProps",
+      "objdata": {
+        "ZombieType": "RTID(future_jetpack_veteran@ZombieTypes)",
+        "SwashbucklerCount": 10,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 0
+      }
+    },
+    {
+      "aliases": [
+        "Wave6GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 3,
+        "ColumnEnd": 3,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ]
+}
