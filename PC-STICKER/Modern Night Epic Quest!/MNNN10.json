@@ -1,0 +1,551 @@
+{
+  "#comment": "Modern 44",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "ForceToWorldMap": true,
+        "LevelNumber": 44,
+        "LoadDefaultMusic": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "MusicType": "MiniGame_A",
+        "NormalPresentTable": "egypt_normal_01",
+        "RepeatPlayForceToWorldMap": true,
+        "ShinyPresentTable": "egypt_shiny_01",
+        "SuppressSunSpawn": true,
+        "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)",
+        "Name": "custom_boss_1",
+        "Description": "Custom boss level",
+        "StartingSun": 1000,
+        "StageModule": "RTID(ModernNightStage@LevelModules)",
+        "Modules": [
+          "RTID(ZombossIntro@LevelModules)",
+          "RTID(ZombossBattle@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(FutureLinkedTileGroups@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ZombossBattle"
+      ],
+      "objclass": "ZombossBattleModuleProperties",
+      "objdata": {
+        "ReservedColumnCount": 3,
+        "ZombossDeathColumn": 5,
+        "ZombossDeathRow": 3,
+        "ZombossMechType": "zombossmech_modern1_local_1",
+        "ZombossSpawnGridPosition": {
+          "mX": 6,
+          "mY": 4
+        }
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "LevelJam": "jam_pop",
+        "FlagWaveInterval": 2,
+        "WaveCount": 2,
+        "Waves": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(DoNotPlantBeforeLine@CurrentLevel)",
+            "RTID(BeatTheLevel@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "DoNotPlantBeforeLine"
+      ],
+      "objclass": "MoldColonyChallengeProps",
+      "objdata": {
+        "MoldedSquares": []
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 3,
+            "Row": 2
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 3,
+            "RowStart": 1,
+            "RowEnd": 3
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FutureLinkedTileGroups"
+      ],
+      "objclass": "PowerTileProperties",
+      "objdata": {
+        "LinkedTiles": []
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "zombossmech_modern1_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(zombossmech_modern1_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "zombossmech_modern1"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "zombossmech_modern1_local_1_props"
+      ],
+      "objdata": {
+        "MissileType": [
+          "zomboss_missile_future"
+        ],
+        "CannotBeEnlightenedBySolarSage": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ZombieSort": "Zomboss",
+        "IgnoredBySnapPea": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeDetectedByPowerToss": true,
+        "CannotBeDraggedByTangleKelp": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeDetectedBySapfling": true,
+        "CannotBeSwallowedByChomper": true,
+        "ChiliStunDurationMult": 0,
+        "CannotCarryPlantfoodsInWaves": true,
+        "FoeEatDamageReflectPct": 0.5,
+        "LivesInDeepWater": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 100,
+        "Weight": 0,
+        "IdleColumn": 6,
+        "HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+        "AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+        "ZombossMechLevel": 0,
+        "ZombossStages": [
+          {
+            "AnimRateModifier": 1,
+            "ChilledDurationFromFrozen": 5,
+            "DamageIndexFull": 0,
+            "DamageIndexHalf": 0,
+            "HitPoints": 10000,
+            "MaxIdleTime": 0.5,
+            "MinIdleTime": 0.5,
+            "StunDamageScale": 1.25,
+            "StunStaggerBackMovement": 1,
+            "StunStaggerBackTime": 0.4,
+            "StunTime": 2,
+            "Actions": [
+              {
+                "actionName": "summon",
+                "weight": 14,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 2000,
+                  "pointMax": 2800,
+                  "plantfoodchance": 0.6,
+                  "zombieList": [
+                    "tutorial",
+                    "tutorial_armor2",
+                    "modern_balloon",
+                    "modern_newspaper"
+                  ]
+                }
+              },
+              {
+                "actionName": "walk",
+                "weight": 3,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              },
+              {
+                "actionName": "rush",
+                "weight": 4,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              },
+              {
+                "actionName": "shoot",
+                "weight": 4,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              }
+            ]
+          },
+          {
+            "AnimRateModifier": 1.1,
+            "ChilledDurationFromFrozen": 5,
+            "DamageIndexFull": 3,
+            "DamageIndexHalf": 3,
+            "HitPoints": 20000,
+            "MaxIdleTime": 0.5,
+            "MinIdleTime": 0.5,
+            "StunDamageScale": 1.25,
+            "StunStaggerBackMovement": 1,
+            "StunStaggerBackTime": 0.4,
+            "StunTime": 1.5,
+            "Actions": [
+              {
+                "actionName": "walk",
+                "weight": 3,
+                "repeatMax": 2,
+                "repeatMin": 3,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              },
+              {
+                "actionName": "summon",
+                "weight": 12,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 3000,
+                  "pointMax": 5500,
+                  "plantfoodchance": 0.6,
+                  "zombieList": [
+                    "tutorial_armor4",
+                    "newspaper_veteran",
+                    "lostcity_excavator",
+                    "RTID(prospector_local_1@CurrentLevel)",
+                    "kongfu_bronze_statue",
+                    "kongfu_bomb",
+                    "chicken",
+                    "chicken_farmer"
+                  ]
+                }
+              },
+              {
+                "actionName": "summon",
+                "weight": 8,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 3000,
+                  "pointMax": 5500,
+                  "zombieList": [
+                    "newspaper_veteran",
+                    "tutorial_armor4",
+                    "football_mech",
+                    "explorer_veteran",
+                    "chicken",
+                    "future_gargantuar"
+                  ]
+                }
+              },
+              {
+                "actionName": "summon",
+                "weight": 12,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 3000,
+                  "pointMax": 5500,
+                  "plantfoodchance": 0.6,
+                  "zombieList": [
+                    "lostcity_jane",
+                    "eighties_glitter",
+                    "future_jetpack_veteran",
+                    "iceage_armor3",
+                    "kongfu_rocket_imp",
+                    "beach_surfer",
+                    "lostcity_bug_armor4",
+                    "dark_juggler",
+                    "future_gargantuar"
+                  ]
+                }
+              },
+              {
+                "actionName": "shoot",
+                "weight": 6,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              },
+              {
+                "actionName": "rush",
+                "weight": 12,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              }
+            ]
+          },
+          {
+            "AnimRateModifier": 1.25,
+            "ChilledDurationFromFrozen": 5,
+            "DamageIndexFull": 6,
+            "DamageIndexHalf": 6,
+            "HitPoints": 18000,
+            "MaxIdleTime": 0.3,
+            "MinIdleTime": 0.1,
+            "StunDamageScale": 1.25,
+            "StunStaggerBackMovement": 1,
+            "StunStaggerBackTime": 0.4,
+            "StunTime": 1,
+            "Actions": [
+              {
+                "actionName": "walk",
+                "weight": 3,
+                "repeatMax": 2,
+                "repeatMin": 3,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              },
+              {
+                "actionName": "summon",
+                "weight": 16,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 3500,
+                  "pointMax": 5000,
+                  "plantfoodchance": 0.6,
+                  "zombieList": [
+                    "future_jetpack_veteran",
+                    "tutorial_armor4",
+                    "newspaper_veteran",
+                    "beach_octopus",
+                    "abott_imp",
+                    "sky-airraid_twin",
+                    "modern_allstar",
+                    "RTID(prospector_local_1@CurrentLevel)",
+                    "explorer_veteran",
+                    "iceage_weaselhoarder"
+                  ]
+                }
+              },
+              {
+                "actionName": "summon",
+                "weight": 12,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 3000,
+                  "pointMax": 4000,
+                  "plantfoodchance": 0.6,
+                  "zombieList": [
+                    "modern_allstar",
+                    "iceage_dodo",
+                    "iceage_hunter_veteran",
+                    "iceage_gargantuar",
+                    "dino_bully_veteran",
+                    "newspaper_veteran",
+                    "supernova_gargantuar",
+                    "future_jetpack_veteran",
+                    "monk_drink_veteran",
+                    "sky_electric",
+                    "future_jetpack_veteran"
+                  ]
+                }
+              },
+              {
+                "actionName": "summon",
+                "weight": 16,
+                "repeatMax": 2,
+                "repeatMin": 2,
+                "summonProps": {
+                  "pointMin": 3000,
+                  "pointMax": 5000,
+                  "plantfoodchance": 0.6,
+                  "zombieList": [
+                    "lostcity_crystalskull",
+                    "dark_wizard_veteran",
+                    "cowboy_armor4",
+                    "RTID(prospector_local_1@CurrentLevel)",
+                    "iceage_troglobite_veteran",
+                    "cowboy_gargantuar",
+                    "dino_bully_veteran",
+                    "pirate_captain",
+                    "dark_king_veteran",
+                    "abbot_chi",
+                    "sky_gargantuar_armor2_thrower",
+                    "eighties_punk",
+                    "kongfu_rocket_imp",
+                    "future_jetpack_veteran"
+                  ]
+                }
+              },
+              {
+                "actionName": "shoot",
+                "weight": 6,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              },
+              {
+                "actionName": "rush",
+                "weight": 12,
+                "repeatMax": 1,
+                "repeatMin": 1,
+                "summonProps": {
+                  "pointMin": 1000,
+                  "pointMax": 2000,
+                  "zombieList": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "blover_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "blover",
+        "Properties": "RTID(blover_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "blover_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeSheepenedByWizard": true,
+        "BlowDuration": 3,
+        "Cooldown": 1,
+        "CooldownFrom": 0.5,
+        "SunCost": 100,
+        "BeghouledCost": 500,
+        "Toughness": 300,
+        "Family": "Slow",
+        "MintDurationFactor": 3,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 1,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "UnlockAll": true
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "prospector_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(prospector_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "prospector"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "prospector_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 75,
+        "WalkSPS": 0.16,
+        "EatDPS": 100,
+        "Toughness": 190,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "LandingStunnTime": 2.5,
+        "ExplodeCountdown": 10,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    }
+  ]
+}
