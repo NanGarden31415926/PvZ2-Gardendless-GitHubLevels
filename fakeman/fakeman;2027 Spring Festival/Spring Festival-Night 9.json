@@ -1,0 +1,1026 @@
+{
+  "#comment": "春节-第9晚",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "NameMultiLanguage": {
+          "zh": "春节-第9晚",
+          "en": "Spring Festival-Night 9"
+        },
+        "MusicType": "MiniGame_B",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative2",
+        "Description": "[PLAYERS_HOUSE]",
+        "StartingSun": 50,
+        "StageModule": "RTID(LunarStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(KongfuMowers@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(ProtectThePlant@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)"
+        ],
+        "WrittenBy": "fakeman"
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "PresetPlantList": [
+          {
+            "PlantType": "sunflower",
+            "Level": -1
+          },
+          {
+            "PlantType": "goldleaf",
+            "Level": -1
+          },
+          {
+            "PlantType": "peashooter",
+            "Level": -1
+          },
+          {
+            "PlantType": "chilibean",
+            "Level": -1
+          }
+        ],
+        "PlantExcludeList": [
+          "blover",
+          "umbrellaleaf",
+          "inferno"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 5,
+        "WaveCount": 10,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave2_1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2Warning0@CurrentLevel)",
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(Wave2GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5Warning0@CurrentLevel)",
+            "RTID(Wave5GroundSpawnEvent0@CurrentLevel)",
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(Wave9Warning0@CurrentLevel)",
+            "RTID(Wave9GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ]
+        ],
+        "ZombieCountdownFirstWaveSecs": 7
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": []
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative2"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "kongfu_bomb_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(kongfu_bomb_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "kongfu_bomb"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "kongfu_bomb_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 125,
+        "IgnoredInWaves": true,
+        "ExplodeDamageToPlants": 151,
+        "ExplodeDamageToZombies": 180000,
+        "WalkSPS": 0.335,
+        "EatDPS": 10000,
+        "Toughness": 500,
+        "WavePointCost": 400,
+        "Weight": 800,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "kongfu_armor4",
+          "kongfu_armor3",
+          "kongfu_armor2",
+          "kongfu_armor1",
+          "kongfu_armor2",
+          "kongfu_armor3",
+          "kongfu_armor4"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "2"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_bomb_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "1"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cannon_local_5"
+      ],
+      "objdata": {
+        "Properties": "RTID(cannon_local_5_props@CurrentLevel)",
+        "ZombieBasedOn": "cannon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cannon_local_5_props"
+      ],
+      "objdata": {
+        "SunCost": 200,
+        "IgnoredInWaves": true,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeGrabbedByPtero": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 60000,
+        "ImpType": "kongfu_torch",
+        "NormalDeathWhenMowed": true,
+        "TimeBefore": 1,
+        "TimeBeforeAdditional": 0,
+        "ShootInterval": 7.5,
+        "ShootIntervalAdditional": 0.5,
+        "MaxImpCount": 0,
+        "MaxImpCountAdditional": 0,
+        "ExplodeImpCount": 1,
+        "ExplodeImpCountAdditional": 0,
+        "IgnoredByThymeWarp": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 0,
+        "Weight": 0,
+        "HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)",
+        "ShootColumns": [
+          5,
+          4
+        ],
+        "ExplodeColumns": [
+          5
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2_1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "snowpea"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "torchwood"
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "torchwood"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "snowpea"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "kongfu_rocket_imp_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(kongfu_rocket_imp_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "kongfu_rocket_imp"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "kongfu_rocket_imp_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 50,
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "WalkSPS": -0.3,
+        "WalkSpeedMultFlying": -2,
+        "EatDPS": 500,
+        "Toughness": 95,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "HitRect": "RTID(ImpHitRect@RectangleProps)",
+        "AttackRect": "RTID(ImpAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "dino_armor1",
+          "kongfu_armor1"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_balloon_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(modern_balloon_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "modern_balloon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "modern_balloon_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 125,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "WalkSPS": -0.3,
+        "BalloonWalkSPS": 0.4,
+        "EatDPS": 500,
+        "Toughness": 650,
+        "BalloonToughness": 250,
+        "WavePointCost": 400,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "HitRectWithBalloon": "RTID(BalloonHitRect@RectangleProps)",
+        "AttackRectWithBalloon": "RTID(BalloonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "dark_juggler_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(dark_juggler_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "dark_juggler"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "dark_juggler_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 150,
+        "WalkSPS": 0.2,
+        "EatDPS": 500,
+        "Toughness": 420,
+        "MoveSpeedMultiplierWhileJuggling": -20,
+        "RotateDuration": 5,
+        "WavePointCost": 650,
+        "Weight": 3500,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(DoNotPlantBeforeLine@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "DoNotPlantBeforeLine"
+      ],
+      "objclass": "MoldColonyChallengeProps",
+      "objdata": {
+        "MoldedSquares": [
+          {
+            "GridX": 3,
+            "GridY": 0
+          },
+          {
+            "GridX": 5,
+            "GridY": 0
+          },
+          {
+            "GridX": 6,
+            "GridY": 0
+          },
+          {
+            "GridX": 7,
+            "GridY": 0
+          },
+          {
+            "GridX": 3,
+            "GridY": 1
+          },
+          {
+            "GridX": 5,
+            "GridY": 1
+          },
+          {
+            "GridX": 6,
+            "GridY": 1
+          },
+          {
+            "GridX": 7,
+            "GridY": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 2
+          },
+          {
+            "GridX": 5,
+            "GridY": 2
+          },
+          {
+            "GridX": 6,
+            "GridY": 2
+          },
+          {
+            "GridX": 7,
+            "GridY": 2
+          },
+          {
+            "GridX": 3,
+            "GridY": 3
+          },
+          {
+            "GridX": 5,
+            "GridY": 3
+          },
+          {
+            "GridX": 6,
+            "GridY": 3
+          },
+          {
+            "GridX": 7,
+            "GridY": 3
+          },
+          {
+            "GridX": 3,
+            "GridY": 4
+          },
+          {
+            "GridX": 5,
+            "GridY": 4
+          },
+          {
+            "GridX": 6,
+            "GridY": 4
+          },
+          {
+            "GridX": 7,
+            "GridY": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 9,
+        "Plants": [
+          {
+            "GridX": 8,
+            "GridY": 0,
+            "PlantType": "iceweed"
+          },
+          {
+            "GridX": 8,
+            "GridY": 1,
+            "PlantType": "iceweed"
+          },
+          {
+            "GridX": 8,
+            "GridY": 2,
+            "PlantType": "iceweed"
+          },
+          {
+            "GridX": 8,
+            "GridY": 3,
+            "PlantType": "iceweed"
+          },
+          {
+            "GridX": 8,
+            "GridY": 4,
+            "PlantType": "iceweed"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "PlantType": "snowpea"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "PlantType": "snowpea"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "PlantType": "torchwood"
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "PlantType": "torchwood"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_kongfu",
+        "Railcarts": [
+          {
+            "Column": 0,
+            "Row": 1
+          },
+          {
+            "Column": 1,
+            "Row": 3
+          },
+          {
+            "Column": 2,
+            "Row": 2
+          },
+          {
+            "Column": 0,
+            "Row": 3
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 0,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 1,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 2,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2Warning0"
+      ],
+      "objclass": "WaveWarningProps",
+      "objdata": {
+        "LabelR": 255,
+        "LabelG": 255,
+        "LabelB": 0,
+        "LabelAInit": 4,
+        "OutLineR": 255,
+        "OutLineG": 0,
+        "OutLineB": 0,
+        "String": "Festival Firework!",
+        "StringMultiLanguage": {
+          "en": "Festival Firework!",
+          "zh": "庆典烟花！"
+        },
+        "Sound": "HugeWave",
+        "LabelTargetScale": 0.5,
+        "LabelInitScale": 4,
+        "Duration": 3,
+        "InitTime": 0.33
+      }
+    },
+    {
+      "aliases": [
+        "Wave2GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 9,
+        "ColumnEnd": 9,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_5@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5Warning0"
+      ],
+      "objclass": "WaveWarningProps",
+      "objdata": {
+        "LabelR": 255,
+        "LabelG": 255,
+        "LabelB": 0,
+        "LabelAInit": 4,
+        "OutLineR": 255,
+        "OutLineG": 0,
+        "OutLineB": 0,
+        "String": "Festival Firework!",
+        "StringMultiLanguage": {
+          "en": "Festival Firework!",
+          "zh": "庆典烟花！"
+        },
+        "Sound": "HugeWave",
+        "LabelTargetScale": 0.5,
+        "LabelInitScale": 4,
+        "Duration": 3,
+        "InitTime": 0.33
+      }
+    },
+    {
+      "aliases": [
+        "Wave5GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 9,
+        "ColumnEnd": 9,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_5@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_5@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9Warning0"
+      ],
+      "objclass": "WaveWarningProps",
+      "objdata": {
+        "LabelR": 255,
+        "LabelG": 255,
+        "LabelB": 0,
+        "LabelAInit": 4,
+        "OutLineR": 255,
+        "OutLineG": 0,
+        "OutLineB": 0,
+        "String": "Festival Firework!",
+        "StringMultiLanguage": {
+          "en": "Festival Firework!",
+          "zh": "庆典烟花！"
+        },
+        "Sound": "HugeWave",
+        "LabelTargetScale": 0.5,
+        "LabelInitScale": 4,
+        "Duration": 3,
+        "InitTime": 0.33
+      }
+    },
+    {
+      "aliases": [
+        "Wave9GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 9,
+        "ColumnEnd": 9,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_5@CurrentLevel)"
+          }
+        ]
+      }
+    }
+  ]
+}

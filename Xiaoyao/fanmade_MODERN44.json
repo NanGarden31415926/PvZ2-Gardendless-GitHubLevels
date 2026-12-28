@@ -1,0 +1,5105 @@
+{
+    "#comment": "Modern 44",
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_MODERN]",
+                "FirstIntroNarrative": "LEE1_Intro",
+                "ReplayIntroNarrative": "LEE1_Intro",
+                "ForceToWorldMap": true,
+                "LevelNumber": 44,
+                "LoadDefaultMusic": false,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(ZombossIntro@LevelModules)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(ZombossBattle@CurrentLevel)",
+                    "RTID(LevelScheduler@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(L2@CurrentLevel)"
+                ],
+                "MusicType": "MiniGame_A",
+                "Name": "[MODERN_LEVEL_NAME]",
+                "NormalPresentTable": "egypt_normal_01",
+                "RepeatPlayForceToWorldMap": true,
+                "ShinyPresentTable": "egypt_shiny_01",
+                "StageModule": "RTID(ModernNightStage@LevelModules)",
+                "SuppressSunSpawn": true,
+                "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "LEE1_Intro"
+            ],
+            "objclass": "NarrativeProperties",
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "zombossicon",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Never considered taking such drastic measures before.",
+                            "zh": "事先从未考虑过诸如此类的严厉措施。"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "The Perpetual Holiday progression has begun!",
+                            "zh": "永恒假期进程已经开始！"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "I won't let you mess this up!",
+                            "zh": "我不会让你搞砸的！"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Say hello to the old zombie robots you might recognize.",
+                            "zh": "向您可能认识的旧僵尸机器人打个招呼。"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "I never throw away broken old machines.",
+                            "zh": "我从不扔掉坏掉的旧机器。"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Combining different parts together is a kind of fun!",
+                            "zh": "将不同的部分结合在一起是一种乐趣！"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "I even found weapons that haven't been used for a long time.",
+                            "zh": "我甚至发现了很久没用过的武器。"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Now, all I need to do is make sure you idiots stay busy!",
+                            "zh": "现在，我要做的就是确保你们这些白痴保持忙碌！"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "I have plenty of time to use twisted energy to bury your petty schemes!",
+                            "zh": "我有足够的时间使用扭曲能量来埋葬你微不足道的企图！"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "I tried to warn you not to interfere, time and time again.",
+                            "zh": "我试图一次又一次地警告你不要干涉。"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Now I'm not giving warnings anymore.",
+                            "zh": "现在我不再发出警告了。"
+                        }
+                    },
+                    {
+                        "Character": "zombossicon",
+                        "Action": "SAY",
+                        "Lines": {
+                            "en": "Look both ways before you run into me!",
+                            "zh": "在你撞到我之前先看两边！"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 3,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 4,
+                        "MaxPackets": 2
+                    },
+                    {
+                        "Delay": 6,
+                        "MaxPackets": 4
+                    },
+                    {
+                        "Delay": 9,
+                        "MaxPackets": 8
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "MaxCount": 10,
+                        "MaxWeightFactor": 0.1,
+                        "MinCount": 2,
+                        "MinWeightFactor": 2,
+                        "PlantType": "chomper",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 10,
+                        "MaxWeightFactor": 0.1,
+                        "MinCount": 8,
+                        "MinWeightFactor": 2,
+                        "PlantType": "dusklobber",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 3,
+                        "MaxWeightFactor": 0,
+                        "MinCount": 2,
+                        "MinWeightFactor": 1,
+                        "PlantType": "noctarine",
+                        "Weight": 8
+                    },
+                    {
+                        "MaxCountCooldownSeconds": 10,
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 1,
+                        "PlantType": "jalapeno",
+                        "Weight": 12
+                    },
+                    {
+                        "MaxCountCooldownSeconds": 10,
+                        "ForceBoosted": true,
+                        "MaxCount": 1,
+                        "MaxWeightFactor": 1,
+                        "PlantType": "iceburg",
+                        "Weight": 12
+                    },
+                    {
+                        "MaxCount": 4,
+                        "PlantType": "moonflower",
+                        "MinCount": 1,
+                        "MinWeightFactor": 2,
+                        "Weight": 12
+                    },
+                    {
+                        "MaxCount": 2,
+                        "PlantType": "shadowshroom",
+                        "Weight": 10
+                    },
+                    {
+                        "MaxCount": 8,
+                        "MaxWeightFactor": 0.1,
+                        "PlantType": "shadowpeashooter",
+                        "Weight": 15
+                    },
+                    {
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0.1,
+                        "MinCount": 5,
+                        "MinWeightFactor": 2,
+                        "PlantType": "murkadamia",
+                        "Weight": 15
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattle"
+            ],
+            "objclass": "ZombossBattleModuleProperties",
+            "objdata": {
+                "ReservedColumnCount": 3,
+                "ZombossDeathColumn": 5,
+                "ZombossDeathRow": 3,
+                "ZombossMechType": "zombossmech_modern2",
+                "ZombossSpawnGridPosition": {
+                    "mX": 6,
+                    "mY": 4
+                }
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_modern2"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(zombossmech_modern2@CurrentLevel)",
+                "ZombieBasedOn": "zombossmech_modern1"
+            }
+        },
+        {
+            "aliases": [
+                "zombossmech_modern2"
+            ],
+            "objclass": "ZombieProperties",
+            "objdata": {
+                "MissileType": "zomboss_missile_future",
+                "CannotBeEnlightenedBySolarSage": true,
+                "ImmuneToSweetPotato": true,
+                "ImmuneToShrinkingViolet": true,
+                "ZombieSort": "Zomboss",
+                "IgnoredBySnapPea": true,
+                "CannotBeGrabbedByPtero": true,
+                "CannotBeDetectedByPowerToss": true,
+                "CannotBeDraggedByTangleKelp": true,
+                "CannotBeTossedByCitron": true,
+                "CannotBeDetectedBySapfling": true,
+                "CannotBeSwallowedByChomper": true,
+                "ChiliStunDurationMult": 0,
+                "CannotCarryPlantfoodsInWaves": true,
+                "FoeEatDamageReflectPct": 0.5,
+                "LivesInDeepWater": true,
+                "WalkSPS": 0.185,
+                "EatDPS": 100,
+                "Toughness": 190,
+                "ImmuneToGarlic": true,
+                "WavePointCost": 100,
+                "Weight": 0,
+                "IdleColumn": 6,
+                "HitRect": "RTID(ZombossMechHitRect@RectangleProps)",
+                "AttackRect": "RTID(ZombossMechAttackRect@RectangleProps)",
+                "ZombossMechLevel": 0,
+                "ZombossStages": [
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "tutorial_armor1",
+                                        "tutorial_armor2",
+                                        "modern_balloon",
+                                        "modern_newspaper"
+                                    ],
+                                    "pointMin": 2000,
+                                    "pointMax": 2800,
+                                    "plantfoodchance": 0.6
+                                },
+                                "weight": 14,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "walk",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 3,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 4,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 4,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1,
+                        "ChilledDurationFromFrozen": 5,
+                        "DamageIndexFull": 0,
+                        "DamageIndexHalf": 0,
+                        "HitPoints": 10000,
+                        "MaxIdleTime": 0.5,
+                        "MinIdleTime": 0.5,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 2
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "walk",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 3,
+                                "repeatMax": 2,
+                                "repeatMin": 3
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "tutorial_armor4",
+                                        "modern_newspaper",
+                                        "zomboni",
+                                        "modern_balloon"
+                                    ],
+                                    "pointMin": 3000,
+                                    "pointMax": 5500,
+                                    "plantfoodchance": 0.6
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "newspaper_veteran",
+                                        "tutorial_armor4",
+                                        "modern_allstar"
+                                    ],
+                                    "pointMin": 3000,
+                                    "pointMax": 5500
+                                },
+                                "weight": 8,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "tutorial_gargantuar"
+                                    ],
+                                    "pointMin": 3000,
+                                    "pointMax": 5500,
+                                    "plantfoodchance": 0.6
+                                },
+                                "weight": 12,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 6,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 12,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.1,
+                        "ChilledDurationFromFrozen": 5,
+                        "DamageIndexFull": 3,
+                        "DamageIndexHalf": 3,
+                        "HitPoints": 18000,
+                        "MaxIdleTime": 0.5,
+                        "MinIdleTime": 0.5,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 1.5
+                    },
+                    {
+                        "Actions": [
+                            {
+                                "actionName": "walk",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 3,
+                                "repeatMax": 2,
+                                "repeatMin": 3
+                            },
+                            {
+                                "actionName": "summon",
+                                "summonProps": {
+                                    "zombieList": [
+                                        "egypt_gargantuar",
+                                        "pirate_gargantuar",
+                                        "cowboy_gargantuar",
+                                        "future_gargantuar",
+                                        "dark_gargantuar",
+                                        "beach_gargantuar",
+                                        "iceage_gargantuar",
+                                        "lostcity_gargantuar",
+                                        "eighties_gargantuar",
+                                        "dino_gargantuar"
+                                    ],
+                                    "pointMin": 4000,
+                                    "pointMax": 5000,
+                                    "plantfoodchance": 0.6
+                                },
+                                "weight": 16,
+                                "repeatMax": 2,
+                                "repeatMin": 2
+                            },
+                            {
+                                "actionName": "shoot",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 6,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            },
+                            {
+                                "actionName": "rush",
+                                "summonProps": {
+                                    "zombieList": [],
+                                    "pointMin": 1000,
+                                    "pointMax": 2000
+                                },
+                                "weight": 0,
+                                "repeatMax": 1,
+                                "repeatMin": 1
+                            }
+                        ],
+                        "AnimRateModifier": 1.25,
+                        "ChilledDurationFromFrozen": 5,
+                        "DamageIndexFull": 6,
+                        "DamageIndexHalf": 6,
+                        "HitPoints": 15000,
+                        "MaxIdleTime": 0.3,
+                        "MinIdleTime": 0.1,
+                        "StunDamageScale": 1.25,
+                        "StunStaggerBackMovement": 1,
+                        "StunStaggerBackTime": 0.4,
+                        "StunTime": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "LevelJam": "jam_pop",
+                "Waves": []
+            }
+        },
+        {
+            "aliases": [
+                "LevelScheduler"
+            ],
+            "objclass": "LevelSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 30,
+                    "Min": 30
+                },
+                "TimeBetween": {
+                    "Max": 10,
+                    "Min": 15
+                },
+                "Repeat": {
+                    "Max": 200,
+                    "Min": 200
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": false,
+                "Events": [
+                    "RTID(Random@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "L2"
+            ],
+            "objclass": "LevelSchedulerProps",
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Max": 150,
+                    "Min": 150
+                },
+                "TimeBetween": {
+                    "Max": 10,
+                    "Min": 15
+                },
+                "Repeat": {
+                    "Max": 200,
+                    "Min": 200
+                },
+                "RewardWhenEnded": false,
+                "SuppressRewardState": true,
+                "Events": [
+                    "RTID(Random2@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Random"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 3,
+                    "Max": 3
+                },
+                "Events": [
+                    "RTID(egypt51@CurrentLevel)",
+                    "RTID(egypt61@CurrentLevel)",
+                    "RTID(egypt71@CurrentLevel)",
+                    "RTID(egypt81@CurrentLevel)",
+                    "RTID(egypt52@CurrentLevel)",
+                    "RTID(egypt62@CurrentLevel)",
+                    "RTID(egypt72@CurrentLevel)",
+                    "RTID(egypt82@CurrentLevel)",
+                    "RTID(egypt53@CurrentLevel)",
+                    "RTID(egypt63@CurrentLevel)",
+                    "RTID(egypt73@CurrentLevel)",
+                    "RTID(egypt83@CurrentLevel)",
+                    "RTID(egypt54@CurrentLevel)",
+                    "RTID(egypt64@CurrentLevel)",
+                    "RTID(egypt74@CurrentLevel)",
+                    "RTID(egypt84@CurrentLevel)",
+                    "RTID(egypt55@CurrentLevel)",
+                    "RTID(egypt65@CurrentLevel)",
+                    "RTID(egypt75@CurrentLevel)",
+                    "RTID(egypt85@CurrentLevel)",
+                    "RTID(pirate51@CurrentLevel)",
+                    "RTID(pirate61@CurrentLevel)",
+                    "RTID(pirate71@CurrentLevel)",
+                    "RTID(pirate81@CurrentLevel)",
+                    "RTID(pirate52@CurrentLevel)",
+                    "RTID(pirate62@CurrentLevel)",
+                    "RTID(pirate72@CurrentLevel)",
+                    "RTID(pirate82@CurrentLevel)",
+                    "RTID(pirate53@CurrentLevel)",
+                    "RTID(pirate63@CurrentLevel)",
+                    "RTID(pirate73@CurrentLevel)",
+                    "RTID(pirate83@CurrentLevel)",
+                    "RTID(pirate54@CurrentLevel)",
+                    "RTID(pirate64@CurrentLevel)",
+                    "RTID(pirate74@CurrentLevel)",
+                    "RTID(pirate84@CurrentLevel)",
+                    "RTID(pirate55@CurrentLevel)",
+                    "RTID(pirate65@CurrentLevel)",
+                    "RTID(pirate75@CurrentLevel)",
+                    "RTID(pirate85@CurrentLevel)",
+                    "RTID(west51@CurrentLevel)",
+                    "RTID(west61@CurrentLevel)",
+                    "RTID(west71@CurrentLevel)",
+                    "RTID(west81@CurrentLevel)",
+                    "RTID(west52@CurrentLevel)",
+                    "RTID(west62@CurrentLevel)",
+                    "RTID(west72@CurrentLevel)",
+                    "RTID(west82@CurrentLevel)",
+                    "RTID(west53@CurrentLevel)",
+                    "RTID(west63@CurrentLevel)",
+                    "RTID(west73@CurrentLevel)",
+                    "RTID(west83@CurrentLevel)",
+                    "RTID(west54@CurrentLevel)",
+                    "RTID(west64@CurrentLevel)",
+                    "RTID(west74@CurrentLevel)",
+                    "RTID(west84@CurrentLevel)",
+                    "RTID(west55@CurrentLevel)",
+                    "RTID(west65@CurrentLevel)",
+                    "RTID(west75@CurrentLevel)",
+                    "RTID(west85@CurrentLevel)",
+                    "RTID(future51@CurrentLevel)",
+                    "RTID(future61@CurrentLevel)",
+                    "RTID(future71@CurrentLevel)",
+                    "RTID(future81@CurrentLevel)",
+                    "RTID(future52@CurrentLevel)",
+                    "RTID(future62@CurrentLevel)",
+                    "RTID(future72@CurrentLevel)",
+                    "RTID(future82@CurrentLevel)",
+                    "RTID(future53@CurrentLevel)",
+                    "RTID(future63@CurrentLevel)",
+                    "RTID(future73@CurrentLevel)",
+                    "RTID(future83@CurrentLevel)",
+                    "RTID(future54@CurrentLevel)",
+                    "RTID(future64@CurrentLevel)",
+                    "RTID(future74@CurrentLevel)",
+                    "RTID(future84@CurrentLevel)",
+                    "RTID(future55@CurrentLevel)",
+                    "RTID(future65@CurrentLevel)",
+                    "RTID(future75@CurrentLevel)",
+                    "RTID(future85@CurrentLevel)",
+                    "RTID(dark51@CurrentLevel)",
+                    "RTID(dark61@CurrentLevel)",
+                    "RTID(dark71@CurrentLevel)",
+                    "RTID(dark81@CurrentLevel)",
+                    "RTID(dark52@CurrentLevel)",
+                    "RTID(dark62@CurrentLevel)",
+                    "RTID(dark72@CurrentLevel)",
+                    "RTID(dark82@CurrentLevel)",
+                    "RTID(dark53@CurrentLevel)",
+                    "RTID(dark63@CurrentLevel)",
+                    "RTID(dark73@CurrentLevel)",
+                    "RTID(dark83@CurrentLevel)",
+                    "RTID(dark54@CurrentLevel)",
+                    "RTID(dark64@CurrentLevel)",
+                    "RTID(dark74@CurrentLevel)",
+                    "RTID(dark84@CurrentLevel)",
+                    "RTID(dark55@CurrentLevel)",
+                    "RTID(dark65@CurrentLevel)",
+                    "RTID(dark75@CurrentLevel)",
+                    "RTID(dark85@CurrentLevel)",
+                    "RTID(beach51@CurrentLevel)",
+                    "RTID(beach61@CurrentLevel)",
+                    "RTID(beach71@CurrentLevel)",
+                    "RTID(beach81@CurrentLevel)",
+                    "RTID(beach52@CurrentLevel)",
+                    "RTID(beach62@CurrentLevel)",
+                    "RTID(beach72@CurrentLevel)",
+                    "RTID(beach82@CurrentLevel)",
+                    "RTID(beach53@CurrentLevel)",
+                    "RTID(beach63@CurrentLevel)",
+                    "RTID(beach73@CurrentLevel)",
+                    "RTID(beach83@CurrentLevel)",
+                    "RTID(beach54@CurrentLevel)",
+                    "RTID(beach64@CurrentLevel)",
+                    "RTID(beach74@CurrentLevel)",
+                    "RTID(beach84@CurrentLevel)",
+                    "RTID(beach55@CurrentLevel)",
+                    "RTID(beach65@CurrentLevel)",
+                    "RTID(beach75@CurrentLevel)",
+                    "RTID(beach85@CurrentLevel)",
+                    "RTID(iceage51@CurrentLevel)",
+                    "RTID(iceage61@CurrentLevel)",
+                    "RTID(iceage71@CurrentLevel)",
+                    "RTID(iceage81@CurrentLevel)",
+                    "RTID(iceage52@CurrentLevel)",
+                    "RTID(iceage62@CurrentLevel)",
+                    "RTID(iceage72@CurrentLevel)",
+                    "RTID(iceage82@CurrentLevel)",
+                    "RTID(iceage53@CurrentLevel)",
+                    "RTID(iceage63@CurrentLevel)",
+                    "RTID(iceage73@CurrentLevel)",
+                    "RTID(iceage83@CurrentLevel)",
+                    "RTID(iceage54@CurrentLevel)",
+                    "RTID(iceage64@CurrentLevel)",
+                    "RTID(iceage74@CurrentLevel)",
+                    "RTID(iceage84@CurrentLevel)",
+                    "RTID(iceage55@CurrentLevel)",
+                    "RTID(iceage65@CurrentLevel)",
+                    "RTID(iceage75@CurrentLevel)",
+                    "RTID(iceage85@CurrentLevel)",
+                    "RTID(lostcity51@CurrentLevel)",
+                    "RTID(lostcity61@CurrentLevel)",
+                    "RTID(lostcity71@CurrentLevel)",
+                    "RTID(lostcity81@CurrentLevel)",
+                    "RTID(lostcity52@CurrentLevel)",
+                    "RTID(lostcity62@CurrentLevel)",
+                    "RTID(lostcity72@CurrentLevel)",
+                    "RTID(lostcity82@CurrentLevel)",
+                    "RTID(lostcity53@CurrentLevel)",
+                    "RTID(lostcity63@CurrentLevel)",
+                    "RTID(lostcity73@CurrentLevel)",
+                    "RTID(lostcity83@CurrentLevel)",
+                    "RTID(lostcity54@CurrentLevel)",
+                    "RTID(lostcity64@CurrentLevel)",
+                    "RTID(lostcity74@CurrentLevel)",
+                    "RTID(lostcity84@CurrentLevel)",
+                    "RTID(lostcity55@CurrentLevel)",
+                    "RTID(lostcity65@CurrentLevel)",
+                    "RTID(lostcity75@CurrentLevel)",
+                    "RTID(lostcity85@CurrentLevel)",
+                    "RTID(eighties51@CurrentLevel)",
+                    "RTID(eighties61@CurrentLevel)",
+                    "RTID(eighties71@CurrentLevel)",
+                    "RTID(eighties81@CurrentLevel)",
+                    "RTID(eighties52@CurrentLevel)",
+                    "RTID(eighties62@CurrentLevel)",
+                    "RTID(eighties72@CurrentLevel)",
+                    "RTID(eighties82@CurrentLevel)",
+                    "RTID(eighties53@CurrentLevel)",
+                    "RTID(eighties63@CurrentLevel)",
+                    "RTID(eighties73@CurrentLevel)",
+                    "RTID(eighties83@CurrentLevel)",
+                    "RTID(eighties54@CurrentLevel)",
+                    "RTID(eighties64@CurrentLevel)",
+                    "RTID(eighties74@CurrentLevel)",
+                    "RTID(eighties84@CurrentLevel)",
+                    "RTID(eighties55@CurrentLevel)",
+                    "RTID(eighties65@CurrentLevel)",
+                    "RTID(eighties75@CurrentLevel)",
+                    "RTID(eighties85@CurrentLevel)",
+                    "RTID(dino51@CurrentLevel)",
+                    "RTID(dino61@CurrentLevel)",
+                    "RTID(dino71@CurrentLevel)",
+                    "RTID(dino81@CurrentLevel)",
+                    "RTID(dino52@CurrentLevel)",
+                    "RTID(dino62@CurrentLevel)",
+                    "RTID(dino72@CurrentLevel)",
+                    "RTID(dino82@CurrentLevel)",
+                    "RTID(dino53@CurrentLevel)",
+                    "RTID(dino63@CurrentLevel)",
+                    "RTID(dino73@CurrentLevel)",
+                    "RTID(dino83@CurrentLevel)",
+                    "RTID(dino54@CurrentLevel)",
+                    "RTID(dino64@CurrentLevel)",
+                    "RTID(dino74@CurrentLevel)",
+                    "RTID(dino84@CurrentLevel)",
+                    "RTID(dino55@CurrentLevel)",
+                    "RTID(dino65@CurrentLevel)",
+                    "RTID(dino75@CurrentLevel)",
+                    "RTID(dino85@CurrentLevel)",
+                    "RTID(sky51@CurrentLevel)",
+                    "RTID(sky61@CurrentLevel)",
+                    "RTID(sky71@CurrentLevel)",
+                    "RTID(sky81@CurrentLevel)",
+                    "RTID(sky52@CurrentLevel)",
+                    "RTID(sky62@CurrentLevel)",
+                    "RTID(sky72@CurrentLevel)",
+                    "RTID(sky82@CurrentLevel)",
+                    "RTID(sky53@CurrentLevel)",
+                    "RTID(sky63@CurrentLevel)",
+                    "RTID(sky73@CurrentLevel)",
+                    "RTID(sky83@CurrentLevel)",
+                    "RTID(sky54@CurrentLevel)",
+                    "RTID(sky64@CurrentLevel)",
+                    "RTID(sky74@CurrentLevel)",
+                    "RTID(sky84@CurrentLevel)",
+                    "RTID(sky55@CurrentLevel)",
+                    "RTID(sky65@CurrentLevel)",
+                    "RTID(sky75@CurrentLevel)",
+                    "RTID(sky85@CurrentLevel)",
+                    "RTID(kongfu51@CurrentLevel)",
+                    "RTID(kongfu61@CurrentLevel)",
+                    "RTID(kongfu71@CurrentLevel)",
+                    "RTID(kongfu81@CurrentLevel)",
+                    "RTID(kongfu52@CurrentLevel)",
+                    "RTID(kongfu62@CurrentLevel)",
+                    "RTID(kongfu72@CurrentLevel)",
+                    "RTID(kongfu82@CurrentLevel)",
+                    "RTID(kongfu53@CurrentLevel)",
+                    "RTID(kongfu63@CurrentLevel)",
+                    "RTID(kongfu73@CurrentLevel)",
+                    "RTID(kongfu83@CurrentLevel)",
+                    "RTID(kongfu54@CurrentLevel)",
+                    "RTID(kongfu64@CurrentLevel)",
+                    "RTID(kongfu74@CurrentLevel)",
+                    "RTID(kongfu84@CurrentLevel)",
+                    "RTID(kongfu55@CurrentLevel)",
+                    "RTID(kongfu65@CurrentLevel)",
+                    "RTID(kongfu75@CurrentLevel)",
+                    "RTID(kongfu85@CurrentLevel)",
+                    "RTID(modern51@CurrentLevel)",
+                    "RTID(modern61@CurrentLevel)",
+                    "RTID(modern71@CurrentLevel)",
+                    "RTID(modern81@CurrentLevel)",
+                    "RTID(modern52@CurrentLevel)",
+                    "RTID(modern62@CurrentLevel)",
+                    "RTID(modern72@CurrentLevel)",
+                    "RTID(modern82@CurrentLevel)",
+                    "RTID(modern53@CurrentLevel)",
+                    "RTID(modern63@CurrentLevel)",
+                    "RTID(modern73@CurrentLevel)",
+                    "RTID(modern83@CurrentLevel)",
+                    "RTID(modern54@CurrentLevel)",
+                    "RTID(modern64@CurrentLevel)",
+                    "RTID(modern74@CurrentLevel)",
+                    "RTID(modern84@CurrentLevel)",
+                    "RTID(modern55@CurrentLevel)",
+                    "RTID(modern65@CurrentLevel)",
+                    "RTID(modern75@CurrentLevel)",
+                    "RTID(modern85@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Random2"
+            ],
+            "objclass": "RandomEventsProps",
+            "objdata": {
+                "EventCount": {
+                    "Min": 4,
+                    "Max": 4
+                },
+                "Events": [
+                    "RTID(egypt51@CurrentLevel)",
+                    "RTID(egypt61@CurrentLevel)",
+                    "RTID(egypt71@CurrentLevel)",
+                    "RTID(egypt81@CurrentLevel)",
+                    "RTID(egypt52@CurrentLevel)",
+                    "RTID(egypt62@CurrentLevel)",
+                    "RTID(egypt72@CurrentLevel)",
+                    "RTID(egypt82@CurrentLevel)",
+                    "RTID(egypt53@CurrentLevel)",
+                    "RTID(egypt63@CurrentLevel)",
+                    "RTID(egypt73@CurrentLevel)",
+                    "RTID(egypt83@CurrentLevel)",
+                    "RTID(egypt54@CurrentLevel)",
+                    "RTID(egypt64@CurrentLevel)",
+                    "RTID(egypt74@CurrentLevel)",
+                    "RTID(egypt84@CurrentLevel)",
+                    "RTID(egypt55@CurrentLevel)",
+                    "RTID(egypt65@CurrentLevel)",
+                    "RTID(egypt75@CurrentLevel)",
+                    "RTID(egypt85@CurrentLevel)",
+                    "RTID(pirate51@CurrentLevel)",
+                    "RTID(pirate61@CurrentLevel)",
+                    "RTID(pirate71@CurrentLevel)",
+                    "RTID(pirate81@CurrentLevel)",
+                    "RTID(pirate52@CurrentLevel)",
+                    "RTID(pirate62@CurrentLevel)",
+                    "RTID(pirate72@CurrentLevel)",
+                    "RTID(pirate82@CurrentLevel)",
+                    "RTID(pirate53@CurrentLevel)",
+                    "RTID(pirate63@CurrentLevel)",
+                    "RTID(pirate73@CurrentLevel)",
+                    "RTID(pirate83@CurrentLevel)",
+                    "RTID(pirate54@CurrentLevel)",
+                    "RTID(pirate64@CurrentLevel)",
+                    "RTID(pirate74@CurrentLevel)",
+                    "RTID(pirate84@CurrentLevel)",
+                    "RTID(pirate55@CurrentLevel)",
+                    "RTID(pirate65@CurrentLevel)",
+                    "RTID(pirate75@CurrentLevel)",
+                    "RTID(pirate85@CurrentLevel)",
+                    "RTID(west51@CurrentLevel)",
+                    "RTID(west61@CurrentLevel)",
+                    "RTID(west71@CurrentLevel)",
+                    "RTID(west81@CurrentLevel)",
+                    "RTID(west52@CurrentLevel)",
+                    "RTID(west62@CurrentLevel)",
+                    "RTID(west72@CurrentLevel)",
+                    "RTID(west82@CurrentLevel)",
+                    "RTID(west53@CurrentLevel)",
+                    "RTID(west63@CurrentLevel)",
+                    "RTID(west73@CurrentLevel)",
+                    "RTID(west83@CurrentLevel)",
+                    "RTID(west54@CurrentLevel)",
+                    "RTID(west64@CurrentLevel)",
+                    "RTID(west74@CurrentLevel)",
+                    "RTID(west84@CurrentLevel)",
+                    "RTID(west55@CurrentLevel)",
+                    "RTID(west65@CurrentLevel)",
+                    "RTID(west75@CurrentLevel)",
+                    "RTID(west85@CurrentLevel)",
+                    "RTID(future51@CurrentLevel)",
+                    "RTID(future61@CurrentLevel)",
+                    "RTID(future71@CurrentLevel)",
+                    "RTID(future81@CurrentLevel)",
+                    "RTID(future52@CurrentLevel)",
+                    "RTID(future62@CurrentLevel)",
+                    "RTID(future72@CurrentLevel)",
+                    "RTID(future82@CurrentLevel)",
+                    "RTID(future53@CurrentLevel)",
+                    "RTID(future63@CurrentLevel)",
+                    "RTID(future73@CurrentLevel)",
+                    "RTID(future83@CurrentLevel)",
+                    "RTID(future54@CurrentLevel)",
+                    "RTID(future64@CurrentLevel)",
+                    "RTID(future74@CurrentLevel)",
+                    "RTID(future84@CurrentLevel)",
+                    "RTID(future55@CurrentLevel)",
+                    "RTID(future65@CurrentLevel)",
+                    "RTID(future75@CurrentLevel)",
+                    "RTID(future85@CurrentLevel)",
+                    "RTID(dark51@CurrentLevel)",
+                    "RTID(dark61@CurrentLevel)",
+                    "RTID(dark71@CurrentLevel)",
+                    "RTID(dark81@CurrentLevel)",
+                    "RTID(dark52@CurrentLevel)",
+                    "RTID(dark62@CurrentLevel)",
+                    "RTID(dark72@CurrentLevel)",
+                    "RTID(dark82@CurrentLevel)",
+                    "RTID(dark53@CurrentLevel)",
+                    "RTID(dark63@CurrentLevel)",
+                    "RTID(dark73@CurrentLevel)",
+                    "RTID(dark83@CurrentLevel)",
+                    "RTID(dark54@CurrentLevel)",
+                    "RTID(dark64@CurrentLevel)",
+                    "RTID(dark74@CurrentLevel)",
+                    "RTID(dark84@CurrentLevel)",
+                    "RTID(dark55@CurrentLevel)",
+                    "RTID(dark65@CurrentLevel)",
+                    "RTID(dark75@CurrentLevel)",
+                    "RTID(dark85@CurrentLevel)",
+                    "RTID(beach51@CurrentLevel)",
+                    "RTID(beach61@CurrentLevel)",
+                    "RTID(beach71@CurrentLevel)",
+                    "RTID(beach81@CurrentLevel)",
+                    "RTID(beach52@CurrentLevel)",
+                    "RTID(beach62@CurrentLevel)",
+                    "RTID(beach72@CurrentLevel)",
+                    "RTID(beach82@CurrentLevel)",
+                    "RTID(beach53@CurrentLevel)",
+                    "RTID(beach63@CurrentLevel)",
+                    "RTID(beach73@CurrentLevel)",
+                    "RTID(beach83@CurrentLevel)",
+                    "RTID(beach54@CurrentLevel)",
+                    "RTID(beach64@CurrentLevel)",
+                    "RTID(beach74@CurrentLevel)",
+                    "RTID(beach84@CurrentLevel)",
+                    "RTID(beach55@CurrentLevel)",
+                    "RTID(beach65@CurrentLevel)",
+                    "RTID(beach75@CurrentLevel)",
+                    "RTID(beach85@CurrentLevel)",
+                    "RTID(iceage51@CurrentLevel)",
+                    "RTID(iceage61@CurrentLevel)",
+                    "RTID(iceage71@CurrentLevel)",
+                    "RTID(iceage81@CurrentLevel)",
+                    "RTID(iceage52@CurrentLevel)",
+                    "RTID(iceage62@CurrentLevel)",
+                    "RTID(iceage72@CurrentLevel)",
+                    "RTID(iceage82@CurrentLevel)",
+                    "RTID(iceage53@CurrentLevel)",
+                    "RTID(iceage63@CurrentLevel)",
+                    "RTID(iceage73@CurrentLevel)",
+                    "RTID(iceage83@CurrentLevel)",
+                    "RTID(iceage54@CurrentLevel)",
+                    "RTID(iceage64@CurrentLevel)",
+                    "RTID(iceage74@CurrentLevel)",
+                    "RTID(iceage84@CurrentLevel)",
+                    "RTID(iceage55@CurrentLevel)",
+                    "RTID(iceage65@CurrentLevel)",
+                    "RTID(iceage75@CurrentLevel)",
+                    "RTID(iceage85@CurrentLevel)",
+                    "RTID(lostcity51@CurrentLevel)",
+                    "RTID(lostcity61@CurrentLevel)",
+                    "RTID(lostcity71@CurrentLevel)",
+                    "RTID(lostcity81@CurrentLevel)",
+                    "RTID(lostcity52@CurrentLevel)",
+                    "RTID(lostcity62@CurrentLevel)",
+                    "RTID(lostcity72@CurrentLevel)",
+                    "RTID(lostcity82@CurrentLevel)",
+                    "RTID(lostcity53@CurrentLevel)",
+                    "RTID(lostcity63@CurrentLevel)",
+                    "RTID(lostcity73@CurrentLevel)",
+                    "RTID(lostcity83@CurrentLevel)",
+                    "RTID(lostcity54@CurrentLevel)",
+                    "RTID(lostcity64@CurrentLevel)",
+                    "RTID(lostcity74@CurrentLevel)",
+                    "RTID(lostcity84@CurrentLevel)",
+                    "RTID(lostcity55@CurrentLevel)",
+                    "RTID(lostcity65@CurrentLevel)",
+                    "RTID(lostcity75@CurrentLevel)",
+                    "RTID(lostcity85@CurrentLevel)",
+                    "RTID(eighties51@CurrentLevel)",
+                    "RTID(eighties61@CurrentLevel)",
+                    "RTID(eighties71@CurrentLevel)",
+                    "RTID(eighties81@CurrentLevel)",
+                    "RTID(eighties52@CurrentLevel)",
+                    "RTID(eighties62@CurrentLevel)",
+                    "RTID(eighties72@CurrentLevel)",
+                    "RTID(eighties82@CurrentLevel)",
+                    "RTID(eighties53@CurrentLevel)",
+                    "RTID(eighties63@CurrentLevel)",
+                    "RTID(eighties73@CurrentLevel)",
+                    "RTID(eighties83@CurrentLevel)",
+                    "RTID(eighties54@CurrentLevel)",
+                    "RTID(eighties64@CurrentLevel)",
+                    "RTID(eighties74@CurrentLevel)",
+                    "RTID(eighties84@CurrentLevel)",
+                    "RTID(eighties55@CurrentLevel)",
+                    "RTID(eighties65@CurrentLevel)",
+                    "RTID(eighties75@CurrentLevel)",
+                    "RTID(eighties85@CurrentLevel)",
+                    "RTID(dino51@CurrentLevel)",
+                    "RTID(dino61@CurrentLevel)",
+                    "RTID(dino71@CurrentLevel)",
+                    "RTID(dino81@CurrentLevel)",
+                    "RTID(dino52@CurrentLevel)",
+                    "RTID(dino62@CurrentLevel)",
+                    "RTID(dino72@CurrentLevel)",
+                    "RTID(dino82@CurrentLevel)",
+                    "RTID(dino53@CurrentLevel)",
+                    "RTID(dino63@CurrentLevel)",
+                    "RTID(dino73@CurrentLevel)",
+                    "RTID(dino83@CurrentLevel)",
+                    "RTID(dino54@CurrentLevel)",
+                    "RTID(dino64@CurrentLevel)",
+                    "RTID(dino74@CurrentLevel)",
+                    "RTID(dino84@CurrentLevel)",
+                    "RTID(dino55@CurrentLevel)",
+                    "RTID(dino65@CurrentLevel)",
+                    "RTID(dino75@CurrentLevel)",
+                    "RTID(dino85@CurrentLevel)",
+                    "RTID(sky51@CurrentLevel)",
+                    "RTID(sky61@CurrentLevel)",
+                    "RTID(sky71@CurrentLevel)",
+                    "RTID(sky81@CurrentLevel)",
+                    "RTID(sky52@CurrentLevel)",
+                    "RTID(sky62@CurrentLevel)",
+                    "RTID(sky72@CurrentLevel)",
+                    "RTID(sky82@CurrentLevel)",
+                    "RTID(sky53@CurrentLevel)",
+                    "RTID(sky63@CurrentLevel)",
+                    "RTID(sky73@CurrentLevel)",
+                    "RTID(sky83@CurrentLevel)",
+                    "RTID(sky54@CurrentLevel)",
+                    "RTID(sky64@CurrentLevel)",
+                    "RTID(sky74@CurrentLevel)",
+                    "RTID(sky84@CurrentLevel)",
+                    "RTID(sky55@CurrentLevel)",
+                    "RTID(sky65@CurrentLevel)",
+                    "RTID(sky75@CurrentLevel)",
+                    "RTID(sky85@CurrentLevel)",
+                    "RTID(kongfu51@CurrentLevel)",
+                    "RTID(kongfu61@CurrentLevel)",
+                    "RTID(kongfu71@CurrentLevel)",
+                    "RTID(kongfu81@CurrentLevel)",
+                    "RTID(kongfu52@CurrentLevel)",
+                    "RTID(kongfu62@CurrentLevel)",
+                    "RTID(kongfu72@CurrentLevel)",
+                    "RTID(kongfu82@CurrentLevel)",
+                    "RTID(kongfu53@CurrentLevel)",
+                    "RTID(kongfu63@CurrentLevel)",
+                    "RTID(kongfu73@CurrentLevel)",
+                    "RTID(kongfu83@CurrentLevel)",
+                    "RTID(kongfu54@CurrentLevel)",
+                    "RTID(kongfu64@CurrentLevel)",
+                    "RTID(kongfu74@CurrentLevel)",
+                    "RTID(kongfu84@CurrentLevel)",
+                    "RTID(kongfu55@CurrentLevel)",
+                    "RTID(kongfu65@CurrentLevel)",
+                    "RTID(kongfu75@CurrentLevel)",
+                    "RTID(kongfu85@CurrentLevel)",
+                    "RTID(modern51@CurrentLevel)",
+                    "RTID(modern61@CurrentLevel)",
+                    "RTID(modern71@CurrentLevel)",
+                    "RTID(modern81@CurrentLevel)",
+                    "RTID(modern52@CurrentLevel)",
+                    "RTID(modern62@CurrentLevel)",
+                    "RTID(modern72@CurrentLevel)",
+                    "RTID(modern82@CurrentLevel)",
+                    "RTID(modern53@CurrentLevel)",
+                    "RTID(modern63@CurrentLevel)",
+                    "RTID(modern73@CurrentLevel)",
+                    "RTID(modern83@CurrentLevel)",
+                    "RTID(modern54@CurrentLevel)",
+                    "RTID(modern64@CurrentLevel)",
+                    "RTID(modern74@CurrentLevel)",
+                    "RTID(modern84@CurrentLevel)",
+                    "RTID(modern55@CurrentLevel)",
+                    "RTID(modern65@CurrentLevel)",
+                    "RTID(modern75@CurrentLevel)",
+                    "RTID(modern85@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_egypt2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_egypt2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_pirate2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_pirate2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_west2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_west2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_future2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_future2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_dark2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_dark2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_beach2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_beach2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_iceage2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_iceage2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_lostcity2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_lostcity2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_eighties2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_eighties2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_dino2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_dino2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_sky2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_sky2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_kongfu2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_kongfu2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalType",
+            "aliases": [
+                "dangerroom_modern2"
+            ],
+            "objdata": {
+                "Properties": "RTID(dangerroom_modern2@CurrentLevel)"
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_egypt2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "egypt",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "pharaoh"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "explorer"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "explorer_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "pharaoh"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_pirate2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "pirate",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "pelican"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "pirate_captain"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "pelican"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "barrelroller"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_west2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "west",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "piano"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "chicken_farmer"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "west_bull_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "piano"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_future2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "future",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "football_mech"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "mech_cone"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "future_jetpack_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "football_mech"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_dark2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "dark",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dark_juggler"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dark_wizard_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dark_juggler"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dark_wizard_veteran"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_beach2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "beach",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "beach_octopus"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "beach_surfer_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "beach_surfer_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "beach_octopus"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_iceage2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "iceage",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "iceage_hunter_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "iceage_weaselhoarder"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "iceage_dodo"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "iceage_weaselhoarder"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_lostcity2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "lostcity",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "lostcity_excavator"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "lostcity_excavator"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "lostcity_jane"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "lostcity_crystalskull"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_eighties2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "eighties",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "eighties_mc"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "eighties_breakdancer"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "eighties_punk_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "eighties_boombox"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_dino2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "dino",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dino_armor3"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dino_bully_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dino_bully_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "dino_armor4"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_sky2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "sky",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "sky_arbiterx"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "sky_twin"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "sky_electric"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "sky_electric"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_kongfu2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "kongfu",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "abbot_3section_staff"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "abbot_torch"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "abbot_fan"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "abbot_imp"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "PortalProps",
+            "aliases": [
+                "dangerroom_modern2"
+            ],
+            "objdata": {
+                "TimeBeforeFirst": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "TimeBetween": {
+                    "Min": 5,
+                    "Max": 6
+                },
+                "World": "modern",
+                "ZombieTypesToSpawn": [
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "zomboni"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "modern_allstar"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "newspaper_veteran"
+                    },
+                    {
+                        "Weight": 1,
+                        "ZombieTypeName": "zomboni"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "egypt51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "egypt85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_egypt2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "pirate85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_pirate2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "west85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_west2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "future85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_future2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dark85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dark2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "beach85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_beach2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "iceage85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_iceage2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "lostcity85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_lostcity2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "eighties85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_eighties2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "dino85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_dino2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "sky85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_sky2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "kongfu85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_kongfu2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern51"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern61"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern71"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern81"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 0,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern52"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern62"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern72"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern82"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 1,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern53"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern63"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern73"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern83"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 2,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern54"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern64"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern74"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern84"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 3,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern55"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 5,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern65"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 6,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern75"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 7,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        },
+        {
+            "aliases": [
+                "modern85"
+            ],
+            "objclass": "SpawnModernPortalsWaveActionProps",
+            "objdata": {
+                "PortalColumn": 8,
+                "PortalRow": 4,
+                "PortalType": "dangerroom_modern2",
+                "SpawnEffectAnimID": "",
+                "SpawnSoundID": ""
+            }
+        }
+    ],
+    "version": 1
+}

@@ -1,0 +1,719 @@
+{
+  "#comment": "节假日串烧-第5天",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 5,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "NameMultiLanguage": 
+        {
+          "en": "Holiday Medley-day1",
+          "zh": "节假日串烧-第1天"
+        },
+        "DescriptionMultiLanguage": {
+          "en": "<PLAYERNAME>'s Holiday Medley travel!",
+          "zh": "<PLAYERNAME>的节假日串烧之旅！"
+        },
+        "StartingSun": 100,
+        "StageModule": "RTID(PaddysStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)"
+        ],
+        "WrittenBy": "大帝de眼泪"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(SunProduced@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SunProduced"
+      ],
+      "objclass": "StarChallengeSunProducedProps",
+      "objdata": {
+        "TargetSun": 12000
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "CardDecks": {
+          "Challenging": [
+            {
+              "Name": {
+                "en": "RADIANT",
+                "zh": "光芒万丈"
+              },
+              "Plants": [
+                "sunflower",
+                "goldbloom",
+                "imitater",
+                "solartomato",
+                "shinevine",
+                "wallnut",
+                "plantern"
+              ],
+              "Leader": 0,
+              "HugeWaveGem": 3
+            },
+            {
+              "Name": {
+                "en": "Stalling tactics",
+                "zh": "拖延战术"
+              },
+              "Plants": [
+                "torchwood",
+                "solartomato",
+                "goldleaf"
+              ],
+              "Leader": 0,
+              "HugeWaveGem": 3
+            }
+          ]
+        },
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(stpatrick@ZombieTypes)"
+            ],
+            "StartingPoints": 100,
+            "PointIncrementPerWave": 25
+          },
+          {
+            "PointIncrementPerWave": 50,
+            "ZombiePool": [
+              "RTID(stpatrick@ZombieTypes)"
+            ],
+            "StartingWave": 5,
+            "StartingPoints": 100
+          },
+          {
+            "StartingWave": 5,
+            "ZombiePool": [
+              "RTID(stpatrick@ZombieTypes)"
+            ],
+            "StartingPoints": 150,
+            "PointIncrementPerWave": 50
+          },
+          {
+            "StartingWave": 5,
+            "PointIncrementPerWave": 50,
+            "ZombiePool": [
+              "RTID(stpatrick@ZombieTypes)"
+            ],
+            "StartingPoints": 200
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 12,
+        "WaveCount": 12,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "2"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "TIRED",
+            "Lines": {
+              "zh": "咦？我记得刚刚前院不是情人节的布置吗？",
+              "en": "Huh? I thought the front yard was decorated for Valentine's Day just now？"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "这恐怕会和僵尸博士有关。",
+              "en": "This must have something to do with Dr. Zomboss."
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "啊哈！是我没错！我想过什么节就过什么节，想放什么僵尸就放什么僵尸！",
+              "en": "Aha! Guilty as charged! I celebrate whatever holiday I want, and I send whatever zombies I want!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "顺带一提，圣帕特里克节为了更好收集幸运草，特地没有放割草机！",
+              "en": "By the way, for St. Paddy's Day, I specially left out the lawnmowers so you can collect more four-leaf clovers!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "哼哼，看你还能撑多久！",
+              "en": "Hehe, let's see how long you can last!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_EXIT",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "哦，这很不妙，伙计。我们得赶紧行动起来！",
+              "en": "Oh man, this is bad. We need to get moving, now!"
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "zh": ""
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative1"
+      ]
+    }
+  ]
+}

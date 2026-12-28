@@ -1,0 +1,384 @@
+{
+  "#comment": "SandboxLostCity",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "CompletionAchievement": "lost_and_found",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "FirstOutroNarrative": "EditorFirstOutroNarrative",
+        "ForceToWorldMap": true,
+        "LevelNumber": 42,
+        "LoadDefaultMusic": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "MusicType": "MiniGame_A",
+        "NormalPresentTable": "egypt_normal_01",
+        "RepeatPlayForceToWorldMap": true,
+        "ShinyPresentTable": "egypt_shiny_01",
+        "VictoryModule": "RTID(ZombossVictoryOutro@LevelModules)",
+        "Name": "[LOSTCITY_LEVEL_NAME]",
+        "Description": "[PLAYERS_TRIP_TO_LOSTCITY]",
+        "StageModule": "RTID(LostCityNightStage@LevelModules)",
+        "Modules": [
+          "RTID(ZombossIntro@LevelModules)",
+          "RTID(ZombossBattle@CurrentLevel)",
+          "RTID(TheAutoCollect@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(LostCityTrapTileGroups@CurrentLevel)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(InitialGridItems@CurrentLevel)"
+        ],
+        "WrittenBy": "大帝de眼泪"
+      }
+    },
+    {
+      "objclass": "AutoCollectProperties",
+      "aliases": [
+        "TheAutoCollect"
+      ],
+      "objdata": {
+        "AutoCollectList": [
+          "sun"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LostCityTrapTileGroups"
+      ],
+      "objclass": "TrapTileProperties",
+      "objdata": {
+        "TrapTiles": [
+          {
+            "Group": "flame",
+            "Location": {
+              "mX": 8,
+              "mY": 0
+            },
+            "RecoverDelay": 7.5
+          },
+          {
+            "Group": "flame",
+            "Location": {
+              "mX": 8,
+              "mY": 1
+            },
+            "RecoverDelay": 7.5
+          },
+          {
+            "Group": "flame",
+            "Location": {
+              "mX": 8,
+              "mY": 2
+            },
+            "RecoverDelay": 7.5
+          },
+          {
+            "Group": "flame",
+            "Location": {
+              "mX": 8,
+              "mY": 3
+            },
+            "RecoverDelay": 7.5
+          },
+          {
+            "Group": "flame",
+            "Location": {
+              "mX": 8,
+              "mY": 4
+            },
+            "RecoverDelay": 7.5
+          },
+          {
+            "Group": "thunder",
+            "Location": {
+              "mX": 3,
+              "mY": 2
+            },
+            "RecoverDelay": 35
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ZombossBattle"
+      ],
+      "objclass": "ZombossBattleModuleProperties",
+      "objdata": {
+        "ReservedColumnCount": 2,
+        "ZombossDeathColumn": 5,
+        "ZombossDeathRow": 3,
+        "ZombossMechType": "zombossmech_lostcity2",
+        "ZombossSpawnGridPosition": {
+          "mX": 6,
+          "mY": 3
+        }
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "Delay": 3,
+            "MaxPackets": 0
+          },
+          {
+            "Delay": 6,
+            "MaxPackets": 2
+          },
+          {
+            "Delay": 9,
+            "MaxPackets": 4
+          },
+          {
+            "Delay": 12,
+            "MaxPackets": 6
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "MaxDelivered": 8,
+            "MaxCountCooldownSeconds": 10,
+            "Weight": 40,
+            "PlantType": "goldleaf"
+          },
+          {
+            "Weight": 20,
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "PlantType": "bowlingbulb"
+          },
+          {
+            "Weight": 20,
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "PlantType": "repeater"
+          },
+          {
+            "Weight": 40,
+            "MaxCount": 2,
+            "MaxCountCooldownSeconds": 15,
+            "PlantType": "lavaguava"
+          },
+          {
+            "Weight": 40,
+            "MaxCount": 6,
+            "MaxWeightFactor": 0,
+            "MaxCountCooldownSeconds": 10,
+            "PlantType": "snapdragon"
+          },
+          {
+            "Weight": 80,
+            "MaxCount": 2,
+            "MaxWeightFactor": 0,
+            "MaxCountCooldownSeconds": 10,
+            "PlantType": "homingthistle"
+          },
+          {
+            "Weight": 20,
+            "MaxCount": 1,
+            "MaxCountCooldownSeconds": 30,
+            "PlantType": "jalapeno"
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "Waves": []
+      }
+    },
+    {
+      "aliases": [
+        "InitialGridItems"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "boulder_trap_falling_backward"
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "goldtile"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "goldtile"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "goldtile"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "goldtile"
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "goldtile"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ],
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "I've found my results, and you can find the way out of this jungle as well...",
+              "zh": "我找到了我的结果，你也能找到了离开这片丛林的路......"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "But I'm afraid I won't let that second part happen.",
+              "zh": "但恐怕我不会让后半句话成真。"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "Although you making it this far was completely unexpected...",
+              "zh": "虽然你们能走到这完全出乎我的意料......"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "...But upgrading my Zombot Aerostatic Gondola is something I can do with a snap of my fingers!",
+              "zh": "......但升级我的云霄航行者是我可以随手完成的事情！"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "无论如何，你都无法阻止我的季节性统治！",
+              "en": "No matter what you do, you can't stop my seasonal domination!"
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "这是什么意思？",
+              "en": "What's that supposed to mean?"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "对一个将要永远迷失在丛林里的人而言，这没什么！",
+              "en": "That means nothing to one who will be lost in these woods forever！"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "啊哈哈哈哈哈哈哈！",
+              "en": "Mwaa~hahahahahahaha!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "aliases": [
+        "EditorFirstOutroNarrative"
+      ],
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "这不可能！！！",
+              "en": "THIS IS IMPOSSIBLE!!!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "不管你成功了多少次，我的研究始终完好无损！",
+              "en": "No matter how many times you've succeeded, my research remains completely intact!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "下次见面，我一定让你们乖乖交出你们的脑子！",
+              "en": "When we meet again, you'd better hand over your brains without a fight!"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

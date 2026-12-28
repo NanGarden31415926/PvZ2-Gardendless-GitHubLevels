@@ -1,0 +1,685 @@
+{
+    "#comment": "[FESTIVALS_LEVEL_NAME]",
+    "version": 1,
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "LevelNumber": 1,
+                "Loot": "RTID(NoLoot@LevelModules)",
+                "FirstIntroNarrative": "EditorFirstIntroNarrative",
+                "NameMultiLanguage": {
+                    "en": "Holiday Mashup - day 1",
+                    "zh": "节日串烧-第 1 幕"
+                },
+                "DescriptionMultiLanguage": {
+                    "en": "<PLAYERNAME>'s Holiday Mashup !",
+                    "zh": "<PLAYERNAME>的节日串烧之旅！"
+                },
+                "StartingSun": 100,
+                "StageModule": "RTID(FeastivusStage@CurrentLevel)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultSunDropper@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ModernMowers@LevelModules)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(ModPlants@CurrentLevel)"
+                ],
+                "WrittenBy": "Xiaoyao"
+            }
+        },
+        {
+            "aliases": [
+                "ModPlants"
+            ],
+            "objclass": "PlantModifierProperties",
+            "objdata": {
+                "HidePlantfood": true,
+                "SuppressParticle": true,
+                "List": [
+                    {
+                        "Type": "primalsunflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    },
+                    {
+                        "Type": "twinsunflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    },
+                    {
+                        "Type": "sunflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    },
+                    {
+                        "Type": "sunshroom",
+                        "NewObjdata": {
+                            "ProduceInterval_AtNight": 32,
+                            "ProduceIntervalAdditional_AtNight": 4
+                        }
+                    },
+                    {
+                        "Type": "moonflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "FeastivusStage"
+            ],
+            "objclass": "LawnType",
+            "objdata": {
+                "LawnBaseOn": "FeastivusStage",
+                "Properties": "RTID(FeastivusStage@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "FeastivusStage"
+            ],
+            "objclass": "LawnProperties",
+            "objdata": {
+                "Music": "Modern",
+                "IsAtNight": false
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "UnlockAll": true,
+                "PlantIncludeList": [
+                    "sunflower",
+                    "peashooter",
+                    "wallnut",
+                    "potatomine",
+                    "marigold",
+                    "cabbagepult",
+                    "bloomerang",
+                    "iceburg",
+                    "gravebuster",
+                    "bonkchoy",
+                    "kernelpult",
+                    "snapdragon",
+                    "spikeweed",
+                    "springbean",
+                    "threepeater",
+                    "splitpea",
+                    "chilibean",
+                    "lightningreed",
+                    "tallnut",
+                    "melonpult",
+                    "laser_bean",
+                    "citron",
+                    "empea",
+                    "holonut",
+                    "magnifyinggrass",
+                    "sunshroom",
+                    "puffshroom",
+                    "fumeshroom",
+                    "sunbean",
+                    "magnetshroom",
+                    "lilypad",
+                    "tanglekelp",
+                    "bowlingbulb",
+                    "guacodile",
+                    "seashroom",
+                    "hotpotato",
+                    "pepperpult",
+                    "chardguard",
+                    "stunion",
+                    "xshot",
+                    "redstinger",
+                    "akee",
+                    "endurian",
+                    "stallia",
+                    "goldleaf",
+                    "firegourd",
+                    "snowpea",
+                    "bambooshoot",
+                    "turnip",
+                    "lychee",
+                    "phatbeet",
+                    "celerystalker",
+                    "garlic",
+                    "sporeshroom",
+                    "intensivecarrot",
+                    "primalpeashooter",
+                    "primalwallnut",
+                    "perfumeshroom",
+                    "primalsunflower",
+                    "primalpotatomine",
+                    "skyshooter",
+                    "pineapple",
+                    "anthurium",
+                    "loquat",
+                    "bulbkekengi",
+                    "moonflower",
+                    "nightshade",
+                    "shadowshroom",
+                    "dusklobber",
+                    "grimrose"
+                ],
+                "OverrideSeedSlotsCount": 6,
+                "SelectionMethod": "chooser"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor4"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(feastivus_armor4@CurrentLevel)",
+                "ZombieBasedOn": "feastivus"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "feastivus_armor4"
+            ],
+            "objdata": {
+                "StartingArmors": [
+                    "modern_armor4"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {
+                        "StartingWave": 4,
+                        "StartingPoints": 200,
+                        "PointIncrementPerWave": 100,
+                        "ZombiePool": [
+                            "RTID(feastivus_armor1@ZombieTypes)",
+                            "RTID(feastivus_armor2@ZombieTypes)"
+                        ]
+                    },
+                    {
+                        "StartingWave": 3,
+                        "StartingPoints": 400,
+                        "PointIncrementPerWave": 200,
+                        "ZombiePool": [
+                            "RTID(feastivus_armor1@ZombieTypes)",
+                            "RTID(feastivus_armor2@ZombieTypes)"
+                        ]
+                    }
+                ],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "MinNextWaveHealthPercentage": 0.8,
+                "MaxNextWaveHealthPercentage": 0.85,
+                "FlagWaveInterval": 10,
+                "WaveCount": 10,
+                "WaveSpendingPointIncrement": 10,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "4"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor4@CurrentLevel)",
+                        "Row": "4"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(feastivus_armor2@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "NarrativeProperties",
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER",
+                        "Lines": {
+                            "zh": ""
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "EXCITED",
+                        "Lines": {
+                            "zh": "潘妮，我们现在在哪里？",
+                            "en": "Penny! Where are we now?!"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "数据显示，我们正处于节日世界，这个世界似乎是由各种节日构成的。",
+                            "en": "According to my data, we are currently in the Holiday World. It appears to be made up of every holiday at once."
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SHOUT",
+                        "Lines": {
+                            "zh": "哇哦，那我们可以好好的庆祝各种节日了！",
+                            "en": "Whoa! Then we can celebrate EVERY holiday! Woo-hoo!"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "请等一下，戴夫同学...",
+                            "en": "Wait a moment, Dave..."
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "...在那之前我们有更重要的事要做！",
+                            "en": "...But first, we have something far more important to take care of!"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "看看房子的右边，一大群圣诞节僵尸正在靠近！",
+                            "en": "Look to the right of the house! A massive horde of Christmas zombies is approaching!"
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "我们得尽快建立防线！",
+                            "en": "We need to set up our defenses ASAP!"
+                        }
+                    }
+                ]
+            },
+            "aliases": [
+                "EditorFirstIntroNarrative"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1479 @@
+{
+  "#comment": "春节-第8晚",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "LevelNumber": 1,
+        "Loot": "RTID(NoLoot@LevelModules)",
+        "NameMultiLanguage": {
+          "zh": "春节-第8晚",
+          "en": "Spring Festival-Night 8"
+        },
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "Description": "[PLAYERS_HOUSE]",
+        "StartingSun": 50,
+        "StageModule": "RTID(LunarStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(KongfuMowers@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)"
+        ],
+        "WrittenBy": "fakeman"
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "PlantExcludeList": [
+          "blover",
+          "umbrellaleaf",
+          "inferno"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 8,
+        "WaveCount": 16,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave2_1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Wave7Warning0@CurrentLevel)",
+            "RTID(Wave7GroundSpawnEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)",
+            "RTID(Wave10GroundSpawnEvent0@CurrentLevel)",
+            "RTID(Wave10Warning0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave15@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave16Warning0@CurrentLevel)",
+            "RTID(Wave16@CurrentLevel)",
+            "RTID(Wave16GroundSpawnEvent0@CurrentLevel)"
+          ]
+        ],
+        "ZombieCountdownFirstWaveSecs": 7
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": "",
+              "en": ""
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": "",
+              "en": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "我看到远处又有几名新僵尸。他们是来给我们拜年的吗？",
+              "en": "I see some more new zombies in the distance. Are they here to wish us a Happy New Year?"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "并不是。这些僵尸擅长杂技，现在他们似乎也要为我们带来一场表演。",
+              "en": "Not exactly. These zombies are skilled acrobats, and now it seems they're going to put on a show for us."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "只要找到正确的应对方法，他们就会自行离开。",
+              "en": "As long as we find the right way to deal with them, they'll leave on their own."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "不过，他们似乎饿坏了。",
+              "en": "However, they seem to be starving."
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cannon_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(cannon_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "cannon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cannon_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 200,
+        "IgnoredInWaves": true,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeGrabbedByPtero": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 60000,
+        "ImpType": "lunar",
+        "NormalDeathWhenMowed": true,
+        "TimeBefore": 1,
+        "TimeBeforeAdditional": 0,
+        "ShootInterval": 7.5,
+        "ShootIntervalAdditional": 0.5,
+        "MaxImpCount": 0,
+        "MaxImpCountAdditional": 0,
+        "ExplodeImpCount": 3,
+        "ExplodeImpCountAdditional": 0,
+        "IgnoredByThymeWarp": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 0,
+        "Weight": 0,
+        "HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)",
+        "ShootColumns": [
+          5,
+          4
+        ],
+        "ExplodeColumns": [
+          6,
+          5
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cannon_local_2"
+      ],
+      "objdata": {
+        "Properties": "RTID(cannon_local_2_props@CurrentLevel)",
+        "ZombieBasedOn": "cannon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cannon_local_2_props"
+      ],
+      "objdata": {
+        "SunCost": 200,
+        "IgnoredInWaves": true,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeGrabbedByPtero": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 60000,
+        "ImpType": "lunar_armor1",
+        "NormalDeathWhenMowed": true,
+        "TimeBefore": 1,
+        "TimeBeforeAdditional": 0,
+        "ShootInterval": 7.5,
+        "ShootIntervalAdditional": 0.5,
+        "MaxImpCount": 0,
+        "MaxImpCountAdditional": 0,
+        "ExplodeImpCount": 2,
+        "ExplodeImpCountAdditional": 0,
+        "IgnoredByThymeWarp": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 0,
+        "Weight": 0,
+        "HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)",
+        "ShootColumns": [
+          5,
+          4
+        ],
+        "ExplodeColumns": [
+          5,
+          4
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cannon_local_3"
+      ],
+      "objdata": {
+        "Properties": "RTID(cannon_local_3_props@CurrentLevel)",
+        "ZombieBasedOn": "cannon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cannon_local_3_props"
+      ],
+      "objdata": {
+        "SunCost": 200,
+        "IgnoredInWaves": true,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeGrabbedByPtero": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 60000,
+        "ImpType": "lunar_armor2",
+        "NormalDeathWhenMowed": true,
+        "TimeBefore": 1,
+        "TimeBeforeAdditional": 0,
+        "ShootInterval": 7.5,
+        "ShootIntervalAdditional": 0.5,
+        "MaxImpCount": 0,
+        "MaxImpCountAdditional": 0,
+        "ExplodeImpCount": 5,
+        "ExplodeImpCountAdditional": 0,
+        "IgnoredByThymeWarp": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 0,
+        "Weight": 0,
+        "HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)",
+        "ShootColumns": [
+          5,
+          4
+        ],
+        "ExplodeColumns": [
+          5
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "cannon_local_4"
+      ],
+      "objdata": {
+        "Properties": "RTID(cannon_local_4_props@CurrentLevel)",
+        "ZombieBasedOn": "cannon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "cannon_local_4_props"
+      ],
+      "objdata": {
+        "SunCost": 200,
+        "IgnoredInWaves": true,
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeHypnotizedByProjectiles": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeGrabbedByPtero": true,
+        "ImmuneToSweetPotato": true,
+        "ImmuneToShrinkingViolet": true,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "WalkSPS": 0.185,
+        "EatDPS": 100,
+        "Toughness": 60000,
+        "ImpType": "dark_juggler_local_1",
+        "NormalDeathWhenMowed": true,
+        "TimeBefore": 1,
+        "TimeBeforeAdditional": 0,
+        "ShootInterval": 7.5,
+        "ShootIntervalAdditional": 0.5,
+        "MaxImpCount": 0,
+        "MaxImpCountAdditional": 0,
+        "ExplodeImpCount": 1,
+        "ExplodeImpCountAdditional": 0,
+        "IgnoredByThymeWarp": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 0,
+        "Weight": 0,
+        "HitRect": "RTID(PirateCannonHitRect@RectangleProps)",
+        "AttackRect": "RTID(PirateCannonAttackRect@RectangleProps)",
+        "ShootColumns": [
+          5,
+          4
+        ],
+        "ExplodeColumns": [
+          5
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "2"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2_1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7Warning0"
+      ],
+      "objclass": "WaveWarningProps",
+      "objdata": {
+        "LabelR": 255,
+        "LabelG": 255,
+        "LabelB": 0,
+        "LabelAInit": 4,
+        "OutLineR": 255,
+        "OutLineG": 0,
+        "OutLineB": 0,
+        "String": "Festival Firework!",
+        "StringMultiLanguage": {
+          "en": "Festival Firework!",
+          "zh": "庆典烟花！"
+        },
+        "Sound": "HugeWave",
+        "LabelTargetScale": 0.5,
+        "LabelInitScale": 4,
+        "Duration": 3,
+        "InitTime": 0.33
+      }
+    },
+    {
+      "aliases": [
+        "Wave7GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 9,
+        "ColumnEnd": 9,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 9,
+        "ColumnEnd": 9,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_4@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10Warning0"
+      ],
+      "objclass": "WaveWarningProps",
+      "objdata": {
+        "LabelR": 255,
+        "LabelG": 255,
+        "LabelB": 0,
+        "LabelAInit": 4,
+        "OutLineR": 255,
+        "OutLineG": 0,
+        "OutLineB": 0,
+        "String": "Festival Firework!",
+        "StringMultiLanguage": {
+          "en": "Festival Firework!",
+          "zh": "庆典烟花！"
+        },
+        "Sound": "HugeWave",
+        "LabelTargetScale": 0.5,
+        "LabelInitScale": 4,
+        "Duration": 3,
+        "InitTime": 0.33
+      }
+    },
+    {
+      "aliases": [
+        "Wave15"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(lunar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16Warning0"
+      ],
+      "objclass": "WaveWarningProps",
+      "objdata": {
+        "LabelR": 255,
+        "LabelG": 255,
+        "LabelB": 0,
+        "LabelAInit": 4,
+        "OutLineR": 255,
+        "OutLineG": 0,
+        "OutLineB": 0,
+        "String": "Festival Firework!",
+        "StringMultiLanguage": {
+          "en": "Festival Firework!",
+          "zh": "庆典烟花！"
+        },
+        "Sound": "HugeWave",
+        "LabelTargetScale": 0.5,
+        "LabelInitScale": 4,
+        "Duration": 3,
+        "InitTime": 0.33
+      }
+    },
+    {
+      "aliases": [
+        "Wave16"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lunar_armor2@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lunar_armor1@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_juggler_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(modern_balloon_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave16GroundSpawnEvent0"
+      ],
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "objdata": {
+        "ColumnStart": 9,
+        "ColumnEnd": 9,
+        "RowStart": 0,
+        "RowEnd": 4,
+        "Zombies": [
+          {
+            "Type": "RTID(cannon_local_3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(cannon_local_1@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 5,
+            "GridY": 2,
+            "TypeName": "puffshroom"
+          },
+          {
+            "GridX": 4,
+            "GridY": 2,
+            "TypeName": "puffshroom"
+          },
+          {
+            "GridX": 4,
+            "GridY": 4,
+            "TypeName": "puffshroom"
+          },
+          {
+            "GridX": 4,
+            "GridY": 0,
+            "TypeName": "puffshroom"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "kongfu_rocket_imp_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(kongfu_rocket_imp_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "kongfu_rocket_imp"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "kongfu_rocket_imp_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 50,
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "WalkSPS": -0.3,
+        "WalkSpeedMultFlying": -2,
+        "EatDPS": 500,
+        "Toughness": 95,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "HitRect": "RTID(ImpHitRect@RectangleProps)",
+        "AttackRect": "RTID(ImpAttackRect@RectangleProps)",
+        "StartingArmors": [
+          "dino_armor1",
+          "kongfu_armor1"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_balloon_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(modern_balloon_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "modern_balloon"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "modern_balloon_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 125,
+        "ChooseToSpawnOnNonDeckRows": true,
+        "WalkSPS": -0.3,
+        "BalloonWalkSPS": 0.4,
+        "EatDPS": 500,
+        "Toughness": 650,
+        "BalloonToughness": 250,
+        "WavePointCost": 400,
+        "Weight": 3000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+        "HitRectWithBalloon": "RTID(BalloonHitRect@RectangleProps)",
+        "AttackRectWithBalloon": "RTID(BalloonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "dark_juggler_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(dark_juggler_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "dark_juggler"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "dark_juggler_local_1_props"
+      ],
+      "objdata": {
+        "SunCost": 150,
+        "WalkSPS": 0.2,
+        "EatDPS": 500,
+        "Toughness": 420,
+        "MoveSpeedMultiplierWhileJuggling": -20,
+        "RotateDuration": 5,
+        "WavePointCost": 650,
+        "Weight": 3500,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    }
+  ]
+}

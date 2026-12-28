@@ -1,0 +1,981 @@
+{
+    "#comment": "[FESTIVALS_LEVEL_NAME]",
+    "version": 1,
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "LevelNumber": 2,
+                "Loot": "RTID(NoLoot@LevelModules)",
+                "FirstIntroNarrative": "EditorFirstIntroNarrative",
+                "NameMultiLanguage": {
+                    "en": "Holiday Mashup - day 2",
+                    "zh": "节日串烧-第 2 幕"
+                },
+                "DescriptionMultiLanguage": {
+                    "en": "<PLAYERNAME>'s Holiday Mashup !",
+                    "zh": "<PLAYERNAME>的节日串烧之旅！"
+                },
+                "FirstRewardParam": "sapfling",
+                "FirstRewardType": "unlock_plant",
+                "StartingSun": 100,
+                "StageModule": "RTID(PaddysStage@CurrentLevel)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultSunDropper@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ModernMowers@LevelModules)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(ModPlants@CurrentLevel)"
+                ],
+                "WrittenBy": "Xiaoyao"
+            }
+        },
+        {
+            "aliases": [
+                "ModPlants"
+            ],
+            "objclass": "PlantModifierProperties",
+            "objdata": {
+                "HidePlantfood": true,
+                "SuppressParticle": true,
+                "List": [
+                    {
+                        "Type": "primalsunflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    },
+                    {
+                        "Type": "twinsunflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    },
+                    {
+                        "Type": "sunflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    },
+                    {
+                        "Type": "sunshroom",
+                        "NewObjdata": {
+                            "ProduceInterval_AtNight": 32,
+                            "ProduceIntervalAdditional_AtNight": 4
+                        }
+                    },
+                    {
+                        "Type": "moonflower",
+                        "NewObjdata": {
+                            "ProduceInterval": 32,
+                            "ProduceIntervalAdditional": 4
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "PaddysStage"
+            ],
+            "objclass": "LawnType",
+            "objdata": {
+                "LawnBaseOn": "PaddysStage",
+                "Properties": "RTID(PaddysStage@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "PaddysStage"
+            ],
+            "objclass": "LawnProperties",
+            "objdata": {
+                "Music": "Modern",
+                "IsAtNight": false
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "UnlockAll": true,
+                "PlantIncludeList": [
+                    "sunflower",
+                    "peashooter",
+                    "wallnut",
+                    "potatomine",
+                    "marigold",
+                    "cabbagepult",
+                    "bloomerang",
+                    "iceburg",
+                    "gravebuster",
+                    "bonkchoy",
+                    "kernelpult",
+                    "snapdragon",
+                    "spikeweed",
+                    "springbean",
+                    "threepeater",
+                    "splitpea",
+                    "chilibean",
+                    "lightningreed",
+                    "tallnut",
+                    "melonpult",
+                    "laser_bean",
+                    "citron",
+                    "empea",
+                    "holonut",
+                    "magnifyinggrass",
+                    "sunshroom",
+                    "puffshroom",
+                    "fumeshroom",
+                    "sunbean",
+                    "magnetshroom",
+                    "lilypad",
+                    "tanglekelp",
+                    "bowlingbulb",
+                    "guacodile",
+                    "seashroom",
+                    "hotpotato",
+                    "pepperpult",
+                    "chardguard",
+                    "stunion",
+                    "xshot",
+                    "redstinger",
+                    "akee",
+                    "endurian",
+                    "stallia",
+                    "goldleaf",
+                    "firegourd",
+                    "snowpea",
+                    "bambooshoot",
+                    "turnip",
+                    "lychee",
+                    "phatbeet",
+                    "celerystalker",
+                    "garlic",
+                    "sporeshroom",
+                    "intensivecarrot",
+                    "primalpeashooter",
+                    "primalwallnut",
+                    "perfumeshroom",
+                    "primalsunflower",
+                    "primalpotatomine",
+                    "skyshooter",
+                    "pineapple",
+                    "anthurium",
+                    "loquat",
+                    "bulbkekengi",
+                    "moonflower",
+                    "nightshade",
+                    "shadowshroom",
+                    "dusklobber",
+                    "grimrose"
+                ],
+                "OverrideSeedSlotsCount": 6,
+                "SelectionMethod": "chooser"
+            }
+        },
+        {
+            "aliases": [
+                "feastivus_armor4"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "Properties": "RTID(feastivus_armor4@CurrentLevel)",
+                "ZombieBasedOn": "feastivus"
+            }
+        },
+        {
+            "objclass": "ZombieProperties",
+            "aliases": [
+                "feastivus_armor4"
+            ],
+            "objdata": {
+                "StartingArmors": [
+                    "modern_armor4"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {
+                        "StartingWave": 4,
+                        "StartingPoints": 200,
+                        "PointIncrementPerWave": 100,
+                        "ZombiePool": [
+                            "RTID(stpatrick_armor1@ZombieTypes)",
+                            "RTID(stpatrick_dodo@ZombieTypes)",
+                            "RTID(stpatrick_armor2@ZombieTypes)"
+                        ]
+                    },
+                    {
+                        "StartingWave": 3,
+                        "StartingPoints": 400,
+                        "PointIncrementPerWave": 200,
+                        "ZombiePool": [
+                            "RTID(stpatrick_armor2@ZombieTypes)",
+                            "RTID(stpatrick_dodo@ZombieTypes)",
+                            "RTID(stpatrick_armor1@ZombieTypes)"
+                        ]
+                    }
+                ],
+                "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerProps"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "MinNextWaveHealthPercentage": 0.5,
+                "MaxNextWaveHealthPercentage": 0.65,
+                "FlagWaveInterval": 3,
+                "WaveCount": 12,
+                "WaveSpendingPointIncrement": 10,
+                "WaveSpendingPoints": 100,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)",
+                        "RTID(Wave3ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)",
+                        "RTID(Wave4StormEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)",
+                        "RTID(Wave6ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)",
+                        "RTID(Wave7StormEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)",
+                        "RTID(Wave9ParachuteRainEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)",
+                        "RTID(Wave10StormEvent0@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave11@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave12@CurrentLevel)",
+                        "RTID(Wave12ParachuteRainEvent0@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "4"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "4"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 1,
+                "ColumnStart": 1,
+                "GroupSize": 1,
+                "SpiderCount": 4,
+                "SpiderZombieName": "stpatrick_imp",
+                "TimeBeforeFullSpawn": 1,
+                "TimeBetweenGroups": 0.25,
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": 1.5,
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 2,
+                        "mY": 3,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 3,
+                        "mY": 1,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 4,
+                        "mY": 2,
+                        "Type": "stpatrick_imp"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4StormEvent0"
+            ],
+            "objclass": "StormZombieSpawnerProps",
+            "objdata": {
+                "ColumnStart": 3,
+                "ColumnEnd": 6,
+                "GroupSize": 2,
+                "TimeBetweenGroups": 1,
+                "Type": "snowstorm",
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 1,
+                "ColumnStart": 1,
+                "GroupSize": 1,
+                "SpiderCount": 4,
+                "SpiderZombieName": "stpatrick_imp",
+                "TimeBeforeFullSpawn": 1,
+                "TimeBetweenGroups": 0.25,
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": 1.5,
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 1,
+                        "mY": 3,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 4,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 2,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 0,
+                        "Type": "stpatrick_imp"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7StormEvent0"
+            ],
+            "objclass": "StormZombieSpawnerProps",
+            "objdata": {
+                "ColumnStart": 4,
+                "ColumnEnd": 6,
+                "GroupSize": 3,
+                "TimeBetweenGroups": 1,
+                "Type": "snowstorm",
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 1,
+                "ColumnStart": 1,
+                "GroupSize": 2,
+                "SpiderCount": 4,
+                "SpiderZombieName": "stpatrick_imp",
+                "TimeBeforeFullSpawn": 2,
+                "TimeBetweenGroups": 0.5,
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": 1.5,
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 2,
+                        "mY": 1,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 3,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 3,
+                        "mY": 0,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 3,
+                        "mY": 2,
+                        "Type": "stpatrick_imp"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10StormEvent0"
+            ],
+            "objclass": "StormZombieSpawnerProps",
+            "objdata": {
+                "ColumnStart": 3,
+                "ColumnEnd": 5,
+                "GroupSize": 4,
+                "TimeBetweenGroups": 1,
+                "Type": "snowstorm",
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave12ParachuteRainEvent0"
+            ],
+            "objclass": "ParachuteRainZombieSpawnerProps",
+            "objdata": {
+                "ColumnEnd": 1,
+                "ColumnStart": 1,
+                "GroupSize": 1,
+                "SpiderCount": 4,
+                "SpiderZombieName": "stpatrick_imp",
+                "TimeBeforeFullSpawn": 1,
+                "TimeBetweenGroups": 0.25,
+                "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+                "ZombieFallTime": 1.5,
+                "ZombiesToBringWith": [
+                    {
+                        "mX": 2,
+                        "mY": 3,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 4,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 1,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 0,
+                        "Type": "stpatrick_imp"
+                    },
+                    {
+                        "mX": 2,
+                        "mY": 2,
+                        "Type": "stpatrick_imp"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave11"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)",
+                        "Row": "5"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "1"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "3"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave12"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 2,
+                "Zombies": [
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "2"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "4"
+                    },
+                    {
+                        "Type": "RTID(stpatrick_dodo@ZombieTypes)",
+                        "Row": "5"
+                    }
+                ]
+            }
+        },
+        {
+            "objclass": "NarrativeProperties",
+            "objdata": {
+                "Flow": [
+                    {
+                        "Character": "crazydave",
+                        "Action": "NPC_ENTER"
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "NPC_ENTER",
+                        "Lines": {
+                            "zh": ""
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "EXCITED",
+                        "Lines": {
+                            "zh": "诶？！现在是圣帕特里克节吗？！",
+                            "en": "Huh?! Is it St. Patrick's Day?!"
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "没错，戴夫……僵尸们正忙着过圣帕特里克节呢……",
+                            "en": "That's right, Dave. The zombies are celebrating St. Patrick's Day..."
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "三叶草是他们最喜欢的东西之一……",
+                            "en": "Turns out clovers are one of their favorite things..."
+                        }
+                    },
+                    {
+                        "Character": "winnie",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "哦对了，那些小鬼还特别喜欢直接空降到你防线后面……",
+                            "en": "Oh, and the imps? They like to drop right behind your defenses..."
+                        }
+                    },
+                    {
+                        "Character": "crazydave",
+                        "Action": "SAY",
+                        "Lines": {
+                            "zh": "好家伙，那可太疯狂了！",
+                            "en": "Now THAT'S crazy!"
+                        }
+                    }
+                ]
+            },
+            "aliases": [
+                "EditorFirstIntroNarrative"
+            ]
+        }
+    ]
+}

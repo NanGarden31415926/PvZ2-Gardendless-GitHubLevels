@@ -1,0 +1,2425 @@
+{
+  "#comment": "Modern 16 - Gargantuar Battle",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "CompletionAchievement": "great_gargling_gargantuars",
+        "FirstIntroNarrative": "EditorFirstIntroNarrative",
+        "FirstRewardParam": "worldkey",
+        "FirstRewardType": "worldtrophy",
+        "ForceToWorldMap": true,
+        "LevelNumber": 16,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "MusicType": "MiniGame_A",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "NameMultiLanguage":{
+          "en": "Modern Day - Tomorrow night 16",
+          "zh": "现代时光 - 第 16 明夜"
+        },
+        "Description": "[PLAYERS_TRIP_TO_MODERN]",
+        "StageModule": "RTID(ModernNightStage@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(ChallengeModule@CurrentLevel)"
+        ],
+        "WrittenBy": "失重汤姆"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(BeatTheLevel@CurrentLevel)",
+            "RTID(SaveMowers@LevelModules)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_MODERN_FINALE]",
+        "DescriptiveName": "[STARCHALLENGE_EGYPT_FINALE_NAME]"
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "Delay": 7,
+            "MaxPackets": 0
+          },
+          {
+            "Delay": 12,
+            "MaxPackets": 2
+          },
+          {
+            "Delay": 15,
+            "MaxPackets": 4
+          },
+          {
+            "Delay": 118,
+            "MaxPackets": 8
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "Weight": 10,
+            "PlantType": "primalpotatomine"
+          },
+          {
+            "Weight": 30,
+            "PlantType": "wintermelon"
+          },
+          {
+            "Weight": 25,
+            "PlantType": "cantaloupe"
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {},
+          {},
+          {},
+          {
+            "StartingWave": 0,
+            "StartingPoints": 300,
+            "PointIncrementPerWave": 100,
+            "ZombiePool": [
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(modern_balloon@ZombieTypes)",
+              "RTID(catapult@ZombieTypes)"
+            ]
+          },
+          {
+            "StartingWave": 0,
+            "PointIncrementPerWave": 100,
+            "ZombiePool": [
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(modern_balloon@ZombieTypes)",
+              "RTID(catapult@ZombieTypes)"
+            ],
+            "StartingPoints": 300
+          },
+          {
+            "StartingWave": 0,
+            "PointIncrementPerWave": 100,
+            "ZombiePool": [
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(modern_balloon@ZombieTypes)",
+              "RTID(catapult@ZombieTypes)"
+            ],
+            "StartingPoints": 300
+          },
+          {
+            "StartingWave": 0,
+            "ZombiePool": [
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(modern_balloon@ZombieTypes)",
+              "RTID(catapult@ZombieTypes)"
+            ],
+            "PointIncrementPerWave": 100,
+            "StartingPoints": 300
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.1,
+        "MaxNextWaveHealthPercentage": 0.1,
+        "LevelJamList": [
+          "jam_rap",
+          "jam_punk",
+          "jam_pop",
+          "jam_metal",
+          "jam_8bit"
+        ],
+        "FlagWaveInterval": 4,
+        "WaveCount": 12,
+        "WaveSpendingPointIncrement": 50,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)",
+            "RTID(Wave1StormEvent0@CurrentLevel)",
+            "RTID(Wave1PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(Wave2ModConveyor0@CurrentLevel)",
+            "RTID(Wave2RaidingPartyEvent0@CurrentLevel)",
+            "RTID(Wave2PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(Wave3ModConveyor0@CurrentLevel)",
+            "RTID(Wave3PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(Wave4ModConveyor0@CurrentLevel)",
+            "RTID(Wave4PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(Wave5ModConveyor0@CurrentLevel)",
+            "RTID(Wave5PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(Wave6ModConveyor0@CurrentLevel)",
+            "RTID(Wave6PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Wave7StormEvent0@CurrentLevel)",
+            "RTID(Wave7ModConveyor0@CurrentLevel)",
+            "RTID(Wave7PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(Wave8ModConveyor0@CurrentLevel)",
+            "RTID(Wave8ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave8PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(Wave9ModConveyor0@CurrentLevel)",
+            "RTID(Wave9PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)",
+            "RTID(Wave10ModConveyor0@CurrentLevel)",
+            "RTID(Wave10PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)",
+            "RTID(Wave11ModConveyor0@CurrentLevel)",
+            "RTID(Wave11QigongStrikeEvent0@CurrentLevel)",
+            "RTID(Wave11PortalsEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)",
+            "RTID(Wave12ModConveyor0@CurrentLevel)",
+            "RTID(Wave12DropShipEvent0@CurrentLevel)",
+            "RTID(Wave12PortalsEvent0@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(camel_onehump@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(explorer@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(tomb_raiser@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(ra@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(pharaoh@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(camel_onehump@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(swashbuckler@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(swashbuckler@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(seagull@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(pirate_captain@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(piano@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(poncho_plate@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(west_bull@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(poncho_plate@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(mech_cone@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(disco_mech@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_juggler@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dark_wizard@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dark_wizard@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dark_king@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(dark_king@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(beach_surfer@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(beach_snorkel@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(beach_octopus@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(beach_fisherman@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(beach_fisherman@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_troglobite_2block@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(iceage_troglobite_2block@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_hunter@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(iceage_weaselhoarder@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_excavator@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(lostcity_jane@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lostcity_jane@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lostcity_bug_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(lostcity_relichunter@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lostcity_relichunter@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lostcity_impporter@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lostcity_impporter@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(eighties_punk@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(eighties_punk@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(eighties_punk@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(eighties_punk@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(eighties_punk@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(eighties_glitter@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(eighties_glitter@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(eighties_mc@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(eighties_breakdancer@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(eighties_arcade@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(eighties_boombox@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(eighties_mc@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(eighties_mc@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(eighties_breakdancer@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "DynamicPlantfood": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_bomb@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(kongfu_bomb@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_gong@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_torch@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(kongfu_hammer@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_chi@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(kongfu_drink@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(monk_nunchaku@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(monk_drink@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(monk_imp@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(abbot_torch@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(abbot_fan@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(abbot_3section_staff@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(abbot_chi@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(tutorial_wavestall@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(sky_battleplane@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(sky_electric@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(sky_electric@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(sky_arbiterx@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(sky_twin@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(sky_dronemaker@ZombieTypes)",
+            "Row": "4"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 20,
+            "Type": "RTID(coconutcannon@PlantTypes)"
+          },
+          {
+            "Weight": 10,
+            "Type": "RTID(cherry_bomb@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(banana@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 20,
+            "Type": "RTID(citron@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(peacommando@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 20,
+            "Type": "RTID(primalwallnut@PlantTypes)"
+          },
+          {
+            "Weight": 15,
+            "Type": "RTID(grapeshot@PlantTypes)"
+          },
+          {
+            "Weight": 15,
+            "Type": "RTID(spikerock@PlantTypes)"
+          },
+          {
+            "Weight": 15,
+            "Type": "RTID(hurrikale@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(melonpult@PlantTypes)"
+          }
+        ],
+        "Remove": [
+          {
+            "Type": "RTID(primalpotatomine@PlantTypes)"
+          },
+          {
+            "Type": "RTID(cherry_bomb@PlantTypes)"
+          },
+          {
+            "Type": "RTID(cantaloupe@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 30,
+            "Type": "RTID(akee@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(coldsnapdragon@PlantTypes)"
+          }
+        ],
+        "Remove": [
+          {
+            "Type": "RTID(primalwallnut@PlantTypes)"
+          },
+          {
+            "Type": "RTID(grapeshot@PlantTypes)"
+          },
+          {
+            "Type": "RTID(spikerock@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 15,
+            "Type": "RTID(iceburg@PlantTypes)"
+          }
+        ],
+        "Remove": [
+          {
+            "Type": "RTID(coldsnapdragon@PlantTypes)"
+          },
+          {
+            "Type": "RTID(moonbean@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 20,
+            "Type": "RTID(phatbeet@PlantTypes)"
+          },
+          {
+            "Weight": 25,
+            "Type": "RTID(repeater@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(intensivecarrot@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(nightshade@PlantTypes)"
+          }
+        ],
+        "Remove": [
+          {
+            "Type": "RTID(threepeater@PlantTypes)"
+          },
+          {
+            "Type": "RTID(skyshooter@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Remove": [
+          {
+            "Type": "RTID(wintermelon@PlantTypes)"
+          },
+          {
+            "Type": "RTID(peacommando@PlantTypes)"
+          },
+          {
+            "Type": "RTID(chardguard@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 20,
+            "Type": "RTID(threepeater@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(moonbean@PlantTypes)"
+          },
+          {
+            "Weight": 20,
+            "Type": "RTID(skyshooter@PlantTypes)"
+          }
+        ],
+        "Remove": [
+          {
+            "Type": "RTID(coconutcannon@PlantTypes)"
+          },
+          {
+            "Type": "RTID(citron@PlantTypes)"
+          },
+          {
+            "Type": "RTID(banana@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 25,
+            "Type": "RTID(peashooter@PlantTypes)"
+          },
+          {
+            "CooldownSeconds": 30,
+            "Weight": 10,
+            "Type": "RTID(thymewarp@PlantTypes)"
+          }
+        ],
+        "Remove": [
+          {
+            "Type": "RTID(repeater@PlantTypes)"
+          },
+          {
+            "Type": "RTID(akee@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 6,
+        "ColumnEnd": 8,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "sandstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(ra@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(ra@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2RaidingPartyEvent0"
+      ],
+      "objclass": "RaidingPartyZombieSpawnerProps",
+      "objdata": {
+        "ZombieType": "RTID(pirate_swashbuckler@ZombieTypes)",
+        "SwashbucklerCount": 5,
+        "GroupSize": 1,
+        "TimeBetweenGroups": 1
+      }
+    },
+    {
+      "aliases": [
+        "Wave4ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 20,
+            "Type": "RTID(chardguard@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 5,
+        "ColumnEnd": 8,
+        "GroupSize": 2,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(iceage_dodo@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7ModConveyor0"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Remove": [
+          {
+            "Type": "RTID(hurrikale@PlantTypes)"
+          },
+          {
+            "Type": "RTID(melonpult@PlantTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 5,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 4,
+        "SpiderZombieName": "lostcity_lostpilot",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5
+      }
+    },
+    {
+      "aliases": [
+        "Wave11QigongStrikeEvent0"
+      ],
+      "objclass": "QigongStrikeWaveActionProps",
+      "objdata": {
+        "WaveStartMessage": "[WARNING_QIGONG_STRIKE]",
+        "Zombies": [
+          {
+            "Type": "abbot_imp",
+            "Rows": [
+              4
+            ],
+            "Columns": [
+              6
+            ],
+            "Delay": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12DropShipEvent0"
+      ],
+      "objclass": "DropShipZombieSpawnerProps",
+      "objdata": {
+        "DropShipPosition": {
+          "mX": 2,
+          "mY": 2
+        },
+        "DropShipType": "sky_dropship",
+        "DropShipShiftedProperties": {
+          "ImpType": "sky_imp",
+          "ImpCount": {
+            "Min": 6,
+            "Max": 6
+          },
+          "TimeBeforeFirst": {
+            "Min": 1,
+            "Max": 1
+          },
+          "TimeBetween": {
+            "Min": 2,
+            "Max": 2
+          },
+          "ImpLandingColumns": [
+            0,
+            1,
+            2
+          ],
+          "ImpLandingRows": [
+            0,
+            1,
+            2
+          ],
+          "ImpFlyingDuration": {
+            "Min": 3,
+            "Max": 3.5
+          }
+        }
+      }
+    },
+    {
+      "aliases": [
+        "Wave1PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg1@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+   {
+      "aliases": [
+        "Wave2PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg2@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave2PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg2@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave3PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg10@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave3PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg10@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave4PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg1@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave4PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg9@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave4PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg6@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave5PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg7@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave5PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg7@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave5PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "4",
+        "PortalType": "RTID(knight@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave5PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "1",
+        "PortalType": "RTID(knight@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave6PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg2@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave6PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg5@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave7PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg8@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave7PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg8@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave7PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg15@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave8PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg6@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave8PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg10@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave8PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg10@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave8PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg6@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave9PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg15@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave9PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg5@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave9PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg12@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave10PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg4@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave10PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg4@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave10PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg11@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave11PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg9@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave11PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg9@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave11PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg13@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg8@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg7@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg4@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg1@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 8,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg6@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "0",
+        "PortalType": "RTID(garg5@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "1",
+        "PortalType": "RTID(garg14@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "2",
+        "PortalType": "RTID(garg11@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "3",
+        "PortalType": "RTID(garg15@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "aliases": [
+        "Wave12PortalsEvent0"
+      ],
+      "objclass": "SpawnModernPortalsWaveActionProps",
+      "objdata": {
+        "PortalColumn": 7,
+        "PortalRow": "4",
+        "PortalType": "RTID(garg12@CurrentLevel)",
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg1"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg1@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg1"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "egypt_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg2"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg2@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg2"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "pirate_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg3"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg3@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg3"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "cowboy_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg4"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg4@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg4"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "future_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg5"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg5@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg5"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "dark_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg6"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg6@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg6"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "beach_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg7"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg7@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg7"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "iceage_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg8"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg8@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg8"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "lostcity_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg9"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg9@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg9"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "eighties_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg10"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg10@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg10"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "dino_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg11"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg11@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg11"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "sky_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg12"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg12@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg12"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "kongfu_bronze_strong"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg13"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg13@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg13"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "kongfu_bronze_hook"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg14"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg14@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg14"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "kongfu_bronze_chi"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "garg15"
+      ],
+      "objdata": {
+        "Properties": "RTID(garg15@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "garg15"
+      ],
+      "objdata": {
+        "World": "gargantuar",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "tutorial_gargantuar"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "PortalType",
+      "aliases": [
+        "knight"
+      ],
+      "objdata": {
+        "Properties": "RTID(knight@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PortalProps",
+      "aliases": [
+        "knight"
+      ],
+      "objdata": {
+        "World": "dark",
+        "TimeBeforeFirst": {
+          "Min": 2,
+          "Max": 2
+        },
+        "TimeBetween": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Scale": 2,
+        "ZombieTypesToSpawn": [
+          {
+            "Weight": 1,
+            "ZombieTypeName": "dark_armor3"
+          },
+          {
+            "Weight": 1,
+            "ZombieTypeName": "dark_armor3"
+          },
+          {
+            "Weight": 1,
+            "ZombieTypeName": "dark_armor3"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "tutorial_wavestall"
+      ],
+      "objdata": {
+        "Properties": "RTID(tutorial_wavestall@CurrentLevel)",
+        "ZombieBasedOn": "tutorial"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "tutorial_wavestall"
+      ],
+      "objdata": {
+        "SunCost": 50,
+        "SpawnedScale": 0.00000001,
+        "ChanceToReverse": 0,
+        "ZombieSort": "Normal",
+        "WalkSPS": 0,
+        "Toughness": 99999,
+        "EatDPS": 0,
+        "WavePointCost": 100,
+        "CanSurrender": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeDetectedByPowerToss": true,
+        "IgnoredByThymeWarp": true,
+        "Weight": 1000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "zh": "兵不厌诈！",
+              "en": "Nothing is too deceitful in my plan!"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "SAY",
+            "Lines": {
+              "en": "It's time to start the special talent show!",
+              "zh": "是时候开始特殊才艺秀了！"
+            }
+          },
+          {
+            "Character": "zombossicon",
+            "Action": "NPC_EXIT",
+            "Lines": {
+              "en": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+              "en": "And then I get my taco again?",
+              "zh": "然后我又能吃到我的玉米卷？"
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    }
+  ]
+}

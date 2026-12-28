@@ -1,0 +1,979 @@
+{
+  "#comment": "Blade Dancer",
+  "version": 1,
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+        "objdata": {
+            "LevelNumber": 1,
+            "Loot": "RTID(NoLoot@LevelModules)",
+            "FirstIntroNarrative": "EditorFirstIntroNarrative",
+            "FirstOutroNarrative": "EditorFirstOutroNarrative",
+            "NameMultilanguage": {
+                "en": "Blade Dancer",
+                "zh": "刀锋舞者"
+            },
+            "Description": "Dodge Zombies' Attack!'",
+            "StartingSun": 50,
+            "StageModule": "RTID(FallsStage@LevelModules)",
+            "Modules": [
+                "RTID(StandardIntro@LevelModules)",
+                "RTID(ZombiesDeadWinCon@LevelModules)",
+                "RTID(SeedBank@CurrentLevel)",
+                "RTID(DefaultZombieWinCondition@LevelModules)",
+                "RTID(NewWaves@CurrentLevel)",
+                "RTID(ProtectThePlant@CurrentLevel)",
+                "RTID(Rails@CurrentLevel)",
+                "RTID(InitialGridItems@CurrentLevel)"
+            ],
+            "WrittenBy": "fakeman",
+            "MusicType": "MiniGame_B"
+        }
+    },
+    {
+      "aliases": [
+        "ProtectThePlant"
+      ],
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 2,
+        "Plants": [
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "PlantType": "shadowshroom"
+          },
+          {
+            "GridX": 4,
+            "GridY": 0,
+            "PlantType": "spikeweed"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Railcarts": [
+          {
+            "Column": 2,
+            "Row": 0
+          },
+          {
+            "Column": 4,
+            "Row": 0
+          }
+        ],
+        "Rails": [
+          {
+            "Column": 4,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 2,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 3,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "PresetPlantList": []
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "MinNextWaveHealthPercentage": 0.5,
+        "MaxNextWaveHealthPercentage": 0.65,
+        "FlagWaveInterval": 11,
+        "WaveCount": 11,
+        "WaveSpendingPointIncrement": 10,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6ParachuteRainEvent0@CurrentLevel)",
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7StormEvent0@CurrentLevel)",
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(Wave8ParachuteRainEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9SpiderRainEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 2,
+        "SpiderZombieName": "lostcity_lostpilot_veteran",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 3,
+            "mY": 1,
+            "Type": "duckytube_flag_veteran"
+          },
+          {
+            "mX": 3,
+            "mY": 3,
+            "Type": "duckytube_flag_veteran"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 3,
+        "SpiderZombieName": "dino_bully_veteran",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 5,
+            "mY": 1,
+            "Type": "dino_bully_veteran"
+          },
+          {
+            "mX": 5,
+            "mY": 3,
+            "Type": "dino_bully_veteran"
+          },
+          {
+            "mX": 5,
+            "mY": 0,
+            "Type": "dino_bully_veteran"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(prospector@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(foodfight_turkey@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(chicken_pumpkin@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(foodfight_turkey@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(monk_torch@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(lostcity_crystalskull@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(swashbuckler@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 8,
+        "ColumnStart": 4,
+        "GroupSize": 1,
+        "SpiderCount": 4,
+        "SpiderZombieName": "dino_bully_veteran",
+        "TimeBeforeFullSpawn": 1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 1.5,
+        "ZombiesToBringWith": [
+          {
+            "mX": 3,
+            "mY": 3,
+            "Type": "dino_bully_veteran"
+          },
+          {
+            "mX": 3,
+            "mY": 1,
+            "Type": "dino_bully_veteran"
+          },
+          {
+            "mX": 3,
+            "mY": 4,
+            "Type": "dino_bully_veteran"
+          },
+          {
+            "mX": 3,
+            "mY": 0,
+            "Type": "dino_bully_veteran"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "3"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7StormEvent0"
+      ],
+      "objclass": "StormZombieSpawnerProps",
+      "objdata": {
+        "ColumnStart": 4,
+        "ColumnEnd": 4,
+        "GroupSize": 3,
+        "TimeBetweenGroups": 2,
+        "Type": "snowstorm",
+        "Zombies": [
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          }
+        ],
+        "Waves": 1
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_gong@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(turkeypult_turkey_local_1@CurrentLevel)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8ParachuteRainEvent0"
+      ],
+      "objclass": "ParachuteRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 9,
+        "ColumnStart": 9,
+        "GroupSize": 4,
+        "SpiderCount": 4,
+        "SpiderZombieName": "RTID(mech_cone_local_1@CurrentLevel)",
+        "TimeBeforeFullSpawn": 0.1,
+        "TimeBetweenGroups": 0.25,
+        "WaveStartMessage": "[WARNING_PARACHUTERAIN]",
+        "ZombieFallTime": 0.1
+      }
+    },
+    {
+      "aliases": [
+        "Wave9SpiderRainEvent0"
+      ],
+      "objclass": "SpiderRainZombieSpawnerProps",
+      "objdata": {
+        "ColumnEnd": 2,
+        "ColumnStart": 2,
+        "GroupSize": 10,
+        "SpiderCount": 100,
+        "SpiderZombieName": "future_imp",
+        "TimeBeforeFullSpawn": 2,
+        "TimeBetweenGroups": 1,
+        "WaveStartMessage": "[WARNING_SPIDERRAIN]",
+        "ZombieFallTime": 3
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(monk_blade@ZombieTypes)",
+            "Row": "5"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "MustKillAllToNextWave": true,
+        "Zombies": [
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": "2"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": "3"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": "4"
+          },
+          {
+            "Type": "RTID(catapult@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_rocket_imp@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialGridItems"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "potholepool"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "potholepool"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "potholepool"
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "potholepool"
+          },
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "flame_spreader_trap"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "flame_spreader_trap"
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "TypeName": "flame_spreader_trap"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "flame_spreader_trap"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "flame_spreader_trap"
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "potholepool"
+          },
+          {
+            "GridX": 5,
+            "GridY": 0,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 1,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 2,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 3,
+            "TypeName": "shallowpuddle"
+          },
+          {
+            "GridX": 5,
+            "GridY": 4,
+            "TypeName": "shallowpuddle"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "turkeypult_turkey_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(turkeypult_turkey_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "turkeypult_turkey"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "turkeypult_turkey_local_1_props"
+      ],
+      "objdata": {
+        "LivesInDeepWater": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "KilledByShrinkingViolet": true,
+        "CannotBeGrabbedByPtero": true,
+        "CanBeEasilySwallowedByChomper": true,
+        "ImmuneToSporeShroom": true,
+        "WalkSPS": 2,
+        "WalkSPSVarience": 0,
+        "EatDPS": 65,
+        "Toughness": 1,
+        "DoesNotDamageHeavilyToGarlic": true,
+        "NormalDeathWhenMowed": true,
+        "WavePointCost": 10,
+        "Weight": 0,
+        "HitRect": "RTID(CowboyChickenHitRect@RectangleProps)",
+        "AttackRect": "RTID(TurkeyPultTurkeyAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "PlantType",
+      "aliases": [
+        "spikeweed_local_1"
+      ],
+      "objdata": {
+        "PlantBasedOn": "spikeweed",
+        "Properties": "RTID(spikeweed_local_1_props@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "spikeweed_local_1_props"
+      ],
+      "objdata": {
+        "Damage": 20,
+        "ImmuneToBoomBox": true,
+        "AttackInterval": 0.5,
+        "PlantfoodDuration": 5,
+        "PlantfoodDPS": 400,
+        "PlantfoodSideDPS": 20,
+        "PlantfoodDragSPS": 3,
+        "Cooldown": 5,
+        "CooldownFrom": 0.5,
+        "SunCost": 100,
+        "BeghouledCost": 1000,
+        "Toughness": 300,
+        "Family": "Sharp",
+        "MintDamageFactor": 5,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "eighties_mc_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(eighties_mc_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "eighties_mc"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "eighties_mc_local_1_props"
+      ],
+      "objdata": {
+        "WalkSPS": 0.23125,
+        "EatDPS": 100,
+        "Toughness": 250,
+        "JamAttackDamage": 2001,
+        "JamStyle": "jam_rap",
+        "WavePointCost": 350,
+        "Weight": 1000,
+        "HitRect": "RTID(CommonHitRect@RectangleProps)",
+        "AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+      }
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我们在院子里布置了很多陷阱，僵尸们不可能走进我们的屋子里。",
+                "en": "We've set up lots of traps in the yard. The zombies will never step into our house."
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "但是那两株植物还没来得及撤离！",
+                "en": "But those two plants haven't been evacuated yet!"
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "模拟结果显示，那两株植物是不可或缺的。",
+                "en": "The simulation results show that those two plants are indispensable."
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "这是为什么呢...？无论如何，保护好他们！",
+                "en": "Why is that...? In any case, protect them!"
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstIntroNarrative"
+      ]
+    },
+    {
+      "objclass": "NarrativeProperties",
+      "objdata": {
+        "Flow": [
+          {
+            "Character": "crazydave",
+            "Action": "NPC_ENTER"
+          },
+          {
+            "Character": "winnie",
+            "Action": "NPC_ENTER",
+            "Lines": {
+              "zh": ""
+            }
+          },
+          {
+            "Character": "crazydave",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "真的是太惊险了！这些陷阱貌似无法阻挡来自空中的威胁。",
+                "en": "That was really close! These traps don't seem to stop threats coming from the air."
+            }
+          },
+          {
+            "Character": "winnie",
+            "Action": "SAY",
+            "Lines": {
+                "zh": "我们或许应该带一些三叶草过来。",
+                "en": "Maybe we should bring some blovers."
+            }
+          }
+        ]
+      },
+      "aliases": [
+        "EditorFirstOutroNarrative"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "mech_cone_local_1"
+      ],
+      "objdata": {
+        "Properties": "RTID(mech_cone_local_1_props@CurrentLevel)",
+        "ZombieBasedOn": "mech_cone"
+      }
+    },
+    {
+      "objclass": "ZombieProperties",
+      "aliases": [
+        "mech_cone_local_1_props"
+      ],
+      "objdata": {
+        "CannotBeTransformedByWitchHazel": true,
+        "CannotBeGrabbedByPtero": true,
+        "CannotBeEnlightenedBySolarSage": true,
+        "CannotBeDraggedByTangleKelp": true,
+        "CannotBeTossedByCitron": true,
+        "CannotBeSwallowedByChomper": true,
+        "ChiliStunDurationMult": 0,
+        "EMPStunTimeScale": 1,
+        "WalkSPS": 0.4,
+        "EatDPS": 100,
+        "Toughness": 14000,
+        "LivesInDeepWater": true,
+        "NormalDeathWhenMowed": true,
+        "ImmuneToGarlic": true,
+        "WavePointCost": 650,
+        "Weight": 4000,
+        "HitRect": "RTID(FutureMechConeHitRect@RectangleProps)",
+        "AttackRect": "RTID(FutureMechConeAttackRect@RectangleProps)"
+      }
+    }
+  ]
+}
